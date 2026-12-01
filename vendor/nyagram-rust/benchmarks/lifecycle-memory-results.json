@@ -1,0 +1,74 @@
+{
+  "rust_sources_sha256": "5de87813922657147fcb60df86c356fc6fc3e9f726d3f9010d40992b3b378f84",
+  "measured_on": "2026-11-16",
+  "harness_sha256": {
+    "benchmarks/Dispatch.java": "77188907b787e162ac5bac9233f0efc17abed82df11ab23a4812c442d98ca3d0",
+    "benchmarks/dispatch.rs": "8a664d2c0ac539fde5540b112e9caab2c8d8f2bb0732cc07a1e4bf0e6dc39191",
+    "benchmarks/measure.c": "0b7a3903b90cf51a2f4c81f91ecc27630cba6b14f3e0f859f0a08a3b94b9fcfb"
+  },
+  "iterations": 100000,
+  "java_jar_sha256": "b04784c3d6c5cdbc7f73fcc313242acdc0fdcb05de764373e00b043755648a39",
+  "scope": "JSON parse + actual registry/dispatcher + empty handler; two runtime workers, sequential awaiting, each update scheduled on a worker; no HTTP calls, no Spring Boot container; maximum process RSS includes startup and warmup",
+  "runs": {
+    "rust-minimal": [
+      {
+        "peak_rss_kib": 7824,
+        "seconds": 1.152492
+      },
+      {
+        "peak_rss_kib": 7848,
+        "seconds": 1.098127
+      },
+      {
+        "peak_rss_kib": 7996,
+        "seconds": 1.140195
+      }
+    ],
+    "rust-all-features": [
+      {
+        "peak_rss_kib": 8388,
+        "seconds": 1.092598
+      },
+      {
+        "peak_rss_kib": 8520,
+        "seconds": 1.122297
+      },
+      {
+        "peak_rss_kib": 8188,
+        "seconds": 1.444908
+      }
+    ],
+    "java-default": [
+      {
+        "peak_rss_kib": 303268,
+        "seconds": 4.333549
+      },
+      {
+        "peak_rss_kib": 312872,
+        "seconds": 2.574993
+      },
+      {
+        "peak_rss_kib": 291740,
+        "seconds": 2.491785
+      }
+    ],
+    "java-small-heap": [
+      {
+        "peak_rss_kib": 138928,
+        "seconds": 2.361657
+      },
+      {
+        "peak_rss_kib": 135504,
+        "seconds": 2.241542
+      },
+      {
+        "peak_rss_kib": 134828,
+        "seconds": 2.249558
+      }
+    ]
+  },
+  "versions": {
+    "rust": "rustc 1.95.0 (59807616e 2026-04-14)\n",
+    "java": "openjdk version \"21.0.13.0.3\" 2026-10-24\nOpenJDK Runtime Environment (build 21.0.13.0.3+1)\nOpenJDK 64-Bit Server VM (build 21.0.13.0.3+1, mixed mode, sharing)\n"
+  }
+}

@@ -1,0 +1,33 @@
+diff --git a/src/main/java/pro/kaleert/uwubot/service/ScheduleDiffService.java b/src/main/java/pro/kaleert/uwubot/service/ScheduleDiffService.java
+--- a/src/main/java/pro/kaleert/uwubot/service/ScheduleDiffService.java
++++ b/src/main/java/pro/kaleert/uwubot/service/ScheduleDiffService.java
+@@ -65,8 +65,8 @@ public class ScheduleDiffService {
+         int maxOld = oldList.stream().mapToInt(Lesson::getLessonNumber).max().orElse(0);
+         int maxNew = newList.stream().mapToInt(Lesson::getLessonNumber).max().orElse(0);
+         int limit = Math.max(5, Math.max(maxOld, maxNew));
+-        Map<Integer, String> oldMap = oldList.stream().collect(Collectors.toMap(Lesson::getLessonNumber, Lesson::getRawText));
+-        Map<Integer, String> newMap = newList.stream().collect(Collectors.toMap(Lesson::getLessonNumber, Lesson::getRawText));
++        Map<Integer, String> oldMap = slotTexts(oldList);
++        Map<Integer, String> newMap = slotTexts(newList);
+@@ -91,7 +91,7 @@ public class ScheduleDiffService {
+     private String formatDayStandard(List<Lesson> lessons, Map<String, String> aliases) {
+         StringBuilder sb = new StringBuilder();
+         int max = lessons.stream().mapToInt(Lesson::getLessonNumber).max().orElse(5);
+-        Map<Integer, String> map = lessons.stream().collect(Collectors.toMap(Lesson::getLessonNumber, Lesson::getRawText));
++        Map<Integer, String> map = slotTexts(lessons);
+         for (int i = 1; i <= Math.max(5, max); i++) {
+             sb.append(i).append(" | ").append(formatLine(map.getOrDefault(i, "—"), aliases)).append("\n");
+         }
+         return sb.toString();
+     }
++
++    // Keep all distinct items within the same lesson slot instead of throwing
++    // IllegalStateException or silently losing one side of a split lesson.
++    private Map<Integer, String> slotTexts(List<Lesson> lessons) {
++        return lessons.stream().collect(Collectors.groupingBy(
++                Lesson::getLessonNumber,
++                TreeMap::new,
++                Collectors.mapping(Lesson::getRawText,
++                        Collectors.collectingAndThen(Collectors.toCollection(TreeSet::new),
++                                texts -> String.join(" / ", texts)))));
++    }

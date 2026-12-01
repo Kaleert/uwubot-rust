@@ -1,0 +1,3128 @@
+{
+  "java_version": "1.2.4",
+  "scope": "File/API surface inventory. Behavioral evidence is recorded in docs/parity.md and internal tests.",
+  "files": [
+    {
+      "java": "api/dto/TelegramResponse.java",
+      "sha256": "ed4ee498cd575857bd66dc0795a87fafe4394603cde38f4217c038868f633501",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/api"
+    },
+    {
+      "java": "api/dto/UpdateResponse.java",
+      "sha256": "2bd591e0cd60e357d1e052f52cdef6f52829bb3c8b7c97a95ab268f187a39bc5",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/api"
+    },
+    {
+      "java": "api/exception/TelegramApiException.java",
+      "sha256": "e1634a5a3eecabae51fe47d930ba41ea294a72ce0a23be4e6fbe96961d5180c6",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/api"
+    },
+    {
+      "java": "api/exception/TelegramApiRequestException.java",
+      "sha256": "77de0705924dba53d72632ebbeef52bcecc4d526afd2397f58e06a2ee1f4738c",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/api"
+    },
+    {
+      "java": "api/exception/TelegramApiValidationException.java",
+      "sha256": "28eca8c7ba0981c13c77e7d275a0e4b2fe73caa99c9c221937b469b0251c3589",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/api"
+    },
+    {
+      "java": "api/meta/BotApiMethod.java",
+      "sha256": "1dcd8943964a8114119c9630e54cad79a6a7c84629ed4fb017b3dbfb86027c8f",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/api"
+    },
+    {
+      "java": "api/meta/BotApiMethodBoolean.java",
+      "sha256": "2098ecccb3ec19de2d3a2ca12f928979a6c6e9d91c8728ef03c9979401710ad5",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/api"
+    },
+    {
+      "java": "api/meta/BotApiObject.java",
+      "sha256": "31cdc1ef6cd23d14a70c02704e48f887b95b2521d8db89b5a701dd2cedd83efd",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/api"
+    },
+    {
+      "java": "api/meta/MultipartRequest.java",
+      "sha256": "69028ca70195ab5ae0ba3b434131d9b84d8e896a64416d7c02e0efe23784a738",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/api"
+    },
+    {
+      "java": "api/meta/PartialBotApiMethod.java",
+      "sha256": "6c3cf85e5ec6c1115fc4cdd4bae21f3bdcbe2d5db0078e3a980557ae6454ddfa",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/api"
+    },
+    {
+      "java": "api/meta/TelegramMethod.java",
+      "sha256": "24ab20d6fa7554d2723a3bf9ccc8a4b9b25e31ab6cc0dfd8154c68d5846a47b8",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/api"
+    },
+    {
+      "java": "api/meta/Validable.java",
+      "sha256": "ca7a08df8f5a7dd433f702a74a1a3d0ecb732a445da0ead321218f995c894248",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/api"
+    },
+    {
+      "java": "api/methods/AnswerCallbackQuery.java",
+      "sha256": "422155daa777a3166ac11fb702d48a6703f9953a53c96a67e9417e78ef6875ab",
+      "coverage": "typed-endpoint",
+      "endpoint": "answerCallbackQuery",
+      "rust": "src/api/methods/callback/answer_callback_query.rs"
+    },
+    {
+      "java": "api/methods/AnswerInlineQuery.java",
+      "sha256": "b78c4fd20e66d47d7465ae5dcf8f83cba15e2568e7975893587dca2f91c7486f",
+      "coverage": "typed-endpoint",
+      "endpoint": "answerInlineQuery",
+      "rust": "src/api/methods/inlinequery/answer_inline_query.rs"
+    },
+    {
+      "java": "api/methods/GetFile.java",
+      "sha256": "ddf95c59496f9aaed59270d49736b47ff0744384f11173192c954fcff3327809",
+      "coverage": "typed-endpoint",
+      "endpoint": "getFile",
+      "rust": "src/api/methods/files/get_file.rs"
+    },
+    {
+      "java": "api/methods/GetMe.java",
+      "sha256": "a85e94e609f272b1a061b4d787116a5a56e61e44f368f6cd8ea424b19422b976",
+      "coverage": "typed-endpoint",
+      "endpoint": "getMe",
+      "rust": "src/api/methods/bot/get_me.rs"
+    },
+    {
+      "java": "api/methods/GetUserProfilePhotos.java",
+      "sha256": "c9268ef8e4cf23dba249d34976f3c04d2474cd2f8b49da3ccadaeee2fb7f1556",
+      "coverage": "typed-endpoint",
+      "endpoint": "getUserProfilePhotos",
+      "rust": "src/api/methods/users/get_user_profile_photos.rs"
+    },
+    {
+      "java": "api/methods/ParseMode.java",
+      "sha256": "1bac37ab3e74b9318cea9366387c1bbeb71c6ad8cbdc2f6b49509cce4a07bcbd",
+      "coverage": "rust-equivalent",
+      "rust": "src/api/methods/send/send_message.rs"
+    },
+    {
+      "java": "api/methods/business/GetBusinessConnection.java",
+      "sha256": "36a8e2ecc9413dc9abb51372f483ba2ae93c3fa3fe01164202528276110297ae",
+      "coverage": "typed-endpoint",
+      "endpoint": "getBusinessConnection",
+      "rust": "src/api/methods/business/get_business_connection.rs"
+    },
+    {
+      "java": "api/methods/commands/DeleteMyCommands.java",
+      "sha256": "b938a97b34854de91ac7bcf7ade55a1f14784b899b53d0861c4c75faffb58ade",
+      "coverage": "typed-endpoint",
+      "endpoint": "deleteMyCommands",
+      "rust": "src/api/methods/commands/delete_my_commands.rs"
+    },
+    {
+      "java": "api/methods/commands/GetMyCommands.java",
+      "sha256": "3f6fa3cf143b5e58bb7666dd45de6241dac48b5be2623bbaa9146d1d7e5942a4",
+      "coverage": "typed-endpoint",
+      "endpoint": "getMyCommands",
+      "rust": "src/api/methods/commands/get_my_commands.rs"
+    },
+    {
+      "java": "api/methods/commands/GetMyDefaultAdministratorRights.java",
+      "sha256": "e8202b9fd8775ac62e3b07ab884a1a3eb5eb6c8b9e6d08e94cd0084fa4a54342",
+      "coverage": "typed-endpoint",
+      "endpoint": "getMyDefaultAdministratorRights",
+      "rust": "src/api/methods/commands/get_my_default_administrator_rights.rs"
+    },
+    {
+      "java": "api/methods/commands/SetMyCommands.java",
+      "sha256": "46cd41183dcd979754e75dcb1f3230db9f0472f5890a368bad765310341d0a9e",
+      "coverage": "typed-endpoint",
+      "endpoint": "setMyCommands",
+      "rust": "src/api/methods/commands/set_my_commands.rs"
+    },
+    {
+      "java": "api/methods/commands/SetMyDefaultAdministratorRights.java",
+      "sha256": "77240ee090691ad418264a807ebd208dfe81bf7c4ba3cad2c5334f0135a26ba2",
+      "coverage": "typed-endpoint",
+      "endpoint": "setMyDefaultAdministratorRights",
+      "rust": "src/api/methods/commands/set_my_default_administrator_rights.rs"
+    },
+    {
+      "java": "api/methods/commands/SetMyDescription.java",
+      "sha256": "c25a06625768ea9df80b06b69242bf73b9f3137aa6a8852adfed7536fef6cac1",
+      "coverage": "typed-endpoint",
+      "endpoint": "setMyDescription",
+      "rust": "src/api/methods/commands/set_my_description.rs"
+    },
+    {
+      "java": "api/methods/commands/SetMyName.java",
+      "sha256": "0c281a5f636fe1b4e3fdb15381f82b8293c80c65c9d9ac6234dd64caccc63ad5",
+      "coverage": "typed-endpoint",
+      "endpoint": "setMyName",
+      "rust": "src/api/methods/commands/set_my_name.rs"
+    },
+    {
+      "java": "api/methods/commands/SetMyShortDescription.java",
+      "sha256": "ac1d0f71e8720164be49f28e21ae78b66ec5fd2aa15ce2c8457243e39cb49d66",
+      "coverage": "typed-endpoint",
+      "endpoint": "setMyShortDescription",
+      "rust": "src/api/methods/commands/set_my_short_description.rs"
+    },
+    {
+      "java": "api/methods/forum/CloseForumTopic.java",
+      "sha256": "93e9f86e6fb6f9f3effec2e17c84eec127a7512d49d109e4553f173a3645d14a",
+      "coverage": "typed-endpoint",
+      "endpoint": "closeForumTopic",
+      "rust": "src/api/methods/forum/close_forum_topic.rs"
+    },
+    {
+      "java": "api/methods/forum/CloseGeneralForumTopic.java",
+      "sha256": "25e6bee3c4f987cb84e638182df95c75bf01cf83ca4ce31397e2cdd731387811",
+      "coverage": "typed-endpoint",
+      "endpoint": "closeGeneralForumTopic",
+      "rust": "src/api/methods/forum/close_general_forum_topic.rs"
+    },
+    {
+      "java": "api/methods/forum/CreateForumTopic.java",
+      "sha256": "8e887614801795ca449198abbd29b73a0feab23defd15a96e0bf0dafc15c668d",
+      "coverage": "typed-endpoint",
+      "endpoint": "createForumTopic",
+      "rust": "src/api/methods/forum/create_forum_topic.rs"
+    },
+    {
+      "java": "api/methods/forum/DeleteForumTopic.java",
+      "sha256": "63b136cfa2103e29b45b9023eb5153c51a7177ddfb57644914b69548c569cd3f",
+      "coverage": "typed-endpoint",
+      "endpoint": "deleteForumTopic",
+      "rust": "src/api/methods/forum/delete_forum_topic.rs"
+    },
+    {
+      "java": "api/methods/forum/EditForumTopic.java",
+      "sha256": "cf09e408316eba79ef50c59378554e835981a05862fb0a2f4f19680c3a854cc1",
+      "coverage": "typed-endpoint",
+      "endpoint": "editForumTopic",
+      "rust": "src/api/methods/forum/edit_forum_topic.rs"
+    },
+    {
+      "java": "api/methods/forum/EditGeneralForumTopic.java",
+      "sha256": "3eb9d4ccb68afd01941074a1ff41dc438638ef68688d58191b7a8acaf0e6dedb",
+      "coverage": "typed-endpoint",
+      "endpoint": "editGeneralForumTopic",
+      "rust": "src/api/methods/forum/edit_general_forum_topic.rs"
+    },
+    {
+      "java": "api/methods/forum/GetForumTopicIconStickers.java",
+      "sha256": "6010956f50b9524048bf2877d23d2224f9201eae2c06cbf3be26e5acef8dcce8",
+      "coverage": "typed-endpoint",
+      "endpoint": "getForumTopicIconStickers",
+      "rust": "src/api/methods/forum/get_forum_topic_icon_stickers.rs"
+    },
+    {
+      "java": "api/methods/forum/HideGeneralForumTopic.java",
+      "sha256": "dfa8fc12604cb3158b48cc91ec543c0fb8ec8e7cb637d273c3bfeade9e9db060",
+      "coverage": "typed-endpoint",
+      "endpoint": "hideGeneralForumTopic",
+      "rust": "src/api/methods/forum/hide_general_forum_topic.rs"
+    },
+    {
+      "java": "api/methods/forum/ReopenForumTopic.java",
+      "sha256": "2ff3112847d87c719793615338939c2e0a798d0326418a40f563fde00342e7ce",
+      "coverage": "typed-endpoint",
+      "endpoint": "reopenForumTopic",
+      "rust": "src/api/methods/forum/reopen_forum_topic.rs"
+    },
+    {
+      "java": "api/methods/forum/ReopenGeneralForumTopic.java",
+      "sha256": "e623cf8a43c54eab1eb686599b47a5d0afd61d3fc21c65596260725c33aae2c2",
+      "coverage": "typed-endpoint",
+      "endpoint": "reopenGeneralForumTopic",
+      "rust": "src/api/methods/forum/reopen_general_forum_topic.rs"
+    },
+    {
+      "java": "api/methods/forum/UnhideGeneralForumTopic.java",
+      "sha256": "c0bfceef07a2230a90c898f532c4a349b7fef1ef54e1b9993e7d787a5ff187dc",
+      "coverage": "typed-endpoint",
+      "endpoint": "unhideGeneralForumTopic",
+      "rust": "src/api/methods/forum/unhide_general_forum_topic.rs"
+    },
+    {
+      "java": "api/methods/forum/UnpinAllForumTopicMessages.java",
+      "sha256": "2ee83657fb1462f8a25988097a4dfa2a80d5008e2c3318ae0180628e76609bcd",
+      "coverage": "typed-endpoint",
+      "endpoint": "unpinAllForumTopicMessages",
+      "rust": "src/api/methods/forum/unpin_all_forum_topic_messages.rs"
+    },
+    {
+      "java": "api/methods/games/SendGame.java",
+      "sha256": "eaf38acf9815920ea377d287ce1ab18c995db8686446b13b6305d55f00ba495f",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendGame",
+      "rust": "src/api/methods/games/send_game.rs"
+    },
+    {
+      "java": "api/methods/games/SetGameScore.java",
+      "sha256": "9bff684ab4df8c4c22a57b81f4099574f5bab73d4a61ba28ff74478c014d8a22",
+      "coverage": "typed-endpoint",
+      "endpoint": "setGameScore",
+      "rust": "src/api/methods/games/set_game_score.rs"
+    },
+    {
+      "java": "api/methods/gifts/DeleteBusinessAccountGift.java",
+      "sha256": "a8b19ab5c90e5b8e55e7e50df94e9fb26ca2e6ee8f7c8a375e14626b61313cbe",
+      "coverage": "typed-endpoint",
+      "endpoint": "deleteBusinessAccountGift",
+      "rust": "src/api/methods/gifts/delete_business_account_gift.rs"
+    },
+    {
+      "java": "api/methods/gifts/GetAvailableGifts.java",
+      "sha256": "42fa0075a49423e4d14be0e60f7a37e9c024abd4300d47fdf17d9f4ec5cb912b",
+      "coverage": "typed-endpoint",
+      "endpoint": "getAvailableGifts",
+      "rust": "src/api/methods/gifts/get_available_gifts.rs"
+    },
+    {
+      "java": "api/methods/gifts/GetUniqueGift.java",
+      "sha256": "580da0931d4703f329f61f09b3d73bce3b10e931f934e733287b07b1ff1b34d3",
+      "coverage": "typed-endpoint",
+      "endpoint": "getUniqueGift",
+      "rust": "src/api/methods/gifts/get_unique_gift.rs"
+    },
+    {
+      "java": "api/methods/gifts/SendGift.java",
+      "sha256": "1aad8a101d5d16aafb19b04e65cb51c37836a8cc80fa77bbf192897f1649bb1f",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendGift",
+      "rust": "src/api/methods/gifts/send_gift.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/ApproveChatJoinRequest.java",
+      "sha256": "a56636020a084ae233b5f6574db6545ed1918a22d57ee2ddc8b1d7fbf14060bd",
+      "coverage": "typed-endpoint",
+      "endpoint": "approveChatJoinRequest",
+      "rust": "src/api/methods/groupadministration/approve_chat_join_request.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/BanChatMember.java",
+      "sha256": "385b076646bbf0b07210df2ff9dc3ca17e1f7c61a044d3ad2575fa88811008a6",
+      "coverage": "typed-endpoint",
+      "endpoint": "banChatMember",
+      "rust": "src/api/methods/groupadministration/ban_chat_member.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/BanChatSenderChat.java",
+      "sha256": "5c132ae5afaa4389923ab95319b2c7b068de99f23cee9e2f36718cc8fb1253f1",
+      "coverage": "typed-endpoint",
+      "endpoint": "banChatSenderChat",
+      "rust": "src/api/methods/groupadministration/ban_chat_sender_chat.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/CreateChatInviteLink.java",
+      "sha256": "05edbc86c57c6bb77be99937960d202e0ae27eef9e2b505e39c037e9820ad201",
+      "coverage": "typed-endpoint",
+      "endpoint": "createChatInviteLink",
+      "rust": "src/api/methods/groupadministration/create_chat_invite_link.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/CreateChatSubscriptionInviteLink.java",
+      "sha256": "b52f143a2045e05f6e5c485ec6abdc6dcbd9a5507d78cfa133fcddc8c383208d",
+      "coverage": "typed-endpoint",
+      "endpoint": "createChatSubscriptionInviteLink",
+      "rust": "src/api/methods/groupadministration/create_chat_subscription_invite_link.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/DeclineChatJoinRequest.java",
+      "sha256": "9619cc5608831caed9022a234ce51ee168aaa8225c0f57dae4ca6de7458b2676",
+      "coverage": "typed-endpoint",
+      "endpoint": "declineChatJoinRequest",
+      "rust": "src/api/methods/groupadministration/decline_chat_join_request.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/DeleteChatPhoto.java",
+      "sha256": "72831d47a14e79918621b18cd39b34e4c51deb0c64758ca0159f6294e7a0a075",
+      "coverage": "typed-endpoint",
+      "endpoint": "deleteChatPhoto",
+      "rust": "src/api/methods/groupadministration/delete_chat_photo.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/DeleteChatStickerSet.java",
+      "sha256": "b9970960950abc98e8d8990f476ae082a2e7ba4b17e3b281770e42df15e985b7",
+      "coverage": "typed-endpoint",
+      "endpoint": "deleteChatStickerSet",
+      "rust": "src/api/methods/groupadministration/delete_chat_sticker_set.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/EditChatInviteLink.java",
+      "sha256": "8c51fd49a87a21c7e51b7ac191b8ebb69b81b47cb5274a2cbfde5f81778e548e",
+      "coverage": "typed-endpoint",
+      "endpoint": "editChatInviteLink",
+      "rust": "src/api/methods/groupadministration/edit_chat_invite_link.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/ExportChatInviteLink.java",
+      "sha256": "fc75b1bff7730a14779ade7fdba77fa84c8555c1c85e71d36a617d19af1b21b8",
+      "coverage": "typed-endpoint",
+      "endpoint": "exportChatInviteLink",
+      "rust": "src/api/methods/groupadministration/export_chat_invite_link.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/GetChat.java",
+      "sha256": "44ea9508b334f4edfe8e4467096ac0561bf0e44d9dbee13278729171d62bfb86",
+      "coverage": "typed-endpoint",
+      "endpoint": "getChat",
+      "rust": "src/api/methods/groupadministration/get_chat.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/GetChatAdministrators.java",
+      "sha256": "ee5592a1451cda990dd7130bb2ad8fbe4b2829ddd725c013cb1634851dfec5d8",
+      "coverage": "typed-endpoint",
+      "endpoint": "getChatAdministrators",
+      "rust": "src/api/methods/groupadministration/get_chat_administrators.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/GetChatMember.java",
+      "sha256": "b4eabcc11a290dbc0b9d35c4c132bbb51bb7fbdc676396d73e4dfccae38d5748",
+      "coverage": "typed-endpoint",
+      "endpoint": "getChatMember",
+      "rust": "src/api/methods/groupadministration/get_chat_member.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/GetChatMemberCount.java",
+      "sha256": "269534889a413073d66293602006a69a918f4f61bfaddc65cf1e694568a206f0",
+      "coverage": "typed-endpoint",
+      "endpoint": "getChatMemberCount",
+      "rust": "src/api/methods/groupadministration/get_chat_member_count.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/GetUserChatBoosts.java",
+      "sha256": "6d5b58b1fea00c96fa5244d43dd61867ea98638772d2466af80990c46d8be7c5",
+      "coverage": "typed-endpoint",
+      "endpoint": "getUserChatBoosts",
+      "rust": "src/api/methods/groupadministration/get_user_chat_boosts.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/LeaveChat.java",
+      "sha256": "3a6932317cd8bcc7cf2746c61d5de5b1125f5b8330f4bd8c9228e40f6d8f0f75",
+      "coverage": "typed-endpoint",
+      "endpoint": "leaveChat",
+      "rust": "src/api/methods/groupadministration/leave_chat.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/PromoteChatMember.java",
+      "sha256": "4e1f216fc5288c1e26adbe937bbd3e72cb8cf53e17b22a328712d9de5f46cd76",
+      "coverage": "typed-endpoint",
+      "endpoint": "promoteChatMember",
+      "rust": "src/api/methods/groupadministration/promote_chat_member.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/RemoveChatVerification.java",
+      "sha256": "2bb52a11e98a002c568f2434d25ea78257734d236889f4d4cefde22965252e00",
+      "coverage": "typed-endpoint",
+      "endpoint": "removeChatVerification",
+      "rust": "src/api/methods/groupadministration/remove_chat_verification.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/RemoveUserVerification.java",
+      "sha256": "9a4478072b464815a93d69feef6efd0e8103f3d9005b6ed0d8e98fdc574aa548",
+      "coverage": "typed-endpoint",
+      "endpoint": "removeUserVerification",
+      "rust": "src/api/methods/groupadministration/remove_user_verification.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/RestrictChatMember.java",
+      "sha256": "61885e20f16f5eaf835a4ac185ae1f9f6151447eca26b9e83ac7b88544dec5bf",
+      "coverage": "typed-endpoint",
+      "endpoint": "restrictChatMember",
+      "rust": "src/api/methods/groupadministration/restrict_chat_member.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/RevokeChatInviteLink.java",
+      "sha256": "b841329375dd9de49086d79d7bfaab72e9bfb2d63bcac8c42fcca730ff64ee68",
+      "coverage": "typed-endpoint",
+      "endpoint": "revokeChatInviteLink",
+      "rust": "src/api/methods/groupadministration/revoke_chat_invite_link.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/SetChatAdministratorCustomTitle.java",
+      "sha256": "c1f6d76584cb6940d1fa0e1a2fee90d10026ba69478be64a8c088aa8fc250472",
+      "coverage": "typed-endpoint",
+      "endpoint": "setChatAdministratorCustomTitle",
+      "rust": "src/api/methods/groupadministration/set_chat_administrator_custom_title.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/SetChatDescription.java",
+      "sha256": "b0d19954ac6a117fdd826fa6c1e7efd6166a9642bcdab550b9826508988ae9a4",
+      "coverage": "typed-endpoint",
+      "endpoint": "setChatDescription",
+      "rust": "src/api/methods/groupadministration/set_chat_description.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/SetChatMemberTag.java",
+      "sha256": "ac47542efe89b385dbc02ad08089a881c841073d80733da56da781cbc257a482",
+      "coverage": "typed-endpoint",
+      "endpoint": "setChatMemberTag",
+      "rust": "src/api/methods/groupadministration/set_chat_member_tag.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/SetChatPermissions.java",
+      "sha256": "9e75bda108d12a0f3a031a2bbe40e2e3957cc61836907398691e1a856a1dc376",
+      "coverage": "typed-endpoint",
+      "endpoint": "setChatPermissions",
+      "rust": "src/api/methods/groupadministration/set_chat_permissions.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/SetChatPhoto.java",
+      "sha256": "bb19cd534628dcb4718200a912f100b7ac8d1ec69c3e8c3cd8a20c5bec0a1bf3",
+      "coverage": "typed-endpoint",
+      "endpoint": "setChatPhoto",
+      "rust": "src/api/methods/groupadministration/set_chat_photo.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/SetChatStickerSet.java",
+      "sha256": "81428ba7238824d63da6a6cf119fc7804cf635c59ceef6a6ea79e02d55888c8e",
+      "coverage": "typed-endpoint",
+      "endpoint": "setChatStickerSet",
+      "rust": "src/api/methods/groupadministration/set_chat_sticker_set.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/SetChatTitle.java",
+      "sha256": "d07cccafb49fa53cf29fc4d106e60248de2430b715c29d9d5b5eb8135896cf86",
+      "coverage": "typed-endpoint",
+      "endpoint": "setChatTitle",
+      "rust": "src/api/methods/groupadministration/set_chat_title.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/UnbanChatMember.java",
+      "sha256": "44ba7573b9f2c7ab332930ae946e0cd2f7f4164c434c5310dfede2170b8d5e27",
+      "coverage": "typed-endpoint",
+      "endpoint": "unbanChatMember",
+      "rust": "src/api/methods/groupadministration/unban_chat_member.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/UnbanChatSenderChat.java",
+      "sha256": "49caf3e9caf6b72c622eb306d653ca0de7d83f097a2c8726a6109214aaccb549",
+      "coverage": "typed-endpoint",
+      "endpoint": "unbanChatSenderChat",
+      "rust": "src/api/methods/groupadministration/unban_chat_sender_chat.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/VerifyChat.java",
+      "sha256": "ac7ccd173d640da89e754b3c086ac21541ed855d5702ab97206484887f9f6170",
+      "coverage": "typed-endpoint",
+      "endpoint": "verifyChat",
+      "rust": "src/api/methods/groupadministration/verify_chat.rs"
+    },
+    {
+      "java": "api/methods/groupadministration/VerifyUser.java",
+      "sha256": "8e8afcbed8dbc48e920bc23c53f99052f4fb77566ed48246d187c8049c8b2a2b",
+      "coverage": "typed-endpoint",
+      "endpoint": "verifyUser",
+      "rust": "src/api/methods/groupadministration/verify_user.rs"
+    },
+    {
+      "java": "api/methods/guest/AnswerGuestQuery.java",
+      "sha256": "b73ff36d92ea60665cf0d32a15ed00715c5ed28b02ab82d1f7b670baaa4c6800",
+      "coverage": "typed-endpoint",
+      "endpoint": "answerGuestQuery",
+      "rust": "src/api/methods/guest/answer_guest_query.rs"
+    },
+    {
+      "java": "api/methods/inlinequery/SavePreparedInlineMessage.java",
+      "sha256": "3cb26d3a4e0e70a0235f1968130b8c792b8f6a7e8d0a68413ece6b25088b624d",
+      "coverage": "typed-endpoint",
+      "endpoint": "savePreparedInlineMessage",
+      "rust": "src/api/methods/inlinequery/save_prepared_inline_message.rs"
+    },
+    {
+      "java": "api/methods/invoices/AnswerPreCheckoutQuery.java",
+      "sha256": "2e9d47f724f943fcd7d53c9e992f0a012a32d853af45f8a22ab76b22c3f9efa1",
+      "coverage": "typed-endpoint",
+      "endpoint": "answerPreCheckoutQuery",
+      "rust": "src/api/methods/invoices/answer_pre_checkout_query.rs"
+    },
+    {
+      "java": "api/methods/invoices/AnswerShippingQuery.java",
+      "sha256": "3066bae2ce99758b4a4869bc59202d165bb9197158522b824516f59e498b8f23",
+      "coverage": "typed-endpoint",
+      "endpoint": "answerShippingQuery",
+      "rust": "src/api/methods/invoices/answer_shipping_query.rs"
+    },
+    {
+      "java": "api/methods/invoices/CreateInvoiceLink.java",
+      "sha256": "92eb5d4bd5cbb8a923ef3c7d8aeeea74096340a80e9b681c9ee77b496411e03c",
+      "coverage": "typed-endpoint",
+      "endpoint": "createInvoiceLink",
+      "rust": "src/api/methods/invoices/create_invoice_link.rs"
+    },
+    {
+      "java": "api/methods/invoices/SendInvoice.java",
+      "sha256": "3111eb49b011607c5aca7669aae9d415b34ea02bb90f61ba1fed820cec9c8719",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendInvoice",
+      "rust": "src/api/methods/invoices/send_invoice.rs"
+    },
+    {
+      "java": "api/methods/managedbots/GetManagedBotToken.java",
+      "sha256": "3d8922f9d34906f7b97ab9fa495d80c9261cb87983311bd55efdef96afa100cf",
+      "coverage": "typed-endpoint",
+      "endpoint": "getManagedBotToken",
+      "rust": "src/api/methods/managedbots/get_managed_bot_token.rs"
+    },
+    {
+      "java": "api/methods/managedbots/GetUserPersonalChatMessages.java",
+      "sha256": "85fde6b310630e749d4efe12bf343df458e183f4c119088d7c142ff99ba9df31",
+      "coverage": "typed-endpoint",
+      "endpoint": "getUserPersonalChatMessages",
+      "rust": "src/api/methods/managedbots/get_user_personal_chat_messages.rs"
+    },
+    {
+      "java": "api/methods/managedbots/ReplaceManagedBotToken.java",
+      "sha256": "f04be90cf25efcdcb2156000d6510756aabd32ca641f6eb814bc37e0f4c00615",
+      "coverage": "typed-endpoint",
+      "endpoint": "replaceManagedBotToken",
+      "rust": "src/api/methods/managedbots/replace_managed_bot_token.rs"
+    },
+    {
+      "java": "api/methods/managedbots/SavePreparedKeyboardButton.java",
+      "sha256": "931fa25b02275da9e60fe5cb8a2e42a42fc93d375a650ada552f58f4df4f8459",
+      "coverage": "typed-endpoint",
+      "endpoint": "savePreparedKeyboardButton",
+      "rust": "src/api/methods/managedbots/save_prepared_keyboard_button.rs"
+    },
+    {
+      "java": "api/methods/menubutton/GetChatMenuButton.java",
+      "sha256": "660640183dd3e1214ca31e151607ffea5aea1fbd7003713078721a5bf04cb64e",
+      "coverage": "typed-endpoint",
+      "endpoint": "getChatMenuButton",
+      "rust": "src/api/methods/menubutton/get_chat_menu_button.rs"
+    },
+    {
+      "java": "api/methods/menubutton/SetChatMenuButton.java",
+      "sha256": "7bf392ab5beec6789674a22ce6161c709cf5b48c8e1267dd4f4d220c633d4b08",
+      "coverage": "typed-endpoint",
+      "endpoint": "setChatMenuButton",
+      "rust": "src/api/methods/menubutton/set_chat_menu_button.rs"
+    },
+    {
+      "java": "api/methods/passport/SetPassportDataErrors.java",
+      "sha256": "550d34c8d17db8e9a179e8b7be71b25de7bd23bc3fd0a8fe572f4a926e99c1f5",
+      "coverage": "typed-endpoint",
+      "endpoint": "setPassportDataErrors",
+      "rust": "src/api/methods/passport/set_passport_data_errors.rs"
+    },
+    {
+      "java": "api/methods/payments/EditUserStarSubscription.java",
+      "sha256": "6c223f66332234bf60a00cd35cd710347072dd486d999e149ae38ed48486b9c4",
+      "coverage": "typed-endpoint",
+      "endpoint": "editUserStarSubscription",
+      "rust": "src/api/methods/payments/edit_user_star_subscription.rs"
+    },
+    {
+      "java": "api/methods/payments/GetMyStarBalance.java",
+      "sha256": "ae4f419a0979509445fc26508f8ae7415d919486c71bfe2339080932698d82a7",
+      "coverage": "typed-endpoint",
+      "endpoint": "getMyStarBalance",
+      "rust": "src/api/methods/payments/get_my_star_balance.rs"
+    },
+    {
+      "java": "api/methods/payments/GetStarTransactions.java",
+      "sha256": "91c030ff541fe2b738b085716a7be160999c83c626f8493a8ce1d3275d702f4d",
+      "coverage": "typed-endpoint",
+      "endpoint": "getStarTransactions",
+      "rust": "src/api/methods/payments/get_star_transactions.rs"
+    },
+    {
+      "java": "api/methods/payments/RefundStarPayment.java",
+      "sha256": "c3bb20c365cb2cc739d99f683c5670550ac93ea32babe8b9499083dff2aa855f",
+      "coverage": "typed-endpoint",
+      "endpoint": "refundStarPayment",
+      "rust": "src/api/methods/payments/refund_star_payment.rs"
+    },
+    {
+      "java": "api/methods/pinnedmessages/PinChatMessage.java",
+      "sha256": "78acd77d23796d63eab37233ebaf945fbc86dcb85e575438b87153684e794e90",
+      "coverage": "typed-endpoint",
+      "endpoint": "pinChatMessage",
+      "rust": "src/api/methods/pinnedmessages/pin_chat_message.rs"
+    },
+    {
+      "java": "api/methods/pinnedmessages/UnpinAllChatMessages.java",
+      "sha256": "a183b803420a1e7dde537469bd15d7d53441adb97226a53b25c6bdd2f4f09deb",
+      "coverage": "typed-endpoint",
+      "endpoint": "unpinAllChatMessages",
+      "rust": "src/api/methods/pinnedmessages/unpin_all_chat_messages.rs"
+    },
+    {
+      "java": "api/methods/pinnedmessages/UnpinChatMessage.java",
+      "sha256": "08a7d099be32e00476f51c689b1bb6babfd8b4a4da723ba2655b709840cd4bb0",
+      "coverage": "typed-endpoint",
+      "endpoint": "unpinChatMessage",
+      "rust": "src/api/methods/pinnedmessages/unpin_chat_message.rs"
+    },
+    {
+      "java": "api/methods/polls/SendPoll.java",
+      "sha256": "cf6f464608b99078f4d3487314f23d2e36d522362a499da2121a923bdb2ee4df",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendPoll",
+      "rust": "src/api/methods/polls/send_poll.rs"
+    },
+    {
+      "java": "api/methods/polls/StopPoll.java",
+      "sha256": "a3a2e365c87848da988e7f2c396a92473969fa33849a4a2154d5cdc0eb234d4c",
+      "coverage": "typed-endpoint",
+      "endpoint": "stopPoll",
+      "rust": "src/api/methods/polls/stop_poll.rs"
+    },
+    {
+      "java": "api/methods/reactions/DeleteAllMessageReactions.java",
+      "sha256": "0b0662f90a97e847f3d6c201ece1c0191329287ae59fba8edd5bec5ca45b651a",
+      "coverage": "typed-endpoint",
+      "endpoint": "deleteAllMessageReactions",
+      "rust": "src/api/methods/reactions/delete_all_message_reactions.rs"
+    },
+    {
+      "java": "api/methods/reactions/DeleteMessageReaction.java",
+      "sha256": "550419996cea1f94fd6ee18b9bda4f2372742fe69a2adf18c734f146de71d34f",
+      "coverage": "typed-endpoint",
+      "endpoint": "deleteMessageReaction",
+      "rust": "src/api/methods/reactions/delete_message_reaction.rs"
+    },
+    {
+      "java": "api/methods/reactions/SetMessageReaction.java",
+      "sha256": "3d8ed747c2c80ea46b36e4e6eaaa2fe9c99973d94c8fdf679b008f9ea0b0f6f0",
+      "coverage": "typed-endpoint",
+      "endpoint": "setMessageReaction",
+      "rust": "src/api/methods/reactions/set_message_reaction.rs"
+    },
+    {
+      "java": "api/methods/send/CopyMessage.java",
+      "sha256": "77438d5659b7a06528212906169634f76f8ca0af091dab399b002e85943a7004",
+      "coverage": "typed-endpoint",
+      "endpoint": "copyMessage",
+      "rust": "src/api/methods/send/copy_message.rs"
+    },
+    {
+      "java": "api/methods/send/CopyMessages.java",
+      "sha256": "25ef5b6a5eb27c79f9bea3a6ac70fa3cc83ac85c0f934caa2453cad65b14de2a",
+      "coverage": "typed-endpoint",
+      "endpoint": "copyMessages",
+      "rust": "src/api/methods/send/copy_messages.rs"
+    },
+    {
+      "java": "api/methods/send/ForwardMessage.java",
+      "sha256": "01c90a9ffa8d0ae62c137d676a541969bc61f6bd20e441e8e00eaefa89623a51",
+      "coverage": "typed-endpoint",
+      "endpoint": "forwardMessage",
+      "rust": "src/api/methods/send/forward_message.rs"
+    },
+    {
+      "java": "api/methods/send/ForwardMessages.java",
+      "sha256": "b3b05b096012c85962ed209911beab13fbd6f4a38dc22d85057095d583be3666",
+      "coverage": "typed-endpoint",
+      "endpoint": "forwardMessages",
+      "rust": "src/api/methods/send/forward_messages.rs"
+    },
+    {
+      "java": "api/methods/send/SendAnimation.java",
+      "sha256": "b2f5578c58a6afe576e2f9c4947d709fefd38a19728119338d7d6cb27e6257fc",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendAnimation",
+      "rust": "src/api/methods/send/send_animation.rs"
+    },
+    {
+      "java": "api/methods/send/SendAudio.java",
+      "sha256": "d77a71de4913e303cf22085ef5e2c1677d01f1e0000d92f7131c41893c9a5f2b",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendAudio",
+      "rust": "src/api/methods/send/send_audio.rs"
+    },
+    {
+      "java": "api/methods/send/SendChatAction.java",
+      "sha256": "526c047c9a67e59e73fd7dcbfa12971586ef38072968ceb07bd199a17dacec28",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendChatAction",
+      "rust": "src/api/methods/send/send_chat_action.rs"
+    },
+    {
+      "java": "api/methods/send/SendContact.java",
+      "sha256": "a72d9ba6d813bccb428f812e70336be27e04275ca6773004c82ab0b0c4fc3b92",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendContact",
+      "rust": "src/api/methods/send/send_contact.rs"
+    },
+    {
+      "java": "api/methods/send/SendDice.java",
+      "sha256": "e4e6cb94c6918f7787e397e87dc01556b6f55ff268e2564394f17cb4b8c0deea",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendDice",
+      "rust": "src/api/methods/send/send_dice.rs"
+    },
+    {
+      "java": "api/methods/send/SendDocument.java",
+      "sha256": "1ed5abba4f639326579a9a1afc9255bac3efaec2c3269dabc02106d03b7a74bc",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendDocument",
+      "rust": "src/api/methods/send/send_document.rs"
+    },
+    {
+      "java": "api/methods/send/SendLivePhoto.java",
+      "sha256": "b2ab36ea2caaa48350ee79f67a2eadce126b6ce029d85fba18e265afef9317af",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendLivePhoto",
+      "rust": "src/api/methods/send/send_live_photo.rs"
+    },
+    {
+      "java": "api/methods/send/SendLocation.java",
+      "sha256": "234f83b860eac9ec5682678639e68f94eb45f4827db6f9b4cfc79febb4e85386",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendLocation",
+      "rust": "src/api/methods/send/send_location.rs"
+    },
+    {
+      "java": "api/methods/send/SendMediaGroup.java",
+      "sha256": "58c881a211ce270867e7f6d7405476ef98298e108f3fc49cf6da8c84e6dfbb91",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendMediaGroup",
+      "rust": "src/api/methods/send/send_media_group.rs"
+    },
+    {
+      "java": "api/methods/send/SendMessage.java",
+      "sha256": "1391333eef6f1772f070a5c4f3c5b57b7db655a20259cfeebd9a18f13d994d95",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendMessage",
+      "rust": "src/api/methods/send/send_message.rs"
+    },
+    {
+      "java": "api/methods/send/SendMessageDraft.java",
+      "sha256": "0e9db0fec656442e7c2430d5cc51c4eb4536e8ea4852b6fdbdf0a37fb8642ff4",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendMessageDraft",
+      "rust": "src/api/methods/send/send_message_draft.rs"
+    },
+    {
+      "java": "api/methods/send/SendPaidMedia.java",
+      "sha256": "2b8ecdf8849712d32af689f812dc26f6670678afed7e3dbab42bbf0b1386fcaa",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendPaidMedia",
+      "rust": "src/api/methods/send/send_paid_media.rs"
+    },
+    {
+      "java": "api/methods/send/SendPhoto.java",
+      "sha256": "6e314d062b908f0474bab4688646a970051c946a10f93afed77dbd8e2fbd004e",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendPhoto",
+      "rust": "src/api/methods/send/send_photo.rs"
+    },
+    {
+      "java": "api/methods/send/SendRichMessage.java",
+      "sha256": "5ec4eac46f3f47d2f1823b5797c5bddb190a4a64d9a6dee970242ae66c51e317",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendRichMessage",
+      "rust": "src/api/methods/send/send_rich_message.rs"
+    },
+    {
+      "java": "api/methods/send/SendSticker.java",
+      "sha256": "ad0f86e54be98995376df092490ffd5824a9314de56eb4cceac51443b5b1d678",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendSticker",
+      "rust": "src/api/methods/send/send_sticker.rs"
+    },
+    {
+      "java": "api/methods/send/SendVenue.java",
+      "sha256": "d8dd2b079c36f170fd8587f36c9d7e6cb18929bb999abb3e62fb67d0cd381b6d",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendVenue",
+      "rust": "src/api/methods/send/send_venue.rs"
+    },
+    {
+      "java": "api/methods/send/SendVideo.java",
+      "sha256": "ca21b0c0ac9a88f828c1ba22ae8e148928f987e567fbd8e76b5afb323cc85398",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendVideo",
+      "rust": "src/api/methods/send/send_video.rs"
+    },
+    {
+      "java": "api/methods/send/SendVideoNote.java",
+      "sha256": "ce0c90c837d24f5fb4385d3dc393bb543b10871ed0a89af89d5362f6442cc6aa",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendVideoNote",
+      "rust": "src/api/methods/send/send_video_note.rs"
+    },
+    {
+      "java": "api/methods/send/SendVoice.java",
+      "sha256": "0a92ea31852c7e6e57a9b3e91e1178a1223d439681d09e0e9853974818c8dcfb",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendVoice",
+      "rust": "src/api/methods/send/send_voice.rs"
+    },
+    {
+      "java": "api/methods/stickers/GetStickerSet.java",
+      "sha256": "1eb65994e94a10e53102e66dd2027167a9aa12f1ca45b87c5f803fa547a8d361",
+      "coverage": "typed-endpoint",
+      "endpoint": "getStickerSet",
+      "rust": "src/api/methods/stickers/get_sticker_set.rs"
+    },
+    {
+      "java": "api/methods/theme/GetChatShareThemeBackdrops.java",
+      "sha256": "99a2adad69dc6b5cb481abc5b10d8abfd77b39ad476c39293bbf74fe14da3f1c",
+      "coverage": "typed-endpoint",
+      "endpoint": "getChatShareThemeBackdrops",
+      "rust": "src/api/methods/theme/get_chat_share_theme_backdrops.rs"
+    },
+    {
+      "java": "api/methods/updates/Close.java",
+      "sha256": "5020d721bc7c795c68b77d85e1095f10a057e32c6434bafe95e12ee676e557bb",
+      "coverage": "typed-endpoint",
+      "endpoint": "close",
+      "rust": "src/api/methods/updates/close.rs"
+    },
+    {
+      "java": "api/methods/updates/DeleteWebhook.java",
+      "sha256": "2deaab1057c64fb019fbed594690b4af375f764c52047e42825818a48c1755bc",
+      "coverage": "typed-endpoint",
+      "endpoint": "deleteWebhook",
+      "rust": "src/api/methods/updates/delete_webhook.rs"
+    },
+    {
+      "java": "api/methods/updates/GetUpdates.java",
+      "sha256": "74974d5f3b64f24d241532c636ead1bc80646f81609b8fafd67d6b74dc90e3ef",
+      "coverage": "typed-endpoint",
+      "endpoint": "getUpdates",
+      "rust": "src/api/methods/updates/get_updates.rs"
+    },
+    {
+      "java": "api/methods/updates/GetWebhookInfo.java",
+      "sha256": "528f71757869b0880cb72b7dd0d5bf44e1e294a47af11bee0b924de52d87fb3d",
+      "coverage": "typed-endpoint",
+      "endpoint": "getWebhookInfo",
+      "rust": "src/api/methods/updates/get_webhook_info.rs"
+    },
+    {
+      "java": "api/methods/updates/LogOut.java",
+      "sha256": "ea621fa740b93834bbf7d28f459833230e0ed2add445112cb9c04b0f776116ed",
+      "coverage": "typed-endpoint",
+      "endpoint": "logOut",
+      "rust": "src/api/methods/updates/log_out.rs"
+    },
+    {
+      "java": "api/methods/updates/SetWebhook.java",
+      "sha256": "83020d22b1184e5af488747152945e9fdd3dba93257b85af90a48d7d9d90eb51",
+      "coverage": "typed-endpoint",
+      "endpoint": "setWebhook",
+      "rust": "src/api/methods/updates/set_webhook.rs"
+    },
+    {
+      "java": "api/methods/updatingmessages/DeleteMessage.java",
+      "sha256": "1dcd502dc85e007d68270f7dfdad1e69eb83fcc2cc3b0aed4d431afecc75d175",
+      "coverage": "typed-endpoint",
+      "endpoint": "deleteMessage",
+      "rust": "src/api/methods/updatingmessages/delete_message.rs"
+    },
+    {
+      "java": "api/methods/updatingmessages/DeleteMessages.java",
+      "sha256": "a8baca5d2e2e20bd744f066b0c2181e52956d62d3bb19c7b1303ba2882e215f0",
+      "coverage": "typed-endpoint",
+      "endpoint": "deleteMessages",
+      "rust": "src/api/methods/updatingmessages/delete_messages.rs"
+    },
+    {
+      "java": "api/methods/updatingmessages/EditMessageCaption.java",
+      "sha256": "9647163d486eaacf1c67cc2b45349e26fa9d8195ae38ac7f60869113b2ed9b66",
+      "coverage": "typed-endpoint",
+      "endpoint": "editMessageCaption",
+      "rust": "src/api/methods/updatingmessages/edit_message_caption.rs"
+    },
+    {
+      "java": "api/methods/updatingmessages/EditMessageLiveLocation.java",
+      "sha256": "10327e68f6a332fe3b6d1a171795fdc3b5519db8e1aa81225aea53ab5679a7f3",
+      "coverage": "typed-endpoint",
+      "endpoint": "editMessageLiveLocation",
+      "rust": "src/api/methods/updatingmessages/edit_message_live_location.rs"
+    },
+    {
+      "java": "api/methods/updatingmessages/EditMessageMedia.java",
+      "sha256": "6b1a574278dc1b7bcac4dc2e17cfd99c30720bcf40cedf770041897e1ed7e105",
+      "coverage": "typed-endpoint",
+      "endpoint": "editMessageMedia",
+      "rust": "src/api/methods/updatingmessages/edit_message_media.rs"
+    },
+    {
+      "java": "api/methods/updatingmessages/EditMessageReplyMarkup.java",
+      "sha256": "cd73a6c465012cf3b4eef62245e0745494c0d3c128790648a33b4162b653c681",
+      "coverage": "typed-endpoint",
+      "endpoint": "editMessageReplyMarkup",
+      "rust": "src/api/methods/updatingmessages/edit_message_reply_markup.rs"
+    },
+    {
+      "java": "api/methods/updatingmessages/EditMessageText.java",
+      "sha256": "7269cbf944830c1153cec41c492714482ece0a0c1e7f4ba9eaa3c99f156b6553",
+      "coverage": "typed-endpoint",
+      "endpoint": "editMessageText",
+      "rust": "src/api/methods/updatingmessages/edit_message_text.rs"
+    },
+    {
+      "java": "api/methods/updatingmessages/StopMessageLiveLocation.java",
+      "sha256": "0c0a840e30d9369be6ba34f7329c6e962eef7eb6c07f208857a1fbbbc31e385c",
+      "coverage": "typed-endpoint",
+      "endpoint": "stopMessageLiveLocation",
+      "rust": "src/api/methods/updatingmessages/stop_message_live_location.rs"
+    },
+    {
+      "java": "api/methods/webapp/AnswerWebAppQuery.java",
+      "sha256": "e6b19272b6973df82b2b56f781e35b2ed356987181f4471066b8e23a98bcfc18",
+      "coverage": "typed-endpoint",
+      "endpoint": "answerWebAppQuery",
+      "rust": "src/api/methods/webapp/answer_web_app_query.rs"
+    },
+    {
+      "java": "api/methods/widget/AnswerWidgetQuery.java",
+      "sha256": "a486e114590ffd5d2d2877d6201fa7321e2b4e177a6f1164b3c3d58be72c28be",
+      "coverage": "typed-endpoint",
+      "endpoint": "answerWidgetQuery",
+      "rust": "src/api/methods/widget/answer_widget_query.rs"
+    },
+    {
+      "java": "api/methods/widget/EditMessageWidgetData.java",
+      "sha256": "720559194d7829f66639d162c3f7d86f91fd43905ccc6dfc8a0adc5f62aeb477",
+      "coverage": "typed-endpoint",
+      "endpoint": "editMessageWidgetData",
+      "rust": "src/api/methods/widget/edit_message_widget_data.rs"
+    },
+    {
+      "java": "api/methods/widget/EditSharedWidgetData.java",
+      "sha256": "e97d32c350febfc7dd6908783c6731198f44f796f8a746c75c937bb4b50f1b7c",
+      "coverage": "typed-endpoint",
+      "endpoint": "editSharedWidgetData",
+      "rust": "src/api/methods/widget/edit_shared_widget_data.rs"
+    },
+    {
+      "java": "api/methods/widget/SendSharedWidget.java",
+      "sha256": "518258d549b0e559db566867bf4865b5ac5e2eee2dbf00314fb15b44aed058e0",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendSharedWidget",
+      "rust": "src/api/methods/widget/send_shared_widget.rs"
+    },
+    {
+      "java": "api/methods/widget/SendWidget.java",
+      "sha256": "ce2c93baf3bb7e6fcdc07254b0d64fe6629b9e7b1146bb239434086ee791c556",
+      "coverage": "typed-endpoint",
+      "endpoint": "sendWidget",
+      "rust": "src/api/methods/widget/send_widget.rs"
+    },
+    {
+      "java": "api/objects/Animation.java",
+      "sha256": "fae64c758fed86e347a256b38ed3439e73c001dbf4f3d97e5656ba6755fdb062",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/animation.rs"
+    },
+    {
+      "java": "api/objects/ApiResponse.java",
+      "sha256": "147e0b7857917e96f6ad5dca26eb24c78b7583d808b74fbcffe703fc423dc512",
+      "coverage": "rust-equivalent",
+      "rust": "src/api/meta/api_response.rs"
+    },
+    {
+      "java": "api/objects/Audio.java",
+      "sha256": "f06532a7b1884e91282737556881299a624532e090cc1535c00394659896164f",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/audio.rs"
+    },
+    {
+      "java": "api/objects/Birthdate.java",
+      "sha256": "f2af7d5ae7de9a754a1eb8259f36db0498c964e6b1f4f976b67020612f6f6f2e",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/users/birthdate.rs"
+    },
+    {
+      "java": "api/objects/ChatAction.java",
+      "sha256": "29ca2d9f434c1eb2139a86a3cbe5ee8ee582ee082dffbbf0ec7640cd19d2ba3b",
+      "coverage": "rust-equivalent",
+      "rust": "src/api/meta/chat_action.rs"
+    },
+    {
+      "java": "api/objects/ChatAdministratorRights.java",
+      "sha256": "c6fac0dadf6ee4ea53e7af8c23170cb5408ad30f4bc7221072e7457fa962e370",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/chat/chat_administrator_rights.rs"
+    },
+    {
+      "java": "api/objects/ChatInviteLink.java",
+      "sha256": "e2dc71799944405af4e98ff72b3aed4dad22579c895bab50cc807a2e2241cd7d",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/chat/chat_invite_link.rs"
+    },
+    {
+      "java": "api/objects/ChatLocation.java",
+      "sha256": "64d5c585bb208be67bc46a8908d50ed27755c1daee210f75589eb94e06b26095",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/chat/chat_location.rs"
+    },
+    {
+      "java": "api/objects/ChatPermissions.java",
+      "sha256": "2c6b2ef6aefad3597cb0886d8a49d74928f9ee6a6f82343e16c675a9c36e57e4",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/chat/chat_permissions.rs"
+    },
+    {
+      "java": "api/objects/ChatPhoto.java",
+      "sha256": "fe4ae31ceb2bab6cb9dd6e284a6dacc0ee50c38c1df9066c76eb653a064e4f19",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/chat/chat_photo.rs"
+    },
+    {
+      "java": "api/objects/Contact.java",
+      "sha256": "078e42590da22083a2d60de2ea9465abeb5b6ab5cbf93cb08eb17f2595b87356",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/contact.rs"
+    },
+    {
+      "java": "api/objects/Dice.java",
+      "sha256": "29cf4aeaa6aa022393a12f22cc932c00fd021329f8e095ff2cfbee9eb66b6cb4",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/dice.rs"
+    },
+    {
+      "java": "api/objects/Document.java",
+      "sha256": "a030cee443d36dca45de8358c79f989f48b19c937c96dbd5ab405a1a204c4358",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/document.rs"
+    },
+    {
+      "java": "api/objects/File.java",
+      "sha256": "10fdef123d40a1c84c931b6f63607825fbc1bdc1d9cd0832df1cb061d4e49d08",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/file.rs"
+    },
+    {
+      "java": "api/objects/InputFile.java",
+      "sha256": "b18edf1ee1fc59d025a3cdcde46effcbe84a5b055b42757d05d3fdaecac17331",
+      "coverage": "typed-object",
+      "rust": "src/api/meta/input_file.rs"
+    },
+    {
+      "java": "api/objects/InputFileSerializer.java",
+      "sha256": "c1846b6329efc4610a9830d6983040b529f63b0c8cbedf1162ff40bbe92ef5df",
+      "coverage": "rust-equivalent",
+      "rust": "src/api/meta/input_file.rs"
+    },
+    {
+      "java": "api/objects/LinkPreviewOptions.java",
+      "sha256": "c03568a0799e546da1d351f6be4f6a9b42c230f43ee703e99d4859b0dcc5b0b5",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/message/link_preview_options.rs"
+    },
+    {
+      "java": "api/objects/LivePhoto.java",
+      "sha256": "374eb4ef716740ea542b766c1a868749ffc099c219382b389bf72a0597944295",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/live_photo.rs"
+    },
+    {
+      "java": "api/objects/Location.java",
+      "sha256": "4addd5675caf7bda50808d03a0c18c78209fe7582621de893173802fe7d6f8de",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/location.rs"
+    },
+    {
+      "java": "api/objects/LoginUrl.java",
+      "sha256": "c3fea3f270b529162191e3a9295ac0ebc865b7920c1e1315a80cbeacf6f81fe1",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/webapp/login_url.rs"
+    },
+    {
+      "java": "api/objects/MessageId.java",
+      "sha256": "06a28d9f7043ee547d9daeb5905644e8c9943ae805c05e6e0ff1455c23a32dbd",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/message/message_id.rs"
+    },
+    {
+      "java": "api/objects/OrderInfo.java",
+      "sha256": "3a1debd051a60c4495b1c2f3b784676d43e3ae97be9ad3648767734f16f93ffd",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/payments/order_info.rs"
+    },
+    {
+      "java": "api/objects/PhotoSize.java",
+      "sha256": "4d863266cd4caabdba9a2880b627fbcf927537ee6318d500f0d5288ce09c0991",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/photo_size.rs"
+    },
+    {
+      "java": "api/objects/ReplyParameters.java",
+      "sha256": "2ffe840d4e768dcbc19465700d0f4966a6f906cbb473f74e02dfc4e756fa8e49",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/message/reply_parameters.rs"
+    },
+    {
+      "java": "api/objects/ResponseParameters.java",
+      "sha256": "df356e08b3a94364c536b4d76e4dd1520cd97b71c0d0c4be58ff6eede8002139",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/system/response_parameters.rs"
+    },
+    {
+      "java": "api/objects/ShippingAddress.java",
+      "sha256": "a6e3759a5fc58acd9021c70c17f76d3c20114ca18af13207ad0d3bed65421798",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/payments/shipping_address.rs"
+    },
+    {
+      "java": "api/objects/Update.java",
+      "sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/system/update.rs"
+    },
+    {
+      "java": "api/objects/User.java",
+      "sha256": "ca503486fc9d9ebee926edfcaf3c852f4c1e6b9f985efea5d8238c7eca7f3234",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/users/user.rs"
+    },
+    {
+      "java": "api/objects/UserProfileAudios.java",
+      "sha256": "168c0352546132bde82ff458e2308dc6d6e903eeb8201af431d382b0575020a4",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/users/user_profile_audios.rs"
+    },
+    {
+      "java": "api/objects/UserProfilePhotos.java",
+      "sha256": "ea512c1be028ac9800660c11e8b1110ff5664a933a6d8e313697aa0a54490860",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/users/user_profile_photos.rs"
+    },
+    {
+      "java": "api/objects/UserRating.java",
+      "sha256": "1b29fd6bd3f5411437fe4c120588b2e46a5930f46de65e8ea7556acce0f78a4c",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/users/user_rating.rs"
+    },
+    {
+      "java": "api/objects/Venue.java",
+      "sha256": "a8ba36a22c1116f3708c71c6aa6c675f70231d35f5fe3773d35dda67efb9208f",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/venue.rs"
+    },
+    {
+      "java": "api/objects/Video.java",
+      "sha256": "5e8c7698a4f7bab4dcac7c3f15adbe4dbfcdc4baaff4cc86c7ee15ce80181821",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/video.rs"
+    },
+    {
+      "java": "api/objects/VideoNote.java",
+      "sha256": "eb5bb07f1fd237c2c954c312e72f9f88c9c79d945d11b73fdb781b84f872b890",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/video_note.rs"
+    },
+    {
+      "java": "api/objects/VideoQuality.java",
+      "sha256": "c8f43d12c8bae4b1e0f165cab766780776b5d7566c1ea31519381f690198cc39",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/video_quality.rs"
+    },
+    {
+      "java": "api/objects/Voice.java",
+      "sha256": "5925fc096c1592c8d8a3ad49b0e115d597a68a73b560fe7d416bcf1de3cdb6c6",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/voice.rs"
+    },
+    {
+      "java": "api/objects/WebhookInfo.java",
+      "sha256": "42f8474e21eafa435476f2a504e0d67b1ad4a44936542a7a7503f95f1ca5c264",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/system/webhook_info.rs"
+    },
+    {
+      "java": "api/objects/boost/ChatBoost.java",
+      "sha256": "19ed690e73ad948745d0cbcc77d9e015274ac18a308d061830d3ed79f0492fec",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/boost/chat_boost.rs"
+    },
+    {
+      "java": "api/objects/boost/ChatBoostSource.java",
+      "sha256": "d9aaaf3eab45869029d3cab345b5cd4c6feb3a6711984563e555a6ae817ae977",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/boost/chat_boost_source.rs"
+    },
+    {
+      "java": "api/objects/boost/UserChatBoosts.java",
+      "sha256": "22193531c6695d9c6a6a7e4047f19a08efbac778f942bf8c0afb8a00eade6b80",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/boost/user_chat_boosts.rs"
+    },
+    {
+      "java": "api/objects/business/BusinessIntro.java",
+      "sha256": "84bed134d0a5b0b2a48376a8b090d9595391fadf6403d69c51fb8d77dd195d4c",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/business/business_intro.rs"
+    },
+    {
+      "java": "api/objects/business/BusinessLocation.java",
+      "sha256": "93f89993d841f293a9d6fbd457eeedf56617bca7f3a7413b975d98ce595db484",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/business/business_location.rs"
+    },
+    {
+      "java": "api/objects/business/BusinessOpeningHours.java",
+      "sha256": "5d563635d798107482049756af62792c843e82e3e426f9a15eb464bc6dbab51b",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/business/business_opening_hours.rs"
+    },
+    {
+      "java": "api/objects/chat/Chat.java",
+      "sha256": "864bd10347a97633d8b0c3da75b259d261054e6b05c26ab7919fecc21299e279",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/chat/chat.rs"
+    },
+    {
+      "java": "api/objects/chat/ChatFullInfo.java",
+      "sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/chat/chat_full_info.rs"
+    },
+    {
+      "java": "api/objects/chatmember/ChatMember.java",
+      "sha256": "59276b3cba94c580b8c939bbafe9f0c4669089fcc92f3be68cba3caa570ba8a7",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/chatmember/chat_member.rs"
+    },
+    {
+      "java": "api/objects/chatmember/ChatMemberAdministrator.java",
+      "sha256": "ec39e32f0d90dadd20c9212f064f760e31345b5d54035efde2d069fe61c393cd",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/chatmember/chat_member_administrator.rs"
+    },
+    {
+      "java": "api/objects/chatmember/ChatMemberBanned.java",
+      "sha256": "988d9175a3e28566fe9f8a7b869fd3ab90eda9ebf6fc9d2632edd886caca5d1b",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/chatmember/chat_member_banned.rs"
+    },
+    {
+      "java": "api/objects/chatmember/ChatMemberLeft.java",
+      "sha256": "c6809d750a0e1f15275af99aff37b3741a668553bf45fbfc5c40e2a8ae7c3511",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/chatmember/chat_member_left.rs"
+    },
+    {
+      "java": "api/objects/chatmember/ChatMemberMember.java",
+      "sha256": "f29b37dedd976d7dc4da382432b46f11d0df69306664b419cc14a0a9e47bd861",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/chatmember/chat_member_member.rs"
+    },
+    {
+      "java": "api/objects/chatmember/ChatMemberOwner.java",
+      "sha256": "1dce5f5ffe22d76e6971e35beba6343a1317c1871a87467ccde06c78ccf4d713",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/chatmember/chat_member_owner.rs"
+    },
+    {
+      "java": "api/objects/chatmember/ChatMemberRestricted.java",
+      "sha256": "7ed3c805ebba2af9ee0a52d2c9db470476dbe16523aaacf62a53a5838d04344e",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/chatmember/chat_member_restricted.rs"
+    },
+    {
+      "java": "api/objects/commands/BotCommand.java",
+      "sha256": "d7cb44cfaa878c46a659f729c7f8e3e3b1962ae6524148cf06977d10357ae4ca",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/commands/bot_command.rs"
+    },
+    {
+      "java": "api/objects/commands/scope/BotCommandScope.java",
+      "sha256": "938ee7a497358369f374fb31dfed45c8e2ed9ef869a38269ad8fa092b4b3fb9c",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/commands/scope/bot_command_scope.rs"
+    },
+    {
+      "java": "api/objects/forum/ForumIconColor.java",
+      "sha256": "a1c471a22f202310ed0f24afc5285fa36195b29d2c76ef7ced95009b40e5189e",
+      "coverage": "rust-equivalent",
+      "rust": "src/api/meta/forum_icon_color.rs"
+    },
+    {
+      "java": "api/objects/forum/ForumTopic.java",
+      "sha256": "885807a84da2347907dfd8043c8de8e13b5cb5d7b3dffc2e68cfeaf39b5ade5f",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/forum/forum_topic.rs"
+    },
+    {
+      "java": "api/objects/games/CallbackGame.java",
+      "sha256": "b7f057b424903c046a8b0270083d37542bd36b39dc2bc8c8904d9ed0a9116f3c",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/games/callback_game.rs"
+    },
+    {
+      "java": "api/objects/games/Game.java",
+      "sha256": "4db16223d2e2deaf687b667151ef925e2c2effb1104cab2b599a8bf66c18355f",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/games/game.rs"
+    },
+    {
+      "java": "api/objects/gifts/Gift.java",
+      "sha256": "9b8ed46bca2242c719d2e50822a29664a781293069f1adc518d38393a43470d2",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/gifts/gift.rs"
+    },
+    {
+      "java": "api/objects/gifts/GiftInfo.java",
+      "sha256": "a0659a4f8e70a2517df7bdabdb35ca66a4456571e3a9a0a4f0f2e49417c736a1",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/gifts/gift_info.rs"
+    },
+    {
+      "java": "api/objects/gifts/Gifts.java",
+      "sha256": "80741d15429dfa9405a6a83227c9b5d3d85cd805938bf3a9f3adbafb4123f94c",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/gifts/gifts.rs"
+    },
+    {
+      "java": "api/objects/gifts/UniqueGift.java",
+      "sha256": "889d2efe836995e15f742be02a37a310292d9f2bccba707b63d3c27d81ba8fca",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/gifts/unique_gift.rs"
+    },
+    {
+      "java": "api/objects/gifts/UniqueGiftBackdrop.java",
+      "sha256": "d437b5ecd8d7cee425990d4eccee5324427edd8f7a10874f9e24f6b8ca18aaaa",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/gifts/unique_gift_backdrop.rs"
+    },
+    {
+      "java": "api/objects/gifts/UniqueGiftBackdropColors.java",
+      "sha256": "5e2440ebe69bcb5a7e898d40215f50bb10966ef4977e21d6344125ccbf24f07a",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/gifts/unique_gift_backdrop_colors.rs"
+    },
+    {
+      "java": "api/objects/gifts/UniqueGiftColors.java",
+      "sha256": "6d4818193d3e7dacaebd023fa3553b174b290af8c30081eeba6e6e8959c9afb9",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/gifts/unique_gift_colors.rs"
+    },
+    {
+      "java": "api/objects/gifts/UniqueGiftModel.java",
+      "sha256": "157b21e50bf9acf0880be93b457231bcb6ebe8efa09ff31a06cde05df38e4b35",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/gifts/unique_gift_model.rs"
+    },
+    {
+      "java": "api/objects/gifts/UniqueGiftSymbol.java",
+      "sha256": "5ee58096fc4918c556bf6ebe47a70c83b7cc3f9a8b80d357c40fd379ee7b837e",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/gifts/unique_gift_symbol.rs"
+    },
+    {
+      "java": "api/objects/giveaway/Giveaway.java",
+      "sha256": "7801738fb382428a28f78a0f47130456f8c51268d472ec800e60caaa706c899f",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/giveaway/giveaway.rs"
+    },
+    {
+      "java": "api/objects/giveaway/GiveawayWinners.java",
+      "sha256": "6b998742bdbc64d9d41b56934e1b1a3caa527689734fe2767ad3a3166115e098",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/giveaway/giveaway_winners.rs"
+    },
+    {
+      "java": "api/objects/guest/SentGuestMessage.java",
+      "sha256": "ac029a96cbd07c1359dc83c85f9a178c383391431becfa821fde3585a1544727",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/guest/sent_guest_message.rs"
+    },
+    {
+      "java": "api/objects/inlinequery/PreparedInlineMessage.java",
+      "sha256": "5247ffa00ae5836ab8833d39693de72119aa985a2c09db7cefdf0c4a61d1b716",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/inlinequery/prepared_inline_message.rs"
+    },
+    {
+      "java": "api/objects/inlinequery/SwitchInlineQueryChosenChat.java",
+      "sha256": "f6428d29b2e3bd5c49d29c2d1db031d0e54ba37f4a9c395501686f19b46444a4",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/inlinequery/switch_inline_query_chosen_chat.rs"
+    },
+    {
+      "java": "api/objects/inlinequery/inlinequery/InlineQuery.java",
+      "sha256": "af107e2c3f9255da974a9b9ed199f84d0598e827c0e0473c401f4bdbc9c27ba6",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/inlinequery/inlinequery/inline_query.rs"
+    },
+    {
+      "java": "api/objects/inlinequery/inputmessagecontent/InputLocationMessageContent.java",
+      "sha256": "f2fe2429cf3bd594593ea7728f55627042b13f24ea89ff840287ed928df0ff7f",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/inlinequery/inputmessagecontent/input_location_message_content.rs"
+    },
+    {
+      "java": "api/objects/inlinequery/inputmessagecontent/InputMessageContent.java",
+      "sha256": "ef35f53592ff28dc7993d04659d552837910e15368b7aaf377c05fdcf6968502",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/inlinequery/inputmessagecontent/input_message_content.rs"
+    },
+    {
+      "java": "api/objects/inlinequery/inputmessagecontent/InputSharedWidgetMessageContent.java",
+      "sha256": "0c3fb77b250884e19d25eb81707d49310ba64e21fdf7ea26ec621f05b258b4f7",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/inlinequery/inputmessagecontent/input_shared_widget_message_content.rs"
+    },
+    {
+      "java": "api/objects/inlinequery/inputmessagecontent/InputTextMessageContent.java",
+      "sha256": "c742157dc89339a6359bb331f4c0d88f9feb5af4fbf4d579c978de36a1e19340",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/inlinequery/inputmessagecontent/input_text_message_content.rs"
+    },
+    {
+      "java": "api/objects/inlinequery/inputmessagecontent/InputWidgetMessageContent.java",
+      "sha256": "4a776a828b3c76e16273c487f00095b9ae77cc83ab3c9d2f9f2c60f38fe1b6c7",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/inlinequery/inputmessagecontent/input_widget_message_content.rs"
+    },
+    {
+      "java": "api/objects/inlinequery/result/InlineQueryResult.java",
+      "sha256": "281c75de365327ed0df989cfbdd0034402c4d2b6d8ce8dfb9487e8ffcc6bd459",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/inlinequery/result/inline_query_result.rs"
+    },
+    {
+      "java": "api/objects/inlinequery/result/InlineQueryResultArticle.java",
+      "sha256": "852a5069bca0b32105df9fc36f3c4c128e5e92d634b6a47e4ae667a923f278d5",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/inlinequery/result/inline_query_result_article.rs"
+    },
+    {
+      "java": "api/objects/inlinequery/result/InlineQueryResultAudio.java",
+      "sha256": "86c8f2c5ce9d6facddd8d6cc64aa154d163f4468afcb5703bdc8ceb3355c12f3",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/inlinequery/result/inline_query_result_audio.rs"
+    },
+    {
+      "java": "api/objects/inlinequery/result/InlineQueryResultGif.java",
+      "sha256": "3fd076b674788c0ef379fffe2fbd776625db8f873c8bb64136a2efa4617240dd",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/inlinequery/result/inline_query_result_gif.rs"
+    },
+    {
+      "java": "api/objects/inlinequery/result/InlineQueryResultPhoto.java",
+      "sha256": "89796d6a615e3c211a1c6e2d8f5b869a8dce68783d77f0ed196fa7d8bcd5d66a",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/inlinequery/result/inline_query_result_photo.rs"
+    },
+    {
+      "java": "api/objects/inlinequery/result/InlineQueryResultVideo.java",
+      "sha256": "902ee78d76f663e3641c868c324cdfbd93a5f3080cbfc72d724930c5032fa071",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/inlinequery/result/inline_query_result_video.rs"
+    },
+    {
+      "java": "api/objects/inlinequery/result/InlineQueryResultsButton.java",
+      "sha256": "500d9a01fccc363401a6bab098156c6cfa06b15852b7a961d83f7d5b985796ca",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/inlinequery/result/inline_query_results_button.rs"
+    },
+    {
+      "java": "api/objects/managedbots/BotAccessSettings.java",
+      "sha256": "a10277f580a5abe4d04f47c77404cc4dd868c069fbf4f3816ad76d6800eee2e6",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/managedbots/bot_access_settings.rs"
+    },
+    {
+      "java": "api/objects/managedbots/ManagedBotCreated.java",
+      "sha256": "0510e63377cfc3a003801ef8824fa5a4aed1c3e215dac7dacac07c693bfddffb",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/managedbots/managed_bot_created.rs"
+    },
+    {
+      "java": "api/objects/managedbots/ManagedBotUpdated.java",
+      "sha256": "b4406a60021a6fb21fc0e65a1194306e86e8729fdd14ae49b7b657d389b2a1fd",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/managedbots/managed_bot_updated.rs"
+    },
+    {
+      "java": "api/objects/managedbots/PreparedKeyboardButton.java",
+      "sha256": "1f6e887cb43f2d9b508f15226f19a7f56bc316a5204a1fcbb688f76ff0104471",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/managedbots/prepared_keyboard_button.rs"
+    },
+    {
+      "java": "api/objects/media/InputMedia.java",
+      "sha256": "3751329dcc5d6852d68052f4ba130f2082a0e65fd282a5f27452b68fca701e76",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/input_media.rs"
+    },
+    {
+      "java": "api/objects/media/InputMediaAudio.java",
+      "sha256": "7389ed62993c33a52a3d7dbecd65a14704c1388376858cdb1d4ca46c144d4b87",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/input_media_audio.rs"
+    },
+    {
+      "java": "api/objects/media/InputMediaDocument.java",
+      "sha256": "48071affe6b77564437f291f96b25849d684b36749dca5b0a0c9dc3dfb34cfcf",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/input_media_document.rs"
+    },
+    {
+      "java": "api/objects/media/InputMediaPhoto.java",
+      "sha256": "7135629eee7359d5abb9457862643e4bdb16df662772165af7d84aa4233fb71a",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/input_media_photo.rs"
+    },
+    {
+      "java": "api/objects/media/InputMediaVideo.java",
+      "sha256": "6d22631496ff5c1af4717164b0d8cf4310cd987c9daed6da821d2ecc519bcfa1",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/input_media_video.rs"
+    },
+    {
+      "java": "api/objects/media/InputPaidMedia.java",
+      "sha256": "550a71f9a7c7c7c85c4733ab7cf7a42012260eefec19c702499f425c537c16c4",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/input_paid_media.rs"
+    },
+    {
+      "java": "api/objects/media/InputPaidMediaImpl.java",
+      "sha256": "97651bddff4bbd26aa7c53e2ee1d3554fe74acc17c4891bbe81c154c43199299",
+      "coverage": "rust-equivalent",
+      "rust": "src/api/objects/media/input_paid_media.rs"
+    },
+    {
+      "java": "api/objects/media/PaidMedia.java",
+      "sha256": "0b204a45673dd1e824f4c63311f196713c0d0e27c275fe67262cc7645fb6bef0",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/paid_media.rs"
+    },
+    {
+      "java": "api/objects/media/PaidMediaImpl.java",
+      "sha256": "4e29ae86e43a9e67b39b19eb5bbfb97c35fffd3d445cee527d78db6ad309f750",
+      "coverage": "rust-equivalent",
+      "rust": "src/api/objects/media/paid_media.rs"
+    },
+    {
+      "java": "api/objects/media/PaidMediaInfo.java",
+      "sha256": "c3dffb009afaece51ef54ee1e9cec05d51f955dccb964135dc74a861c19ce052",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/media/paid_media_info.rs"
+    },
+    {
+      "java": "api/objects/menubutton/MenuButton.java",
+      "sha256": "717b57f9cc83213b78c79afa0f603bbdf87a9e5d4500a027bb105189ca699243",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/menubutton/menu_button.rs"
+    },
+    {
+      "java": "api/objects/menubutton/MenuButtonCommands.java",
+      "sha256": "b539e72a52e227120f4726bb7665b09c4d40af769983cf37d48e9e5e02a38fab",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/menubutton/menu_button_commands.rs"
+    },
+    {
+      "java": "api/objects/menubutton/MenuButtonDefault.java",
+      "sha256": "c310a140abab20645dfc4b204099abd7bd939737503ca215c76fa8f3bdf5f5df",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/menubutton/menu_button_default.rs"
+    },
+    {
+      "java": "api/objects/menubutton/MenuButtonWebApp.java",
+      "sha256": "96e1ce28377340c47cbc79f22ddeb7eb412e0373e42ca8e8440e489f6e45c871",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/menubutton/menu_button_web_app.rs"
+    },
+    {
+      "java": "api/objects/message/EphemeralMessageParameters.java",
+      "sha256": "b4c72181faa3ee1071f4c4a75d832d87df821ee1052733fb121aae5f2e821d29",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/message/ephemeral_message_parameters.rs"
+    },
+    {
+      "java": "api/objects/message/ExternalReplyInfo.java",
+      "sha256": "ff457068c28ed11933a93b266c1c7addd43eefc19c58b1b74a6353e5f4ce5c2c",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/message/external_reply_info.rs"
+    },
+    {
+      "java": "api/objects/message/InaccessibleMessage.java",
+      "sha256": "a2c4e29824a7e806ab582a557f4b96ee69031719f0a0211f7a3cb64306a03831",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/message/inaccessible_message.rs"
+    },
+    {
+      "java": "api/objects/message/MaybeInaccessibleMessage.java",
+      "sha256": "757fed4a53a51aa65a0c48dc70fb8e2d5d0cd8d71ebf53820f51f0507b413f83",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/message/maybe_inaccessible_message.rs"
+    },
+    {
+      "java": "api/objects/message/Message.java",
+      "sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/message/message.rs"
+    },
+    {
+      "java": "api/objects/message/MessageEntity.java",
+      "sha256": "14bfa3bca28e2e306adc7f60a6678dee548e70d9d363c24044a19e29c699b259",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/message/message_entity.rs"
+    },
+    {
+      "java": "api/objects/message/PaidMessagesWaived.java",
+      "sha256": "beb5d63bd571b65be980626e66b799af01943b4192797cd500e5deb5157e3276",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/message/paid_messages_waived.rs"
+    },
+    {
+      "java": "api/objects/message/TextQuote.java",
+      "sha256": "8bdb4a00612b83f6ec8b9a85480fd82366dc919ce11776c45713a637f74bc431",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/message/text_quote.rs"
+    },
+    {
+      "java": "api/objects/message/origin/MessageOrigin.java",
+      "sha256": "7422eb20023aa2ba7cfd3d443486803124d6a6d1d8ecb04e975eb60c18765e24",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/message/origin/message_origin.rs"
+    },
+    {
+      "java": "api/objects/passport/PassportData.java",
+      "sha256": "9f36ac5744eace00a6ba45b885af8f4142a3bf14ae2343005c3924d8541f9509",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/passport/passport_data.rs"
+    },
+    {
+      "java": "api/objects/passport/PassportElementError.java",
+      "sha256": "68c8835c3bdd4a9c59e10e5aa7289cd37dda81a180e5d965a401dd3b27afa241",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/passport/passport_element_error.rs"
+    },
+    {
+      "java": "api/objects/payments/BotSubscriptionUpdated.java",
+      "sha256": "0653a23e896ec2a93b7547100baa5c6b6636f278f713e629a1543d82fc946c2c",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/payments/bot_subscription_updated.rs"
+    },
+    {
+      "java": "api/objects/payments/Invoice.java",
+      "sha256": "f5cba68e5c1ddb564bb8c56a8d13f401a2778b8ffcd9c4b5ef7908aca2393bdd",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/payments/invoice.rs"
+    },
+    {
+      "java": "api/objects/payments/LabeledPrice.java",
+      "sha256": "1229e3914e24c023dc54589e810b9a56ed5729a849288e09c1d2cf03cef2c2c1",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/payments/labeled_price.rs"
+    },
+    {
+      "java": "api/objects/payments/RefundedPayment.java",
+      "sha256": "d227df10e8ae111deadc2eb3be72e6e6bc91e0eea92e16dd50e65f3aee7fe2a5",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/payments/refunded_payment.rs"
+    },
+    {
+      "java": "api/objects/payments/ShippingOption.java",
+      "sha256": "e06d7a85a6aec5ecee0b7d1f0d1aec621412ac959a47ae3ab83e06ddfd03f722",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/payments/shipping_option.rs"
+    },
+    {
+      "java": "api/objects/payments/StarBalance.java",
+      "sha256": "647a8397ce9d05dc9d4b0b2702f6533eee78d902280705dedfb57c98d99b86f1",
+      "coverage": "deferred-schema-conflict",
+      "reason": "Legacy balance field conflicts with current StarAmount amount/nanostar_amount."
+    },
+    {
+      "java": "api/objects/payments/StarTransaction.java",
+      "sha256": "8c0f0ae92bf2a12bd7ad7a4469fe50b7fb08c3a3db34ceffc100042c892995dd",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/payments/star_transaction.rs"
+    },
+    {
+      "java": "api/objects/payments/SuccessfulPayment.java",
+      "sha256": "6c1076380cb9e6ca232934855fe456677f1da6d184535419f7e3f3513ede8054",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/payments/successful_payment.rs"
+    },
+    {
+      "java": "api/objects/polls/InputPollOption.java",
+      "sha256": "90b032a17165db1895f39568051a74fa6cb51c7f7e1c8515672cb3512df8f88e",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/polls/input_poll_option.rs"
+    },
+    {
+      "java": "api/objects/polls/Poll.java",
+      "sha256": "a02b0f3470fc54eac7e4f35bb83e45196412c8be7c6a9a059dd1014cded3a384",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/polls/poll.rs"
+    },
+    {
+      "java": "api/objects/polls/PollMedia.java",
+      "sha256": "7ed95a271128cddd77c438dd6cdf3c5d300dd56d0f92aef66e8a8633ff0fb72e",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/polls/poll_media.rs"
+    },
+    {
+      "java": "api/objects/polls/PollOption.java",
+      "sha256": "b3772a8480690413dd3d3f2d77736548d14c200e6e2e04569520ba45b1749cc0",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/polls/poll_option.rs"
+    },
+    {
+      "java": "api/objects/polls/PollOptionAdded.java",
+      "sha256": "0c05f87245fefd21c0d50933aa51b4628be9cad81536976d25a9c91a7dfed131",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/polls/poll_option_added.rs"
+    },
+    {
+      "java": "api/objects/polls/PollOptionDeleted.java",
+      "sha256": "b73ac2b5282dabd93d59209152b6b607fd1a9f3daee9daddad95dbc4e4f4db70",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/polls/poll_option_deleted.rs"
+    },
+    {
+      "java": "api/objects/reactions/ReactionType.java",
+      "sha256": "fcad13c893bb4d3eb7c6e3a64a9a50cf59143f0a28ce00f9974392763d874cb0",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/reactions/reaction_type.rs"
+    },
+    {
+      "java": "api/objects/reactions/ReactionTypeCustomEmoji.java",
+      "sha256": "547244101bdc2c9e52ebb0f58533f933d9750681487343bd0786cb71fa98f581",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/reactions/reaction_type_custom_emoji.rs"
+    },
+    {
+      "java": "api/objects/reactions/ReactionTypeEmoji.java",
+      "sha256": "16794eec32f714d3e860f407508091d0536432e56509adf5993ffd58741e4c79",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/reactions/reaction_type_emoji.rs"
+    },
+    {
+      "java": "api/objects/reactions/ReactionTypePaid.java",
+      "sha256": "ec1f349be2fb38c4b69f178f7b16b236ff8022a0f4f490cf2c29c34cbb5c3df6",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/reactions/reaction_type_paid.rs"
+    },
+    {
+      "java": "api/objects/replykeyboard/InlineKeyboardMarkup.java",
+      "sha256": "668e17ed57c5f6337a98c6efe21634f1b10aec747a2a78fa4d8f0d876ea56e9b",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/replykeyboard/buttons/inline_keyboard_markup.rs"
+    },
+    {
+      "java": "api/objects/replykeyboard/ReplyKeyboard.java",
+      "sha256": "0b64d8528139c4fe06d753e03fa4bf38bd704e49b65ac0f176ec1fe2154ae250",
+      "coverage": "rust-equivalent",
+      "rust": "src/api/meta/support.rs"
+    },
+    {
+      "java": "api/objects/replykeyboard/ReplyKeyboardMarkup.java",
+      "sha256": "fcd5a172cc1e7a50913e4e3a20a92fc94095ece64c14649bedc5718d15a002d3",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/replykeyboard/buttons/reply_keyboard_markup.rs"
+    },
+    {
+      "java": "api/objects/replykeyboard/ReplyKeyboardRemove.java",
+      "sha256": "2155a7961f13288ccc5e491c67fa39005535f4a8c14840a1e599afda89106893",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/replykeyboard/reply_keyboard_remove.rs"
+    },
+    {
+      "java": "api/objects/replykeyboard/buttons/CopyTextButton.java",
+      "sha256": "80ed5856de998fa7cd68c23153acf0723c938b44c9cb3a9a2b33aa6f8f6f07a0",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/replykeyboard/buttons/copy_text_button.rs"
+    },
+    {
+      "java": "api/objects/replykeyboard/buttons/InlineKeyboardButton.java",
+      "sha256": "1dc6e281b9cd3037f420153e310032f72f050294f84e2a2607871f9bb5499e0d",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/replykeyboard/buttons/inline_keyboard_button.rs"
+    },
+    {
+      "java": "api/objects/replykeyboard/buttons/InlineKeyboardRow.java",
+      "sha256": "7e1895d6edc55ba3b0cba2a1084922889c11a113b5c07819591d0770324c8406",
+      "coverage": "rust-equivalent",
+      "rust": "src/api/objects/replykeyboard/buttons/inline_keyboard_markup.rs"
+    },
+    {
+      "java": "api/objects/replykeyboard/buttons/KeyboardButton.java",
+      "sha256": "2d0d37583ce9756a0a06a0fb41cd30b257366e688fdb10fd1a186e0fc363450c",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/replykeyboard/buttons/keyboard_button.rs"
+    },
+    {
+      "java": "api/objects/replykeyboard/buttons/KeyboardButtonRequestChat.java",
+      "sha256": "404f18db453ba1186ce72a02f3bae5fd435ecaf8fc50f909f279c49066b746ad",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/replykeyboard/buttons/keyboard_button_request_chat.rs"
+    },
+    {
+      "java": "api/objects/replykeyboard/buttons/KeyboardButtonRequestManagedBot.java",
+      "sha256": "13aae23b1547cf2e39da24201c0be9315f9a0ff708a052aba5b0cd632da99c70",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/replykeyboard/buttons/keyboard_button_request_managed_bot.rs"
+    },
+    {
+      "java": "api/objects/replykeyboard/buttons/KeyboardButtonRequestUser.java",
+      "sha256": "bcef60d2639ff37428f460051721f19eefa5b82641f2e5dc1d9728d3cc19f3ab",
+      "coverage": "deferred-schema-conflict",
+      "reason": "Legacy singular request_user differs from official request_users."
+    },
+    {
+      "java": "api/objects/replykeyboard/buttons/KeyboardRow.java",
+      "sha256": "b06fad29dcea1950933bff82d599edd7e1aee10f24bdb8395de473d955b11646",
+      "coverage": "rust-equivalent",
+      "rust": "src/api/objects/replykeyboard/buttons/reply_keyboard_markup.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlock.java",
+      "sha256": "d1b79695c6634a6546cf2f104f1e9ee6c7d60d6aec33489209a000273d6c6e1e",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockAnchor.java",
+      "sha256": "7a40d99678abd9d40283640ef9e2fc632cda980a4b545bdff6d1c43b1429f931",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_anchor.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockAnimation.java",
+      "sha256": "d6ac9ce832850aa27c91e8ecb489f82f9e2c0656b2ef4cf73200a623d3b556f9",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_animation.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockAudio.java",
+      "sha256": "580124ca366ce6627615785e8faf705b38a78868ad7d0a61141d5a4111f8626b",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_audio.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockBlockQuotation.java",
+      "sha256": "6724c354e04bd551be67de73585e9e41efa900963d72dd2280191bc47f3b5d5c",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_block_quotation.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockButtons.java",
+      "sha256": "4c48ecf9c7c9dd50ac6dea949a91696c2febc37ff6f891379de34e90d6d2699d",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_buttons.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockCollage.java",
+      "sha256": "85480278516e53db677da7f2931ee9ce5c94fbc53b8a9b375963d79ea6e8a57c",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_collage.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockDetails.java",
+      "sha256": "d99be23bdf9a326dfbf63d4bfa8fac261a497747856afec5943b1b03d8c8d69f",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_details.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockDivider.java",
+      "sha256": "788407308ae337f0a328297c7606ba1a68ef92aa727d18ebf71c346094a2b33c",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_divider.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockDocument.java",
+      "sha256": "f6d755cd4df1d00395be0b67f4749a81bb2da776fc58854b253fbbf91562609d",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_document.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockExpandableBlockQuotation.java",
+      "sha256": "aa131d21d484f15216aa3e112f024afed781e5aa14dd0e2e0731a3daaedc9496",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_expandable_block_quotation.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockFooter.java",
+      "sha256": "b64dc0ae8dfe6239d0fc5fcaa0625595fc56a183dc8f6eabc667e6c1534ae9b3",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_footer.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockHeading.java",
+      "sha256": "f9f8aed5bfacc61e1edcd3f6ea76fa82ca93f09563a19516407098eb63f6bc09",
+      "coverage": "rust-equivalent",
+      "rust": "src/api/objects/richmessage/input_rich_block_section_heading.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockList.java",
+      "sha256": "e0bb15898e6cbbaef93eb315968ffb253bdd91a42101665d0427ea1f1d744dc0",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_list.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockListItem.java",
+      "sha256": "01a8d36f42e7ea693a73035bd902dec6b13187ba6b0d3a9747b58e2ffac12552",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_list_item.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockMap.java",
+      "sha256": "3fbbe5e569e9bc4e3cc9367c8412d2fa57f1111fe3794490e8371072f712ff92",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_map.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockMathematicalExpression.java",
+      "sha256": "5c0561bb726c6ce7cbdd4b153f8d846239905b9ab118b03b4b1e65317602b381",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_mathematical_expression.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockParagraph.java",
+      "sha256": "a8302be6900d5bccaeed7c87625547be6d743af970adfec063f208f4c21aefed",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_paragraph.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockPhoto.java",
+      "sha256": "0149e87c603d958462a491589aabbba26eccbde727becf09d4dea85649352a17",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_photo.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockPreformatted.java",
+      "sha256": "36d1682e076b1da7035272d5a757b6989b35968e43e5906b82bc921f46935be9",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_preformatted.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockPullQuotation.java",
+      "sha256": "1655f02391c8074d58b180d74625dfc8be4d1dfced58497dd2e3eca886ad8c0e",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_pull_quotation.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockSlideshow.java",
+      "sha256": "0bda7dc9ecd6fc99e8582314493c20b00b9abcc22dd3fdcc6e890f4e571e61e6",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_slideshow.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockTable.java",
+      "sha256": "cdf52941c521a2f7128939a35dfae94f516a2ccfa30e66c8014aaa9f70ba6263",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_table.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockThinking.java",
+      "sha256": "d003015fc02c0d92e0488fab6e7aa21fea912f56e472061e6a4aac071bb317ba",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_thinking.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockVideo.java",
+      "sha256": "b50cbf4d43e63cb90f983e606a05078267afb83ce15b4823de939d663382c50e",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_video.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichBlockVoiceNote.java",
+      "sha256": "28cd4dff7e4a8e8a1d82e474477e80c3a85d2c34f34680533f13f9d8c40193fd",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_block_voice_note.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichMessage.java",
+      "sha256": "fbd9ececf5be90123227ed9c1730c0b52ff413d9262f1a09d70b3f62aad0555c",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_message.rs"
+    },
+    {
+      "java": "api/objects/richmessage/InputRichMessageMedia.java",
+      "sha256": "a947dfb51d486ed5d889388afb84336a0313c718b8c0d45a6448b1589524aceb",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/richmessage/input_rich_message_media.rs"
+    },
+    {
+      "java": "api/objects/richtext/RichTextValue.java",
+      "sha256": "d3ed69e978d20994d549f0a038062b4f345f0aaf029d10deb7614a192aeb3297",
+      "coverage": "rust-equivalent",
+      "rust": "src/api/objects/richtext/rich_text.rs"
+    },
+    {
+      "java": "api/objects/stickers/MaskPosition.java",
+      "sha256": "65ac7fada5ba3e593304a4248bc25680bc0dcce3f37eb6ae313da2076ad73aff",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/stickers/mask_position.rs"
+    },
+    {
+      "java": "api/objects/stickers/Sticker.java",
+      "sha256": "858df847fa1f6aca8a2bd976058ebcf467e692dc2f2b81e44bdbfa75e6068dd8",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/stickers/sticker.rs"
+    },
+    {
+      "java": "api/objects/stickers/StickerSet.java",
+      "sha256": "540379a918c7372b77f580a55f30f9fe91a15e0d12966bc5349203df0519f01a",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/stickers/sticker_set.rs"
+    },
+    {
+      "java": "api/objects/system/ChatShared.java",
+      "sha256": "466e71834087cbd7689288474bdc0a862597fc1f6cf0b5848e6c3dde4bfa1f38",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/system/chat_shared.rs"
+    },
+    {
+      "java": "api/objects/system/ProximityAlertTriggered.java",
+      "sha256": "4487c4039df62bd4b132ed7305f1f1e91a8bda61711bbbdcbd81d7b09d444a5b",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/system/proximity_alert_triggered.rs"
+    },
+    {
+      "java": "api/objects/system/Story.java",
+      "sha256": "3accc4d1f02019e29c89d5b9dc63d143b8ee3c3a67530b445f8b2c4b95ab9d8b",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/system/story.rs"
+    },
+    {
+      "java": "api/objects/system/SystemMessages.java",
+      "sha256": "bbeaf3eb223c6943a2cefe2c703ffeb8853443148c54aa0fe1ad6b8320ac9e88",
+      "coverage": "rust-equivalent",
+      "rust": "src/util/message_utils.rs"
+    },
+    {
+      "java": "api/objects/system/UsersShared.java",
+      "sha256": "ee2bf33debb0283976f82ad75bcc9d90e73daf15babd05a17658e81e1237e894",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/system/users_shared.rs"
+    },
+    {
+      "java": "api/objects/theme/ChatShareTheme.java",
+      "sha256": "67fb31a982403016c945e18028bb58c711cbe244f0c07d586b3f9b5863d32759",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/theme/chat_share_theme.rs"
+    },
+    {
+      "java": "api/objects/theme/ChatShareThemeBackdrop.java",
+      "sha256": "8bc5bf62f4e4d4a22c09665e766cb0845ede914070a1791429618f850e1e1b7e",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/theme/chat_share_theme_backdrop.rs"
+    },
+    {
+      "java": "api/objects/theme/ChatShareThemeBackdrops.java",
+      "sha256": "d2bd006331f1b02dcd22fafe658ce56f03a683e978b5fb3112704fe5135c296a",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/theme/chat_share_theme_backdrops.rs"
+    },
+    {
+      "java": "api/objects/theme/ChatShareThemeEmoji.java",
+      "sha256": "478aeab94bcfa0770d3b34a678dbc3b7c06c2cab93b4f6f84da39a82a5c2fcf6",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/theme/chat_share_theme_emoji.rs"
+    },
+    {
+      "java": "api/objects/theme/ChatShareThemeUniqueGift.java",
+      "sha256": "e246eca7708ba6e196d1559ad7ca6125ce898120dec548e8202f07904bc9d28c",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/theme/chat_share_theme_unique_gift.rs"
+    },
+    {
+      "java": "api/objects/theme/EmojiType.java",
+      "sha256": "f9fee63e25d533d14a75b4709d9797670c999c582273d74996c5e7f8e7a06636",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/theme/emoji_type.rs"
+    },
+    {
+      "java": "api/objects/theme/EmojiTypeCustomEmoji.java",
+      "sha256": "708d96e90f03be874f58a44e1fedb5fcfe1048cf288945397f4a47ffd108efb8",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/theme/emoji_type_custom_emoji.rs"
+    },
+    {
+      "java": "api/objects/theme/EmojiTypeEmoji.java",
+      "sha256": "14c0f31923a0a71c3e8f9312f5cda6ed633eac9f40433c5ad4f60e5d9f1f15a0",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/theme/emoji_type_emoji.rs"
+    },
+    {
+      "java": "api/objects/ton/AreaPosition.java",
+      "sha256": "679d23872a94e35b5676ec0816c65cef6d714c636cb5c59aaf8b4490a5d5e2c7",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/ton/area_position.rs"
+    },
+    {
+      "java": "api/objects/ton/RichTextTonAddress.java",
+      "sha256": "b79b134b231dddf31c640dde3124b9b17dd4b36d6c74bd4a4104710a2191cfae",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/ton/rich_text_ton_address.rs"
+    },
+    {
+      "java": "api/objects/ton/TonNft.java",
+      "sha256": "1dc152480f209bee61754f7617384c5e359bad5745626ddf02c1258bdba2d850",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/ton/ton_nft.rs"
+    },
+    {
+      "java": "api/objects/ton/TonNftAttribute.java",
+      "sha256": "823d6883a7e38607a2e996c9c70f5d2b1762270d07462dcf81e3d123c471ab01",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/ton/ton_nft_attribute.rs"
+    },
+    {
+      "java": "api/objects/ton/TonWalletCard.java",
+      "sha256": "4526846bcfbd28e7372817a06e06f7a64ae2dcc77c34e99e2264c381b45215fc",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/ton/ton_wallet_card.rs"
+    },
+    {
+      "java": "api/objects/ton/TonWalletCardSticker.java",
+      "sha256": "218b9638ddc2bb95f789cf5b68b0e618693825409765de61ff0a0fca04e1287c",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/ton/ton_wallet_card_sticker.rs"
+    },
+    {
+      "java": "api/objects/ton/TonWalletTransfer.java",
+      "sha256": "f15509d540289736634d7a72bc336478e894b769da208886fd065bdbf89443ed",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/ton/ton_wallet_transfer.rs"
+    },
+    {
+      "java": "api/objects/webapp/WebAppData.java",
+      "sha256": "21aa9189510c64567df40d2eff7aa315096989c457835dc2c17590efe3f24020",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/webapp/web_app_data.rs"
+    },
+    {
+      "java": "api/objects/webapp/WebAppInfo.java",
+      "sha256": "18fcea0b46552f37d52b63a530a3a9a632708e4fce000ec91331b1f7f669200e",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/webapp/web_app_info.rs"
+    },
+    {
+      "java": "api/objects/widget/SharedWidgetQuery.java",
+      "sha256": "b1a50cef4a121af4fabc96a8fa0832aedd186bd595f1927e3d0c5a769c951926",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/widget/shared_widget_query.rs"
+    },
+    {
+      "java": "api/objects/widget/Widget.java",
+      "sha256": "f1ed57b25d8e92e2177bb030d4f9e621e9c18c790226dec2822e9b6b36b23366",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/widget/widget.rs"
+    },
+    {
+      "java": "api/objects/widget/WidgetLimits.java",
+      "sha256": "3060745b2f1c4174753a02911b9cf70c41bb8fe1188853075c295f26162ae107",
+      "coverage": "rust-equivalent",
+      "rust": "src/api/validation/mod.rs"
+    },
+    {
+      "java": "api/objects/widget/WidgetQuery.java",
+      "sha256": "c70a70002217d109486aadfbaaf6469bbeaf3af01f049c2bec6faf126543b9c3",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/widget/widget_query.rs"
+    },
+    {
+      "java": "api/objects/widget/WidgetQueryType.java",
+      "sha256": "f5bf0da815c76c9a998a737be2399b5e2a527840cea7b4be6f81fa3fcba0bbca",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/widget/widget_query_type.rs"
+    },
+    {
+      "java": "api/objects/widget/WidgetQueryTypeData.java",
+      "sha256": "23fc55bcadc1f47dd725a3958edf9c08766982e14a69d6acc641dceaaa185a9e",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/widget/widget_query_type_data.rs"
+    },
+    {
+      "java": "api/objects/widget/WidgetQueryTypeSentTransaction.java",
+      "sha256": "21d7b28eb504eb354667a8ff36a02653b6bffca257fcfcef66df426f9b1fb88a",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/widget/widget_query_type_sent_transaction.rs"
+    },
+    {
+      "java": "api/objects/widget/WidgetQueryTypeSignData.java",
+      "sha256": "196bbb946faf54030ab8d8e2c56a786a04db0e7025fcbb39d6f4f170d854acb1",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/widget/widget_query_type_sign_data.rs"
+    },
+    {
+      "java": "api/objects/widget/WidgetQueryWallet.java",
+      "sha256": "29eddabc161bea1562bb427b6ce9efb8f3ed4a9e1cedfa9fb8854bbdace1f752",
+      "coverage": "typed-object",
+      "rust": "src/api/objects/widget/widget_query_wallet.rs"
+    },
+    {
+      "java": "api/utils/NyagramJson.java",
+      "sha256": "d0f38b2bd3582faf0333fc48e90e1175653e899f500a4622dbe794b7994c9c0a",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/api"
+    },
+    {
+      "java": "bot/processor/CommandProcessor.java",
+      "sha256": "0831a237017a451e13d77538f37622e0ea86149484f4d0a64a5494cb32e6e128",
+      "coverage": "rust-equivalent",
+      "rust": "src/bot/processor/mod.rs"
+    },
+    {
+      "java": "callback/CallbackDispatcher.java",
+      "sha256": "7ad38b81cd2768e11c59ab9ab6627da7fa275ac01f5cbf4161bf42b76c20535b",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/callback"
+    },
+    {
+      "java": "callback/CallbackMeta.java",
+      "sha256": "d1e69cd9ba63a50a5c8aa9e9f82f9fbe1307a7b6ce6696b85613d72ef25a669a",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/callback"
+    },
+    {
+      "java": "callback/CallbackPatternParser.java",
+      "sha256": "fff67b03ed973085788bc15591489cdd5f8447dec0a0501c0eec03e3f9be2186",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/callback"
+    },
+    {
+      "java": "callback/CallbackRegistry.java",
+      "sha256": "68de05c66aefdf05ed0dd72cad0268650ccae2c6a236dbdbc1e3aa524dc40a2a",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/callback"
+    },
+    {
+      "java": "callback/annotation/Callback.java",
+      "sha256": "3c7468eed413565a511ac1db53c4dc99324a80cb7a8068f1977b38e80c832889",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/callback"
+    },
+    {
+      "java": "callback/annotation/CallbackVar.java",
+      "sha256": "be67d6f315001e34061a4841c3405c3d2ab644fd896126b123b46e78f92c698e",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/callback"
+    },
+    {
+      "java": "client/AdvancedMultipartBuilder.java",
+      "sha256": "cc3330cba825dceb02e3b636c0366a9ccb8165e8cd79c55e52cb7964b7e6a912",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/client"
+    },
+    {
+      "java": "client/AutoMultipartBuilder.java",
+      "sha256": "90c34319e2bb840241ffcc484f2525b3d443b29889c8efb91b21860ba2ac1e34",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/client"
+    },
+    {
+      "java": "client/NyagramClient.java",
+      "sha256": "0fc9396d1f35d9483fb68925d512c99857f6dcf4bf8b346dacbb49dc1f9fb8df",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/client"
+    },
+    {
+      "java": "client/SpringMultipartBuilder.java",
+      "sha256": "a38bf0c0bfafff586abd5fcffd86c1291aea86b41b1a1f4713e890c9a1c4faee",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/client"
+    },
+    {
+      "java": "client/StreamingMultipartFile.java",
+      "sha256": "37763e3811e4ed8d31280b6ca06ff4581a3f4b9c517696e961fd8d390190d772",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/client"
+    },
+    {
+      "java": "client/TelegramResponse.java",
+      "sha256": "ec1d8166de20e1ba20a63e79bfb0d953a3025a376872b4914c63eae3a0bc1365",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/client"
+    },
+    {
+      "java": "client/proxy/DynamicProxyClientHttpRequestFactory.java",
+      "sha256": "d9aeded979e35ddc4f58eb175967298c2150c877cb026c518e3ca26adfbd333e",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/client"
+    },
+    {
+      "java": "client/proxy/NyagramProxy.java",
+      "sha256": "5ac1839fb7963df07cb5f38b8fb6b29879c5dc8edb447ec3cb5c6f1fc5159d73",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/client"
+    },
+    {
+      "java": "client/proxy/NyagramProxyProvider.java",
+      "sha256": "5fc0c5ea384b544dd1c2b1ec4ebb2a4552f87173c4308b491243ba10712ddf22",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/client"
+    },
+    {
+      "java": "client/proxy/ProxyAuthenticator.java",
+      "sha256": "3d1561dd8a6d62be7b3c642cddbd436aa5b73755530b74fc4bcecddf7cde6c84",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/client"
+    },
+    {
+      "java": "client/proxy/ProxyContextHolder.java",
+      "sha256": "0aa459be23b7a859b527054f26d92fefcb6193d4277068f657fe7b2d896c01d1",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/client"
+    },
+    {
+      "java": "client/retry/BackoffStrategy.java",
+      "sha256": "4bd0aab856c0d9962f25461e6be9d8fc7232d9768daaaeb5e7ac08953050ab8f",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/client"
+    },
+    {
+      "java": "client/retry/ExponentialBackoffStrategy.java",
+      "sha256": "4e1f4c0566f5df30808f23034c0c878008ddf5b652b21c6bc303e4dc1dd97afd",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/client"
+    },
+    {
+      "java": "command/BotCommand.java",
+      "sha256": "d59008c475d1616679c3fd89eda4420ba7dcbe6df0ab94fa633383e5a0229da8",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/command"
+    },
+    {
+      "java": "command/CommandArgument.java",
+      "sha256": "c9430435764fd9bf0de63b862f6dc8ededc4d98f9db6752cc70ff70387d1ebf9",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/command"
+    },
+    {
+      "java": "command/CommandContext.java",
+      "sha256": "03cf92eb521f029bedb21e3dd193ac96a18c644420d724f8ea033f3348e080be",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/command"
+    },
+    {
+      "java": "command/CommandHandler.java",
+      "sha256": "e14ac0a612adbe9388b1b9da492506db9e087aba5a1a6d4657175d313d71a76a",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/command"
+    },
+    {
+      "java": "command/Flag.java",
+      "sha256": "aa053287db7463ade997bafe8321f863e0499e77344c0d8429de7553a7e2c9b7",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/command"
+    },
+    {
+      "java": "config/NyagramAutoConfiguration.java",
+      "sha256": "4ada783159279e09cf44343bacfff7314a7d6ab7c36785edc91f2d375d662ec9",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/config"
+    },
+    {
+      "java": "config/NyagramConfig.java",
+      "sha256": "469be4078d3f2afc2b9c00ee791d3ea1a934d9f519657d7d8c92d6eb4fa3665f",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/config"
+    },
+    {
+      "java": "config/NyagramProperties.java",
+      "sha256": "9c4f1ae83f41dc46c31fb0bb796dca56070b3ca0e6408ef0e68dc060392b534e",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/config"
+    },
+    {
+      "java": "config/NyagramRedisConfig.java",
+      "sha256": "6ec493e4603614bcea75728f53deb8c5bdf6e3ce5f92e2e252180fb10015aed7",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/config"
+    },
+    {
+      "java": "context/BotContextHolder.java",
+      "sha256": "1cb2e4520b8e3a41dac085a0bbc2765ca87fc9a24b8785090321a7a41c04bd6d",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/command/command_context.rs"
+    },
+    {
+      "java": "context/BotTokenContext.java",
+      "sha256": "24d6f668dbff2be8dc8e46035d6baa2450d18ea7a37838fd5c59d98dcd3c7ec0",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/command/command_context.rs"
+    },
+    {
+      "java": "context/DefaultLogFormatter.java",
+      "sha256": "8682ce0a77787d6307ea145783a3ba1d580a213c37483f855e4e4c7a92c0f578",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/command/command_context.rs"
+    },
+    {
+      "java": "context/LogContextFormatter.java",
+      "sha256": "783e68159242c48bf86c4a5d646acf98867d31b108e4bb13f9c98c80a0ebf33f",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/command/command_context.rs"
+    },
+    {
+      "java": "core/ArgumentResolver.java",
+      "sha256": "3a24e4cbb1235e538fb207c164706eae764624971a43322fda567c48c7238e35",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/AsyncMode.java",
+      "sha256": "09743b84138571deb439a2a5d49c610b3d1b6b88bc314b760ea92b4ad87cee16",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/CommandResult.java",
+      "sha256": "520f2d92d924e40501dc8b32b99ea61a9ad5f24a4fba03ffbddf580edd29f629",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/NyagramUpdateChecker.java",
+      "sha256": "94cfcbfcb4f156182b710bf0d59ff97926d1b16a37f703a923717073b434cd7a",
+      "coverage": "rust-equivalent",
+      "rust": "src/core/update_checker.rs"
+    },
+    {
+      "java": "core/UpdateProcessor.java",
+      "sha256": "5c7fbdfb972a2f4d3393cd2f67707cec326135fed3c4f521cc7f21b1c38d1c4c",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/concurrency/BotConcurrencyStrategy.java",
+      "sha256": "a6d0cca01de08a8efde365a5bcaf86f545aa416721f08b3c74f8cf35c1d03cb1",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/concurrency/DefaultConcurrencyStrategy.java",
+      "sha256": "8e48b3dacfef275d1eb90621605f2ffa1ea790c2586258ef71989adba2eebf69",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/concurrency/ManualConcurrencyStrategy.java",
+      "sha256": "9152e2c1f3bbb263c2be0b37ac822c759cf63b91ab453ffe008806cc738cd500",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/concurrency/NyagramExecutor.java",
+      "sha256": "ff28466d1bd97796f1c709f117ef319e1ea8b01047f1ccde3c2aa2bece420de3",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/concurrency/NyagramExecutorConfig.java",
+      "sha256": "b53c2924e64c2592fde32b0296d21228985cf0b7274a583f359d886a5b52341a",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/impl/DefaultBaseUrlController.java",
+      "sha256": "13edbb0245dcc45f96e5f3f17481059561d41ef1d26e440ec60e6e720fb6dac9",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/impl/DefaultMissingArgumentHandler.java",
+      "sha256": "9ebeaf0ed7274c0fdc3cc0b2b240867d07aa24aa74129407f862ef137c2ad1be",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/polling/NyagramPoller.java",
+      "sha256": "f474663e34726591cb1c2bdd05cba58d64ce0b101f5e7fc09f62142f95a458ca",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/registry/CommandRegistry.java",
+      "sha256": "85c95bf68ed947aeba176e1ee506697ad296b8c303b3f8e82ef7b810c3302eb3",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/registry/EventRegistry.java",
+      "sha256": "f2314e79cbd82198891b14aa11369aeb2dd3889f4021b9b61358e4b05956a03f",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/resolver/DurationArgumentResolver.java",
+      "sha256": "fdd599ff318ab0ebccf0300c98575100523f167df6e06f078a6dc7d552668aa3",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/resolver/PrimitiveArgumentResolver.java",
+      "sha256": "750890e1a55a5eee45e2a092c8baea51ac5b41c6ba38ad724c4b9eb4c026bf14",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/resolver/StandardResolvers.java",
+      "sha256": "bdd29caa9611ed7e932cbfe222f23f57bd095c4dbefa8981a2972d984df80cb1",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/resolver/TypedArgumentResolver.java",
+      "sha256": "866227c498ccf31d4024c939327c3bc2971784190a78b560d1ccb910116900e3",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/resolver/VarArgsArgumentResolver.java",
+      "sha256": "62b6fe22276a7f831a2d0958ad194b26cb12948ef4dae9f6c4178e854720e011",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/spi/BaseUrlController.java",
+      "sha256": "41d2e244dc19495aed32f5b4c1b7bf03cea7d4fbb7b1c2cb016ecef9d21d8a5d",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/spi/BotStateRepository.java",
+      "sha256": "3936d4555da11361ca11daf69c372925549e7d958e215d31b6c97fbdf956c37c",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/spi/MissingArgumentHandler.java",
+      "sha256": "4a6907cd4c2cf5c17eb41bb1f4843f46ed518d78abd8de946f3e32dbc35af00a",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/spi/NyagramBotConfig.java",
+      "sha256": "f9a5e0ba1d8987c11659cc72116f158e39573093451c6a777f0186038582c06a",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/spi/NyagramBotProvider.java",
+      "sha256": "47c8daca62ee5215179206cd419a0d0f886917e958ffcac2511f913c5f4e7f69",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/spi/RawUpdateHandler.java",
+      "sha256": "316b9f3af69dd2c2f7e0a3f2f6284df404fe47ca0a8166d5cd6130c809ca5d2d",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "core/spi/UpdateInterceptor.java",
+      "sha256": "4f14409f7d51ad84beabae07377eea2a350cdf2f9fc457002e026f72658a9903",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/core"
+    },
+    {
+      "java": "dispatcher/CommandDispatcher.java",
+      "sha256": "6a92af770434b48a7c7ec9989951fd51d54556f3f659c61421d7b68f26758c1a",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/dispatcher"
+    },
+    {
+      "java": "dispatcher/CommandDispatcherImpl.java",
+      "sha256": "f335ac38c38c75308223f45e080016dedf830b7508cfd23897d74eed92755962",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/dispatcher"
+    },
+    {
+      "java": "dispatcher/EventDispatcher.java",
+      "sha256": "39ff02bd4cc7b142a295c88a7e667faa81f36f27699909efaf8cee280b551f70",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/dispatcher"
+    },
+    {
+      "java": "event/BotExecutionErrorEvent.java",
+      "sha256": "722757f20bbe48d84a3ccc02dfa6038ee89c311a31fd75856c01ae165932cdd7",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/event"
+    },
+    {
+      "java": "event/EventType.java",
+      "sha256": "235ef59d79f4128963ed0eb56bd133df010f0e21645c0286291403a131a1eae2",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/event"
+    },
+    {
+      "java": "event/NyagramEventHandler.java",
+      "sha256": "0f4d89af307e4e89842dab122b7148bb050c9c9c438eb5e37840362e95fcb9bd",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/event"
+    },
+    {
+      "java": "exception/BotControllerAdvice.java",
+      "sha256": "5f57081da276b26041b4a9949706aea7ffa6dc9f4bba6626e5860ea9c8d40158",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/exception"
+    },
+    {
+      "java": "exception/BotExceptionHandler.java",
+      "sha256": "a9b4e7a21107c59fbb8312be2ddb34a7749e1d66e24baebb80bc8e704dcd3234",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/exception"
+    },
+    {
+      "java": "exception/GlobalExceptionHandler.java",
+      "sha256": "e0fb83a369e4a85ecd1d810229b21acfb9337a31cd1ed28bca02938e962557dc",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/exception"
+    },
+    {
+      "java": "exception/NyagramFailureAnalyzer.java",
+      "sha256": "3bb187606fb00aae607e96d2958ad1d986b2e65faabc00b7c266104a4c9303ad",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/exception"
+    },
+    {
+      "java": "exception/TelegramApiException.java",
+      "sha256": "9b6ce27c9c90a9cf770a3d2c0e845610cd488f1b58ddc56163714d6219a452c4",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/exception"
+    },
+    {
+      "java": "exception/TelegramNetworkException.java",
+      "sha256": "48b10438ca0b15120e4805b837fc59429162ac6c9447835adc90d9a2eddbd24f",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/exception"
+    },
+    {
+      "java": "exceptions/ArgumentParseException.java",
+      "sha256": "f0970865a6050cfebf38deb66dd035a1b036de4b9b5b1d93653ef56130278b2a",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/exception"
+    },
+    {
+      "java": "exceptions/CommandExecutionException.java",
+      "sha256": "35b303fbcfa9d5c9cd600e484649aaef9f41708e7a47e4a6b583732a1c552410",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/exception"
+    },
+    {
+      "java": "exceptions/NoPermissionException.java",
+      "sha256": "63c696df44dd70cb18e750d286006411ab89397976042b903c0f2b83921df4cb",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/exception"
+    },
+    {
+      "java": "feature/broadcast/BroadcastManager.java",
+      "sha256": "328dbb167f842135b267f7af202ecdf4a902e63e253d62b547f5436c60a01538",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/feature"
+    },
+    {
+      "java": "feature/broadcast/event/BroadcastEvents.java",
+      "sha256": "336aa984c030f763aacb94b6acfb90360365c9b7eb63df62839971f28d2f17f2",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/feature"
+    },
+    {
+      "java": "feature/broadcast/spi/BroadcastTargetProvider.java",
+      "sha256": "7d19b67709ec7ae146322f46e8e51cc61bc96036833317626012108063131265",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/feature"
+    },
+    {
+      "java": "feature/files/FileService.java",
+      "sha256": "35bb6e01976ff0427d5c51f58af1f410b667bd50380a77af598b9c6a49d2635e",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/feature"
+    },
+    {
+      "java": "feature/forum/TopicService.java",
+      "sha256": "a36a0e0db6daeebaef644d6230f4369d96ef34d3dd2441c92f24a29b452281a6",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/feature"
+    },
+    {
+      "java": "feature/forum/TopicServiceImpl.java",
+      "sha256": "c253d4be426ba273f5392c174fd96a363db70dc1728f4458562ce9fad7847fa4",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/feature"
+    },
+    {
+      "java": "feature/forum/impl/InMemoryTopicIdCache.java",
+      "sha256": "41f331418272a8e2a72d36378b921837ec43bc15d5c8735c865a300f8eed075d",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/feature"
+    },
+    {
+      "java": "feature/forum/spi/TopicIdCache.java",
+      "sha256": "5a742166bf82d50235b7aae5bcf906d40c8ad41fae8d27835aeb9f2dfbef9fe6",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/feature"
+    },
+    {
+      "java": "feature/payments/PaymentService.java",
+      "sha256": "68ea276db7535357608591c6701432ed3be6c2ce947b780fa4889d941e7ba92d",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/feature"
+    },
+    {
+      "java": "feature/payments/PriceBuilder.java",
+      "sha256": "1c8f7221bfd4a4d81f1195dfc43ff6519205cbe64cabcc8ce087ccb01929623a",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/feature"
+    },
+    {
+      "java": "feature/system/ChatActionService.java",
+      "sha256": "1dc49cdcddd2efbd0fa6b77d9904f9f2fab24ff1a06254975c9521fb5ce41323",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/feature"
+    },
+    {
+      "java": "fsm/FsmArgumentResolver.java",
+      "sha256": "7240577fb27cb6ba12a1ec7e8f58cc83fad71e2a82ecdac3f484954ac1cd0f4c",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/fsm"
+    },
+    {
+      "java": "fsm/FsmRegistry.java",
+      "sha256": "555c44d0da53484800d08569515c69c20ec8b8a76ff28af229ae3e5436213559",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/fsm"
+    },
+    {
+      "java": "fsm/SessionManager.java",
+      "sha256": "6d3622f23badd667dd4617a4298d06c6f39879922ea93492b5c570e32cde3a81",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/fsm"
+    },
+    {
+      "java": "fsm/UserSession.java",
+      "sha256": "ec171efce90ebd8d67bc5ef0a8ef0cfa42ae997b8d120642bbe3358fbef6ca94",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/fsm"
+    },
+    {
+      "java": "fsm/annotation/SessionData.java",
+      "sha256": "895739196f4080c1e20829b162a3e998254f46d7b4f0cd758338f7e56688b73a",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/fsm"
+    },
+    {
+      "java": "fsm/annotation/StateAction.java",
+      "sha256": "fb4900d236c73208d1ed0a89fae4b524e99ca51d95e87c6265982a95127baeb9",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/fsm"
+    },
+    {
+      "java": "fsm/spi/SessionStore.java",
+      "sha256": "51e1eeb26a39b42ac7ddc8040d6b624d991441c5fe3980d4e24d2de5a3b29147",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/fsm"
+    },
+    {
+      "java": "fsm/store/InMemorySessionStore.java",
+      "sha256": "351c57be954ee8f61957b5bdb939806c7bb884464531f8786a086b0dfbbe7942",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/fsm"
+    },
+    {
+      "java": "fsm/store/RedisSessionStore.java",
+      "sha256": "eb1f1b92609a2a8125811b4e927b138b1895d0d47ed86dd4c51e478cf98afd0b",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/fsm"
+    },
+    {
+      "java": "fsm/wizard/Scene.java",
+      "sha256": "86067664fd090cbf8c1ef46296d8dc2b7f037346f432dca6f56ba16bfd81b1e5",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/fsm"
+    },
+    {
+      "java": "fsm/wizard/Step.java",
+      "sha256": "721662fc5209d339e24972084b98eacf72e8ed6eb0e090347a2addc774eae7cc",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/fsm"
+    },
+    {
+      "java": "fsm/wizard/Wizard.java",
+      "sha256": "29cacc28b1ea28c7c9502cab17e8fb73826ca68712972108edb2bda16a65adbc",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/fsm"
+    },
+    {
+      "java": "i18n/LocaleResolver.java",
+      "sha256": "8503503b31e5d9e022fc2b4a89b0f858660e8ac8b12f3e668ba3e243bf50b905",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/i18n"
+    },
+    {
+      "java": "i18n/LocaleService.java",
+      "sha256": "2dc3b551302498d0c1d3c3bbd87aaebe29f202e7e6fa3082f95ac85cf3258f2d",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/i18n"
+    },
+    {
+      "java": "i18n/TranslationResolver.java",
+      "sha256": "c635dcf366cf37de5a1200a483f6cc9085b046ba9c259a6f31bf5038313d5fcc",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/i18n"
+    },
+    {
+      "java": "meta/CommandMeta.java",
+      "sha256": "0c10d5bd45855a806a371dc210c5c566de81fd8b035f65d419c83451b439ee25",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/meta"
+    },
+    {
+      "java": "meta/EventMeta.java",
+      "sha256": "dc9396805897f1eff431f2c240ef75b6ca8a0026b7d5108026219b33cf1a9b32",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/meta"
+    },
+    {
+      "java": "middleware/ContextMiddleware.java",
+      "sha256": "7bd30cd2d7c6a570d21d1053f6c70d9f40f4df2532c07e05ec22b04325a279d0",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/middleware"
+    },
+    {
+      "java": "middleware/FsmMiddleware.java",
+      "sha256": "28d198e0f0820201fd00afb5648e4daf4d9fe731174722e68b23d680b3d23e47",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/middleware"
+    },
+    {
+      "java": "middleware/LoggingMiddleware.java",
+      "sha256": "acb17ad3534a70b008ee27a3681dcb72f8dc4d6dd345943bae2b61e89f7a118b",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/middleware"
+    },
+    {
+      "java": "middleware/MdcMiddleware.java",
+      "sha256": "5ce7ca8172c63909f58406480fcf3fdfef1e1e4c50e4d38de54fbb7a3b3070a7",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/middleware"
+    },
+    {
+      "java": "middleware/Middleware.java",
+      "sha256": "ab70f03b18ab63b557b42b1cd47de7abbecd4e9ac15d8d16777c660d2df528cd",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/middleware"
+    },
+    {
+      "java": "middleware/MiddlewareChain.java",
+      "sha256": "c037af6f28282270dc4314087835d120b685c1f8e038bd8822844858b2271b40",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/middleware"
+    },
+    {
+      "java": "middleware/MiddlewareDispatcher.java",
+      "sha256": "95746d7a13d123eafc87fcf641ff67940bc08d1db66769c4b4e57e090e8a0f00",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/middleware"
+    },
+    {
+      "java": "middleware/MiddlewareResult.java",
+      "sha256": "357abc657983ac9ad1787ab83921b30003cea92617d4729fcee4a3f915a6d48d",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/middleware"
+    },
+    {
+      "java": "middleware/ValidationMiddleware.java",
+      "sha256": "0b2913dcd05a713bd0ae52beec72fc75ccf80c70d6734930de990e94f8c71ed8",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/middleware"
+    },
+    {
+      "java": "middleware/annotation/MiddlewareRoute.java",
+      "sha256": "cc49fc5c916298d22d5975b6ab40dd349ecf0917e3dfdf7482bfc6930f028ca9",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/middleware"
+    },
+    {
+      "java": "pipeline/CommandPostProcessor.java",
+      "sha256": "1cbce7c9000a28773e10d764e332d2ce8ff383c361d2c90bf5dd9e7ccee72759",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/pipeline"
+    },
+    {
+      "java": "pipeline/CommandPreProcessor.java",
+      "sha256": "c8a9aed4aee07e9399afa51c359de7e5fcf4c81035f87bcf7db232281dcdc81c",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/pipeline"
+    },
+    {
+      "java": "pipeline/LevelCheckPreProcessor.java",
+      "sha256": "474d1480b01665c73b9a21b2c3ccc0691639a3f8fa29c93869e46a1ca918d24b",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/pipeline"
+    },
+    {
+      "java": "pipeline/PermissionCheckPreProcessor.java",
+      "sha256": "f96383cbea77f5adcf2b274913f3059a1f1f4a2e536a28d59fc75fc2118a4d6d",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/pipeline"
+    },
+    {
+      "java": "pipeline/RateLimitPreProcessor.java",
+      "sha256": "c52e8075f82e147832f011f8b835af4c8aca0335209febc2c18553f36a83dc6c",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/pipeline"
+    },
+    {
+      "java": "repository/DatabaseBotStateRepository.java",
+      "sha256": "4731f0810f9545dbf3976866ed29a5d7265e9d2225ee83ae8afbff04c98791ea",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/repository"
+    },
+    {
+      "java": "repository/InMemoryBotStateRepository.java",
+      "sha256": "ebcd468f7106dd916d54704e847188c152f0e82c143ce9f36d01cd597d005b53",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/repository"
+    },
+    {
+      "java": "repository/RedisBotStateRepository.java",
+      "sha256": "aee01205e335d23598ccbeb3b3b210adc2e4c86240a106071f38231c16c9acdd",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/repository"
+    },
+    {
+      "java": "security/AccessDeniedAction.java",
+      "sha256": "687d231195d6a414ca9dcd35557eb68e5e525e3bfa69abd7d98efa5dde99a5b7",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/security"
+    },
+    {
+      "java": "security/LevelRequired.java",
+      "sha256": "124a5e549205de73093372b12fae9d9b17415f9eab1816d6ea101abbc832a0b8",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/security"
+    },
+    {
+      "java": "security/RateLimit.java",
+      "sha256": "6aefcf813c9894c3bedd9b9dc8aadba0a2a02d870776b60cc3f8438a0838c51c",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/security"
+    },
+    {
+      "java": "security/RequiresPermission.java",
+      "sha256": "a229d3e49b31e459c84c9b5def61f6dee84f27ebbcd30b852d509210521b4cdf",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/security"
+    },
+    {
+      "java": "security/impl/DefaultUserLevelProvider.java",
+      "sha256": "b6fe1d597659af3afbdd4d8c9d912bc3d9d2672a605ecc8112fef12a156cc863",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/security"
+    },
+    {
+      "java": "security/spi/UserLevelProvider.java",
+      "sha256": "8fd67395ec225d9633dd459b9a3aa989124a12dfdcb5ebe84e098c02ca70a011",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/security"
+    },
+    {
+      "java": "security/spi/UserPermissionProvider.java",
+      "sha256": "6e4b9f4f6d5857d382b7ff9f9cbf5440623563c06a88f395b9acd910f4a84d69",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/security"
+    },
+    {
+      "java": "ui/Menu.java",
+      "sha256": "d14d602744bee0640bf800fffd5d4990aa69484082d2347c7de35feb73b3f99a",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/ui"
+    },
+    {
+      "java": "ui/MenuButton.java",
+      "sha256": "28d3268273ebccb74bee6385f9c4f7a0c0cc05033ad2c8092847c05441dc2b67",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/ui"
+    },
+    {
+      "java": "ui/UIRegistry.java",
+      "sha256": "5467e5ea3e76dbdc99ffacce73c8b12881d350f4b6beab0f5a55f837cc7397fd",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/ui"
+    },
+    {
+      "java": "util/CommandTokenizer.java",
+      "sha256": "1b2d12ac9b1c1d3e041f08d380f052d4de18176905f6b934f81668cbd2f26aed",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/util"
+    },
+    {
+      "java": "util/HelpGenerator.java",
+      "sha256": "52d5c7b0dd2fd478b8927cf172d0625851a6c12998bb0b26144c71438999a747",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/util"
+    },
+    {
+      "java": "util/MessageUtils.java",
+      "sha256": "ae9a2e0f2b3af6ff1fcea7bd9e3e0e6ecd7ca7f1794f84c19d32ddd53e939feb",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/util"
+    },
+    {
+      "java": "util/TextUtil.java",
+      "sha256": "144c51eccd1e67cd1a7cb4d2d7df15af5b46da8e5afbcf9f139733e2c71e9724",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/util"
+    },
+    {
+      "java": "util/TimeUtil.java",
+      "sha256": "7d1e9441f531941c5bf4059c18182e35041a88009e028ecd00b83037d7f3fcf5",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/util"
+    },
+    {
+      "java": "util/keyboard/InlineKeyboardBuilder.java",
+      "sha256": "22f677818ba5c8d4a2e8f42e56e4005f7a55bc792c0c780327327588624c25ed",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/util"
+    },
+    {
+      "java": "util/keyboard/ReplyKeyboardBuilder.java",
+      "sha256": "90bfd788c3abc3561b286af51cae31faae3420d7e0cc6c1a90e459505bb67895",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/util"
+    },
+    {
+      "java": "util/pagination/Paginator.java",
+      "sha256": "c0fbf7e24c3b880881629f47044260f85d2e087a68720e3fea43d8a1fcf25ce4",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/util"
+    },
+    {
+      "java": "validation/Validation.java",
+      "sha256": "a81d0c000a5fd72433dbc83a0bbf8fc2565f0618fbae589b5eb42255e4872a01",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/validation"
+    },
+    {
+      "java": "validation/Validator.java",
+      "sha256": "5b9e8733ad5c692c5bcbf4c855bbedf059ba12f28a6d63cb5bdf35240abbef62",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/validation"
+    },
+    {
+      "java": "webhook/NyagramWebhookController.java",
+      "sha256": "be2c94114e350c4331ae25ea563cce3f18e0cbd722eb3183509b394318af59ed",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/webhook"
+    },
+    {
+      "java": "webhook/WebhookLifecycleService.java",
+      "sha256": "100f0a22a52f76561cf713814d4923b80cad1fb7de12c4ad9ab4386521b6397c",
+      "coverage": "subsystem-equivalent",
+      "rust": "src/webhook"
+    }
+  ]
+}

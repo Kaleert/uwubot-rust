@@ -1,0 +1,22 @@
+[package]
+name = "uwubot-rust"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+nyagram = { path = "vendor/nyagram-rust", features = ["macros", "polling", "multipart", "fsm"] }
+tokio = { version = "1.52", features = ["full"] }
+sqlx = { version = "0.8.6", default-features = false, features = ["mysql", "runtime-tokio", "tls-rustls-ring"] }
+calamine = "0.31"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }
+scraper = "0.24"
+regex = "1"
+chrono = "0.4"
+md5 = "0.7"
+url = "2"
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_yaml = "0.9"
+serde_json = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }

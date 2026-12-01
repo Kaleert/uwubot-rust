@@ -1,0 +1,107 @@
+[package]
+name = "nyagram"
+description = "A declarative, async Telegram bot framework"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository = "https://github.com/Kaleert/nyagram-rust"
+exclude = ["reference/generated/**"]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[workspace]
+members = ["macros"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.95"
+license = "MIT"
+
+[features]
+default = ["macros", "polling", "full-api"]
+macros = ["dep:nyagram-macros"]
+polling = ["dep:semver"]
+fsm = []
+sqlite = ["fsm", "dep:rusqlite"]
+redis = ["fsm", "dep:redis"]
+mariadb = ["fsm", "dep:sqlx"]
+i18n = []
+full-api = []
+validation = ["dep:regex"]
+config = ["dep:toml", "tokio/fs"]
+files = ["multipart", "dep:tempfile"]
+socks = ["reqwest/socks"]
+multipart = ["reqwest/multipart", "reqwest/stream", "tokio/fs", "dep:tokio-util"]
+webhook = ["dep:axum", "dep:subtle", "dep:futures-util", "dep:semver"]
+numbers = ["dep:num-bigint", "dep:bigdecimal"]
+
+[dependencies]
+nyagram-macros = { path = "macros", version = "0.1.0", optional = true }
+tokio = { version = "1.52", features = ["rt-multi-thread", "macros", "sync", "time", "signal", "net", "io-util"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["raw_value"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+thiserror = "1"
+tracing = "0.1"
+semver = { version = "1", optional = true }
+axum = { version = "0.8.9", optional = true, default-features = false, features = ["tokio", "http1", "json"] }
+
+subtle = { version = "2.6", optional = true }
+futures-util = { version = "0.3", optional = true, default-features = false, features = ["std"] }
+
+rusqlite = { version = "0.43", optional = true, features = ["bundled"] }
+
+bytes = "1"
+tokio-util = { version = "0.7", optional = true, features = ["io"] }
+
+tempfile = { version = "3", optional = true }
+
+regex = { version = "1", optional = true }
+
+toml = { version = "0.9", optional = true }
+
+redis = { version = "1.8", optional = true, default-features = false, features = ["tokio-comp", "connection-manager", "script"] }
+sqlx = { version = "0.8.6", optional = true, default-features = false, features = ["mysql", "runtime-tokio", "tls-rustls-ring"] }
+
+flate2 = "1"
+jiff = { version = "0.2", default-features = false, features = ["std", "tz-system", "tzdb-zoneinfo"] }
+num-bigint = { version = "0.4", optional = true }
+bigdecimal = { version = "0.4", optional = true }
+
+[dev-dependencies]
+tempfile = "3"
+
+
+[workspace.dependencies]
+syn = { version = "2", features = ["full"] }
+quote = "1"
+proc-macro2 = "1"
+
+[[example]]
+name = "hello"
+required-features = ["macros", "polling"]
+
+[[example]]
+name = "registration"
+required-features = ["macros", "polling", "fsm"]
+
+[[example]]
+name = "controller"
+required-features = ["macros", "polling"]
+
+[[example]]
+name = "webhook"
+required-features = ["macros", "webhook", "fsm"]
+
+[[bench]]
+name = "dispatch"
+path = "benchmarks/dispatch.rs"
+harness = false
+
+[[example]]
+name = "java_style_helpers"
+required-features = ["macros", "polling"]

@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-16",
+  "scope": "Release, no-default-features; 100000 sequential updates scheduled on two Tokio workers, actual dispatcher and empty handler, no HTTP; Linux wait4 process peak RSS; three independent processes per version. Baseline is repaired v5 before canonical DTO migration.",
+  "rust_sources_sha256": "f7ed6584a4ba292de3cf604c2168d26132c20fdc5a8014e63d45a91b319c6354",
+  "versions": {
+    "rustc": "rustc 1.95.0 (59807616e 2026-04-14)"
+  },
+  "before": [
+    {
+      "output": "message_bytes=248 canonical_message_bytes=1232 update_bytes=304 user_bytes=112\nprocessed=100000 seconds=0.746602\n",
+      "peak_rss_kib": 5912
+    },
+    {
+      "output": "message_bytes=248 canonical_message_bytes=1232 update_bytes=304 user_bytes=112\nprocessed=100000 seconds=0.741393\n",
+      "peak_rss_kib": 5960
+    },
+    {
+      "output": "message_bytes=248 canonical_message_bytes=1232 update_bytes=304 user_bytes=112\nprocessed=100000 seconds=0.751589\n",
+      "peak_rss_kib": 6124
+    }
+  ],
+  "after": [
+    {
+      "output": "message_bytes=1256 canonical_message_bytes=1256 update_bytes=264 user_bytes=144\nprocessed=100000 seconds=0.911999\n",
+      "peak_rss_kib": 7188
+    },
+    {
+      "output": "message_bytes=1256 canonical_message_bytes=1256 update_bytes=264 user_bytes=144\nprocessed=100000 seconds=0.841949\n",
+      "peak_rss_kib": 7400
+    },
+    {
+      "output": "message_bytes=1256 canonical_message_bytes=1256 update_bytes=264 user_bytes=144\nprocessed=100000 seconds=0.842175\n",
+      "peak_rss_kib": 7348
+    }
+  ],
+  "before_rust_sources_sha256": "0eed56cf61050bf36ef4d4716973dcd0b4355aa8fdc1c57c364e549405dc900f"
+}

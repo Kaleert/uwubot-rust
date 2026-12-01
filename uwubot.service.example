@@ -1,0 +1,23 @@
+[Unit]
+Description=Uwubot (Rust, Nyagram)
+After=network-online.target mariadb.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=uwubot
+Group=uwubot
+WorkingDirectory=/opt/uwubot-rust
+ExecStart=/opt/uwubot-rust/uwubot-rust
+Restart=on-failure
+RestartSec=10
+Environment=TZ=Europe/Moscow
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+ReadWritePaths=/opt/uwubot-rust
+# MemoryMax=512M  # enable only after actual memory tests
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,1212 @@
+{
+  "java_jar_sha256": "b04784c3d6c5cdbc7f73fcc313242acdc0fdcb05de764373e00b043755648a39",
+  "harness_sha256": "8cdb3324363f619cb8107359aa5c7c5cea1c2a8177c37174b7bc2e8d30a259ab",
+  "cases": [
+    {
+      "type": "document",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u",
+        "file_name": "a.zip"
+      },
+      "expected": {
+        "archive": true,
+        "pdf": false,
+        "image": false
+      }
+    },
+    {
+      "type": "document",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u",
+        "file_name": "a.rar"
+      },
+      "expected": {
+        "archive": true,
+        "pdf": false,
+        "image": false
+      }
+    },
+    {
+      "type": "document",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u",
+        "file_name": "a.7z"
+      },
+      "expected": {
+        "archive": true,
+        "pdf": false,
+        "image": false
+      }
+    },
+    {
+      "type": "document",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u",
+        "file_name": "a.ZIP"
+      },
+      "expected": {
+        "archive": false,
+        "pdf": false,
+        "image": false
+      }
+    },
+    {
+      "type": "document",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u",
+        "file_name": "a.pdf"
+      },
+      "expected": {
+        "archive": false,
+        "pdf": true,
+        "image": false
+      }
+    },
+    {
+      "type": "document",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u",
+        "file_name": "a.bin",
+        "mime_type": "application/pdf"
+      },
+      "expected": {
+        "archive": false,
+        "pdf": true,
+        "image": false
+      }
+    },
+    {
+      "type": "document",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u",
+        "file_name": "a.png",
+        "mime_type": "image/png"
+      },
+      "expected": {
+        "archive": false,
+        "pdf": false,
+        "image": true
+      }
+    },
+    {
+      "type": "document",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u"
+      },
+      "expected": {
+        "archive": false,
+        "pdf": false,
+        "image": false
+      }
+    },
+    {
+      "type": "audio",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u",
+        "duration": 125
+      },
+      "expected": {
+        "name": "Audio",
+        "mp3": false,
+        "duration": "2:05"
+      }
+    },
+    {
+      "type": "audio",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u",
+        "duration": 125,
+        "file_name": "A.MP3"
+      },
+      "expected": {
+        "name": "A.MP3",
+        "mp3": true,
+        "duration": "2:05"
+      }
+    },
+    {
+      "type": "audio",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u",
+        "duration": 125,
+        "mime_type": "AUDIO/MPEG"
+      },
+      "expected": {
+        "name": "Audio",
+        "mp3": true,
+        "duration": "2:05"
+      }
+    },
+    {
+      "type": "audio",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u",
+        "duration": 125,
+        "performer": "A",
+        "title": "B"
+      },
+      "expected": {
+        "name": "A - B",
+        "mp3": false,
+        "duration": "2:05"
+      }
+    },
+    {
+      "type": "audio",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u",
+        "duration": 125,
+        "performer": "A",
+        "file_name": "fallback"
+      },
+      "expected": {
+        "name": "fallback",
+        "mp3": false,
+        "duration": "2:05"
+      }
+    },
+    {
+      "type": "video",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u",
+        "width": 10,
+        "height": 10,
+        "duration": 1
+      },
+      "expected": {
+        "square": true,
+        "vertical": false,
+        "horizontal": false,
+        "ratio": 1.0
+      }
+    },
+    {
+      "type": "video",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u",
+        "width": 10,
+        "height": 20,
+        "duration": 1
+      },
+      "expected": {
+        "square": false,
+        "vertical": true,
+        "horizontal": false,
+        "ratio": 0.5
+      }
+    },
+    {
+      "type": "video",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u",
+        "width": 20,
+        "height": 10,
+        "duration": 1
+      },
+      "expected": {
+        "square": false,
+        "vertical": false,
+        "horizontal": true,
+        "ratio": 2.0
+      }
+    },
+    {
+      "type": "video",
+      "payload": {
+        "file_id": "f",
+        "file_unique_id": "u",
+        "width": 10,
+        "height": 0,
+        "duration": 1
+      },
+      "expected": {
+        "square": false,
+        "vertical": false,
+        "horizontal": true,
+        "ratio": 0.0
+      }
+    },
+    {
+      "type": "contact",
+      "payload": {
+        "phone_number": "123",
+        "first_name": "A"
+      },
+      "expected": {
+        "name": "A",
+        "link": null,
+        "user": false
+      }
+    },
+    {
+      "type": "contact",
+      "payload": {
+        "phone_number": "123",
+        "first_name": "A",
+        "user_id": 7
+      },
+      "expected": {
+        "name": "A",
+        "link": "tg://user?id=7",
+        "user": true
+      }
+    },
+    {
+      "type": "contact",
+      "payload": {
+        "phone_number": "123",
+        "first_name": "A",
+        "last_name": ""
+      },
+      "expected": {
+        "name": "A",
+        "link": null,
+        "user": false
+      }
+    },
+    {
+      "type": "contact",
+      "payload": {
+        "phone_number": "123",
+        "first_name": "A",
+        "last_name": "",
+        "user_id": 7
+      },
+      "expected": {
+        "name": "A",
+        "link": "tg://user?id=7",
+        "user": true
+      }
+    },
+    {
+      "type": "contact",
+      "payload": {
+        "phone_number": "123",
+        "first_name": "A",
+        "last_name": " "
+      },
+      "expected": {
+        "name": "A",
+        "link": null,
+        "user": false
+      }
+    },
+    {
+      "type": "contact",
+      "payload": {
+        "phone_number": "123",
+        "first_name": "A",
+        "last_name": " ",
+        "user_id": 7
+      },
+      "expected": {
+        "name": "A",
+        "link": "tg://user?id=7",
+        "user": true
+      }
+    },
+    {
+      "type": "contact",
+      "payload": {
+        "phone_number": "123",
+        "first_name": "A",
+        "last_name": "Last"
+      },
+      "expected": {
+        "name": "A Last",
+        "link": null,
+        "user": false
+      }
+    },
+    {
+      "type": "contact",
+      "payload": {
+        "phone_number": "123",
+        "first_name": "A",
+        "last_name": "Last",
+        "user_id": 7
+      },
+      "expected": {
+        "name": "A Last",
+        "link": "tg://user?id=7",
+        "user": true
+      }
+    },
+    {
+      "type": "dice",
+      "payload": {
+        "emoji": "🎰",
+        "value": 1
+      },
+      "expected": {
+        "jackpot": false,
+        "min": true
+      }
+    },
+    {
+      "type": "dice",
+      "payload": {
+        "emoji": "🎰",
+        "value": 64
+      },
+      "expected": {
+        "jackpot": true,
+        "min": false
+      }
+    },
+    {
+      "type": "dice",
+      "payload": {
+        "emoji": "🎲",
+        "value": 1
+      },
+      "expected": {
+        "jackpot": false,
+        "min": true
+      }
+    },
+    {
+      "type": "dice",
+      "payload": {
+        "emoji": "🎲",
+        "value": 6
+      },
+      "expected": {
+        "jackpot": true,
+        "min": false
+      }
+    },
+    {
+      "type": "dice",
+      "payload": {
+        "emoji": "🎯",
+        "value": 1
+      },
+      "expected": {
+        "jackpot": false,
+        "min": true
+      }
+    },
+    {
+      "type": "dice",
+      "payload": {
+        "emoji": "🎯",
+        "value": 6
+      },
+      "expected": {
+        "jackpot": true,
+        "min": false
+      }
+    },
+    {
+      "type": "dice",
+      "payload": {
+        "emoji": "🎳",
+        "value": 1
+      },
+      "expected": {
+        "jackpot": false,
+        "min": true
+      }
+    },
+    {
+      "type": "dice",
+      "payload": {
+        "emoji": "🎳",
+        "value": 6
+      },
+      "expected": {
+        "jackpot": true,
+        "min": false
+      }
+    },
+    {
+      "type": "dice",
+      "payload": {
+        "emoji": "🏀",
+        "value": 1
+      },
+      "expected": {
+        "jackpot": false,
+        "min": true
+      }
+    },
+    {
+      "type": "dice",
+      "payload": {
+        "emoji": "🏀",
+        "value": 5
+      },
+      "expected": {
+        "jackpot": true,
+        "min": false
+      }
+    },
+    {
+      "type": "dice",
+      "payload": {
+        "emoji": "⚽",
+        "value": 1
+      },
+      "expected": {
+        "jackpot": false,
+        "min": true
+      }
+    },
+    {
+      "type": "dice",
+      "payload": {
+        "emoji": "⚽",
+        "value": 5
+      },
+      "expected": {
+        "jackpot": true,
+        "min": false
+      }
+    },
+    {
+      "type": "dice",
+      "payload": {
+        "emoji": "?",
+        "value": 1
+      },
+      "expected": {
+        "jackpot": false,
+        "min": true
+      }
+    },
+    {
+      "type": "dice",
+      "payload": {
+        "emoji": "?",
+        "value": 6
+      },
+      "expected": {
+        "jackpot": false,
+        "min": false
+      }
+    },
+    {
+      "type": "user",
+      "payload": {
+        "id": 7,
+        "is_bot": false,
+        "first_name": " A<& "
+      },
+      "expected": {
+        "name": " A<& ",
+        "mention": "<a href=\"tg://user?id=7\"> A&lt;&amp; </a>",
+        "html": "<a href=\"tg://user?id=7\"> A&lt;&amp; </a>",
+        "bot": false,
+        "premium": false
+      }
+    },
+    {
+      "type": "user",
+      "payload": {
+        "id": 7,
+        "is_bot": false,
+        "first_name": " A<& ",
+        "last_name": " B "
+      },
+      "expected": {
+        "name": " A<&   B ",
+        "mention": "<a href=\"tg://user?id=7\"> A&lt;&amp;   B </a>",
+        "html": "<a href=\"tg://user?id=7\"> A&lt;&amp;   B </a>",
+        "bot": false,
+        "premium": false
+      }
+    },
+    {
+      "type": "user",
+      "payload": {
+        "id": 7,
+        "is_bot": false,
+        "first_name": " A<& ",
+        "last_name": " "
+      },
+      "expected": {
+        "name": " A<& ",
+        "mention": "<a href=\"tg://user?id=7\"> A&lt;&amp; </a>",
+        "html": "<a href=\"tg://user?id=7\"> A&lt;&amp; </a>",
+        "bot": false,
+        "premium": false
+      }
+    },
+    {
+      "type": "user",
+      "payload": {
+        "id": 7,
+        "is_bot": false,
+        "first_name": " A<& ",
+        "username": "name"
+      },
+      "expected": {
+        "name": " A<& ",
+        "mention": "@name",
+        "html": "<a href=\"tg://user?id=7\"> A&lt;&amp; </a>",
+        "bot": false,
+        "premium": false
+      }
+    },
+    {
+      "type": "user",
+      "payload": {
+        "id": 7,
+        "is_bot": false,
+        "first_name": " A<& ",
+        "username": " "
+      },
+      "expected": {
+        "name": " A<& ",
+        "mention": "<a href=\"tg://user?id=7\"> A&lt;&amp; </a>",
+        "html": "<a href=\"tg://user?id=7\"> A&lt;&amp; </a>",
+        "bot": false,
+        "premium": false
+      }
+    },
+    {
+      "type": "user",
+      "payload": {
+        "id": 7,
+        "is_bot": false,
+        "first_name": " A<& ",
+        "is_premium": true
+      },
+      "expected": {
+        "name": " A<& ",
+        "mention": "<a href=\"tg://user?id=7\"> A&lt;&amp; </a>",
+        "html": "<a href=\"tg://user?id=7\"> A&lt;&amp; </a>",
+        "bot": false,
+        "premium": true
+      }
+    },
+    {
+      "type": "chat",
+      "payload": {
+        "id": 7,
+        "type": "private"
+      },
+      "expected": {
+        "name": "Unknown",
+        "private": true,
+        "group": false,
+        "regular": false,
+        "supergroup": false,
+        "channel": false
+      }
+    },
+    {
+      "type": "chat",
+      "payload": {
+        "id": 7,
+        "type": "private",
+        "first_name": " A ",
+        "last_name": ""
+      },
+      "expected": {
+        "name": " A  ",
+        "private": true,
+        "group": false,
+        "regular": false,
+        "supergroup": false,
+        "channel": false
+      }
+    },
+    {
+      "type": "chat",
+      "payload": {
+        "id": 7,
+        "type": "private",
+        "title": "Title"
+      },
+      "expected": {
+        "name": "Title",
+        "private": true,
+        "group": false,
+        "regular": false,
+        "supergroup": false,
+        "channel": false
+      }
+    },
+    {
+      "type": "chat",
+      "payload": {
+        "id": 7,
+        "type": "group"
+      },
+      "expected": {
+        "name": "Unknown",
+        "private": false,
+        "group": true,
+        "regular": true,
+        "supergroup": false,
+        "channel": false
+      }
+    },
+    {
+      "type": "chat",
+      "payload": {
+        "id": 7,
+        "type": "group",
+        "first_name": " A ",
+        "last_name": ""
+      },
+      "expected": {
+        "name": " A  ",
+        "private": false,
+        "group": true,
+        "regular": true,
+        "supergroup": false,
+        "channel": false
+      }
+    },
+    {
+      "type": "chat",
+      "payload": {
+        "id": 7,
+        "type": "group",
+        "title": "Title"
+      },
+      "expected": {
+        "name": "Title",
+        "private": false,
+        "group": true,
+        "regular": true,
+        "supergroup": false,
+        "channel": false
+      }
+    },
+    {
+      "type": "chat",
+      "payload": {
+        "id": 7,
+        "type": "supergroup"
+      },
+      "expected": {
+        "name": "Unknown",
+        "private": false,
+        "group": true,
+        "regular": false,
+        "supergroup": true,
+        "channel": false
+      }
+    },
+    {
+      "type": "chat",
+      "payload": {
+        "id": 7,
+        "type": "supergroup",
+        "first_name": " A ",
+        "last_name": ""
+      },
+      "expected": {
+        "name": " A  ",
+        "private": false,
+        "group": true,
+        "regular": false,
+        "supergroup": true,
+        "channel": false
+      }
+    },
+    {
+      "type": "chat",
+      "payload": {
+        "id": 7,
+        "type": "supergroup",
+        "title": "Title"
+      },
+      "expected": {
+        "name": "Title",
+        "private": false,
+        "group": true,
+        "regular": false,
+        "supergroup": true,
+        "channel": false
+      }
+    },
+    {
+      "type": "chat",
+      "payload": {
+        "id": 7,
+        "type": "channel"
+      },
+      "expected": {
+        "name": "Unknown",
+        "private": false,
+        "group": false,
+        "regular": false,
+        "supergroup": false,
+        "channel": true
+      }
+    },
+    {
+      "type": "chat",
+      "payload": {
+        "id": 7,
+        "type": "channel",
+        "first_name": " A ",
+        "last_name": ""
+      },
+      "expected": {
+        "name": " A  ",
+        "private": false,
+        "group": false,
+        "regular": false,
+        "supergroup": false,
+        "channel": true
+      }
+    },
+    {
+      "type": "chat",
+      "payload": {
+        "id": 7,
+        "type": "channel",
+        "title": "Title"
+      },
+      "expected": {
+        "name": "Title",
+        "private": false,
+        "group": false,
+        "regular": false,
+        "supergroup": false,
+        "channel": true
+      }
+    },
+    {
+      "type": "chat",
+      "payload": {
+        "id": 7,
+        "type": "unknown"
+      },
+      "expected": {
+        "name": "Unknown",
+        "private": false,
+        "group": false,
+        "regular": false,
+        "supergroup": false,
+        "channel": false
+      }
+    },
+    {
+      "type": "chat",
+      "payload": {
+        "id": 7,
+        "type": "unknown",
+        "first_name": " A ",
+        "last_name": ""
+      },
+      "expected": {
+        "name": " A  ",
+        "private": false,
+        "group": false,
+        "regular": false,
+        "supergroup": false,
+        "channel": false
+      }
+    },
+    {
+      "type": "chat",
+      "payload": {
+        "id": 7,
+        "type": "unknown",
+        "title": "Title"
+      },
+      "expected": {
+        "name": "Title",
+        "private": false,
+        "group": false,
+        "regular": false,
+        "supergroup": false,
+        "channel": false
+      }
+    },
+    {
+      "type": "message",
+      "payload": {
+        "message_id": 1,
+        "date": 1,
+        "chat": {
+          "id": 7,
+          "type": "private"
+        }
+      },
+      "expected": {
+        "text": null,
+        "has_text": false,
+        "has_caption": false,
+        "photo": false,
+        "media": false,
+        "command": null,
+        "args": "",
+        "best": null,
+        "file": null,
+        "content": "unknown",
+        "sender": "Unknown Sender",
+        "mention": "Unknown Sender"
+      }
+    },
+    {
+      "type": "message",
+      "payload": {
+        "message_id": 1,
+        "date": 1,
+        "chat": {
+          "id": 7,
+          "type": "private"
+        },
+        "text": "Hi"
+      },
+      "expected": {
+        "text": "Hi",
+        "has_text": true,
+        "has_caption": false,
+        "photo": false,
+        "media": false,
+        "command": null,
+        "args": "",
+        "best": null,
+        "file": null,
+        "content": "text",
+        "sender": "Unknown Sender",
+        "mention": "Unknown Sender"
+      }
+    },
+    {
+      "type": "message",
+      "payload": {
+        "message_id": 1,
+        "date": 1,
+        "chat": {
+          "id": 7,
+          "type": "private"
+        },
+        "photo": []
+      },
+      "expected": {
+        "text": null,
+        "has_text": false,
+        "has_caption": false,
+        "photo": false,
+        "media": false,
+        "command": null,
+        "args": "",
+        "best": null,
+        "file": null,
+        "content": "unknown",
+        "sender": "Unknown Sender",
+        "mention": "Unknown Sender"
+      }
+    },
+    {
+      "type": "message",
+      "payload": {
+        "message_id": 1,
+        "date": 1,
+        "chat": {
+          "id": 7,
+          "type": "private"
+        },
+        "text": "/go 😀",
+        "entities": [
+          {
+            "type": "bot_command",
+            "offset": 0,
+            "length": 3
+          }
+        ]
+      },
+      "expected": {
+        "text": "/go 😀",
+        "has_text": true,
+        "has_caption": false,
+        "photo": false,
+        "media": false,
+        "command": "/go",
+        "args": "😀",
+        "best": null,
+        "file": null,
+        "content": "text",
+        "sender": "Unknown Sender",
+        "mention": "Unknown Sender"
+      }
+    },
+    {
+      "type": "message",
+      "payload": {
+        "message_id": 1,
+        "date": 1,
+        "chat": {
+          "id": 7,
+          "type": "private"
+        },
+        "caption": "/go hi",
+        "caption_entities": [
+          {
+            "type": "bot_command",
+            "offset": 0,
+            "length": 3
+          }
+        ]
+      },
+      "expected": {
+        "text": "/go hi",
+        "has_text": false,
+        "has_caption": true,
+        "photo": false,
+        "media": false,
+        "command": "/go",
+        "args": "hi",
+        "best": null,
+        "file": null,
+        "content": "unknown",
+        "sender": "Unknown Sender",
+        "mention": "Unknown Sender"
+      }
+    },
+    {
+      "type": "message",
+      "payload": {
+        "message_id": 1,
+        "date": 1,
+        "chat": {
+          "id": 7,
+          "type": "private"
+        },
+        "photo": [
+          {
+            "file_id": "f",
+            "file_unique_id": "u",
+            "width": 10,
+            "height": 10
+          },
+          {
+            "file_id": "second",
+            "file_unique_id": "u",
+            "width": 10,
+            "height": 10
+          }
+        ]
+      },
+      "expected": {
+        "text": null,
+        "has_text": false,
+        "has_caption": false,
+        "photo": true,
+        "media": true,
+        "command": null,
+        "args": "",
+        "best": "f",
+        "file": "f",
+        "content": "photo",
+        "sender": "Unknown Sender",
+        "mention": "Unknown Sender"
+      }
+    },
+    {
+      "type": "message",
+      "payload": {
+        "message_id": 1,
+        "date": 1,
+        "chat": {
+          "id": 7,
+          "type": "private"
+        },
+        "sender_chat": {
+          "id": 8,
+          "type": "private",
+          "first_name": "Sender"
+        }
+      },
+      "expected": {
+        "text": null,
+        "has_text": false,
+        "has_caption": false,
+        "photo": false,
+        "media": false,
+        "command": null,
+        "args": "",
+        "best": null,
+        "file": null,
+        "content": "unknown",
+        "sender": "Sender",
+        "mention": "<a href=\"tg://user?id=8\">Sender</a>"
+      }
+    },
+    {
+      "type": "message",
+      "payload": {
+        "message_id": 1,
+        "date": 1,
+        "chat": {
+          "id": 7,
+          "type": "private"
+        },
+        "from": {
+          "id": 8,
+          "is_bot": false,
+          "first_name": "User"
+        }
+      },
+      "expected": {
+        "text": null,
+        "has_text": false,
+        "has_caption": false,
+        "photo": false,
+        "media": false,
+        "command": null,
+        "args": "",
+        "best": null,
+        "file": null,
+        "content": "unknown",
+        "sender": "User",
+        "mention": "<a href=\"tg://user?id=8\">User</a>"
+      }
+    },
+    {
+      "type": "invoice",
+      "payload": {
+        "title": "T",
+        "description": "D",
+        "start_parameter": "p",
+        "currency": "USD",
+        "total_amount": 123
+      },
+      "expected": {
+        "amount": 1.23,
+        "stars": false
+      }
+    },
+    {
+      "type": "invoice",
+      "payload": {
+        "title": "T",
+        "description": "D",
+        "start_parameter": "p",
+        "currency": "XTR",
+        "total_amount": 1
+      },
+      "expected": {
+        "amount": 0.01,
+        "stars": true
+      }
+    },
+    {
+      "type": "invoice",
+      "payload": {
+        "title": "T",
+        "description": "D",
+        "start_parameter": "p",
+        "currency": "USD",
+        "total_amount": 0
+      },
+      "expected": {
+        "amount": 0.0,
+        "stars": false
+      }
+    },
+    {
+      "type": "webhook",
+      "payload": {
+        "url": "",
+        "has_custom_certificate": false,
+        "pending_update_count": 0
+      },
+      "expected": {
+        "set": false
+      }
+    },
+    {
+      "type": "webhook",
+      "payload": {
+        "url": " ",
+        "has_custom_certificate": false,
+        "pending_update_count": 0
+      },
+      "expected": {
+        "set": false
+      }
+    },
+    {
+      "type": "webhook",
+      "payload": {
+        "url": "https://example.com",
+        "has_custom_certificate": false,
+        "pending_update_count": 0
+      },
+      "expected": {
+        "set": true
+      }
+    },
+    {
+      "type": "message",
+      "payload": {
+        "message_id": 101,
+        "date": 1,
+        "chat": {
+          "id": 42,
+          "type": "private"
+        },
+        "text": "",
+        "caption": "caption"
+      },
+      "expected": {
+        "text": "caption",
+        "has_text": false,
+        "has_caption": true,
+        "photo": false,
+        "media": false,
+        "command": null,
+        "args": "",
+        "best": null,
+        "file": null,
+        "content": "unknown",
+        "sender": "Unknown Sender",
+        "mention": "Unknown Sender"
+      }
+    },
+    {
+      "type": "message",
+      "payload": {
+        "message_id": 102,
+        "date": 1,
+        "chat": {
+          "id": 42,
+          "type": "private"
+        },
+        "text": " ",
+        "caption": "caption"
+      },
+      "expected": {
+        "text": " ",
+        "has_text": true,
+        "has_caption": true,
+        "photo": false,
+        "media": false,
+        "command": null,
+        "args": "",
+        "best": null,
+        "file": null,
+        "content": "text",
+        "sender": "Unknown Sender",
+        "mention": "Unknown Sender"
+      }
+    }
+  ]
+}

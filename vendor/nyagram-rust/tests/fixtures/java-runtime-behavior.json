@@ -1,0 +1,736 @@
+{
+  "java_jar_sha256": "b04784c3d6c5cdbc7f73fcc313242acdc0fdcb05de764373e00b043755648a39",
+  "harness_sha256": "9880e212d5aa2b041598e63adf23f337bbbf74fbf9fe3edfda74b4cd342d1763",
+  "cases": [
+    {
+      "type": "bool",
+      "input": "true",
+      "expected": {
+        "ok": true,
+        "value": true
+      }
+    },
+    {
+      "type": "bool",
+      "input": "false",
+      "expected": {
+        "ok": true,
+        "value": false
+      }
+    },
+    {
+      "type": "bool",
+      "input": "1",
+      "expected": {
+        "ok": true,
+        "value": true
+      }
+    },
+    {
+      "type": "bool",
+      "input": "0",
+      "expected": {
+        "ok": true,
+        "value": false
+      }
+    },
+    {
+      "type": "bool",
+      "input": "yes",
+      "expected": {
+        "ok": true,
+        "value": true
+      }
+    },
+    {
+      "type": "bool",
+      "input": "no",
+      "expected": {
+        "ok": true,
+        "value": false
+      }
+    },
+    {
+      "type": "bool",
+      "input": "y",
+      "expected": {
+        "ok": true,
+        "value": true
+      }
+    },
+    {
+      "type": "bool",
+      "input": "n",
+      "expected": {
+        "ok": true,
+        "value": false
+      }
+    },
+    {
+      "type": "bool",
+      "input": "on",
+      "expected": {
+        "ok": true,
+        "value": true
+      }
+    },
+    {
+      "type": "bool",
+      "input": "off",
+      "expected": {
+        "ok": true,
+        "value": false
+      }
+    },
+    {
+      "type": "bool",
+      "input": "да",
+      "expected": {
+        "ok": true,
+        "value": true
+      }
+    },
+    {
+      "type": "bool",
+      "input": "нет",
+      "expected": {
+        "ok": true,
+        "value": false
+      }
+    },
+    {
+      "type": "bool",
+      "input": "+",
+      "expected": {
+        "ok": true,
+        "value": true
+      }
+    },
+    {
+      "type": "bool",
+      "input": "-",
+      "expected": {
+        "ok": true,
+        "value": false
+      }
+    },
+    {
+      "type": "bool",
+      "input": "TRUE",
+      "expected": {
+        "ok": true,
+        "value": true
+      }
+    },
+    {
+      "type": "bool",
+      "input": "False",
+      "expected": {
+        "ok": true,
+        "value": false
+      }
+    },
+    {
+      "type": "bool",
+      "input": " ДА ",
+      "expected": {
+        "ok": true,
+        "value": true
+      }
+    },
+    {
+      "type": "bool",
+      "input": " \tNo\t ",
+      "expected": {
+        "ok": true,
+        "value": false
+      }
+    },
+    {
+      "type": "bool",
+      "input": "maybe",
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "type": "bool",
+      "input": "2",
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "type": "bool",
+      "input": "",
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "type": "double",
+      "input": "1.5",
+      "expected": {
+        "ok": true,
+        "value": 1.5
+      }
+    },
+    {
+      "type": "double",
+      "input": "1,5",
+      "expected": {
+        "ok": true,
+        "value": 1.5
+      }
+    },
+    {
+      "type": "double",
+      "input": "-3,25",
+      "expected": {
+        "ok": true,
+        "value": -3.25
+      }
+    },
+    {
+      "type": "double",
+      "input": "0",
+      "expected": {
+        "ok": true,
+        "value": 0.0
+      }
+    },
+    {
+      "type": "double",
+      "input": "1e4",
+      "expected": {
+        "ok": true,
+        "value": 10000.0
+      }
+    },
+    {
+      "type": "double",
+      "input": "+.5",
+      "expected": {
+        "ok": true,
+        "value": 0.5
+      }
+    },
+    {
+      "type": "double",
+      "input": "nope",
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "type": "double",
+      "input": "1,2,3",
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "type": "bigint",
+      "input": "0",
+      "expected": {
+        "ok": true,
+        "value": "0"
+      }
+    },
+    {
+      "type": "bigint",
+      "input": "+123",
+      "expected": {
+        "ok": true,
+        "value": "123"
+      }
+    },
+    {
+      "type": "bigint",
+      "input": "-123",
+      "expected": {
+        "ok": true,
+        "value": "-123"
+      }
+    },
+    {
+      "type": "bigint",
+      "input": "99999999999999999999999999999999999999999999999999999999999999",
+      "expected": {
+        "ok": true,
+        "value": "99999999999999999999999999999999999999999999999999999999999999"
+      }
+    },
+    {
+      "type": "bigint",
+      "input": "-18446744073709551616000000000000",
+      "expected": {
+        "ok": true,
+        "value": "-18446744073709551616000000000000"
+      }
+    },
+    {
+      "type": "bigint",
+      "input": "1_000",
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "type": "bigint",
+      "input": "1.5",
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "type": "bigint",
+      "input": " 1",
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "type": "bigint",
+      "input": "",
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "type": "bigdecimal",
+      "input": "0",
+      "expected": {
+        "ok": true,
+        "coefficient": "0",
+        "scale": 0
+      }
+    },
+    {
+      "type": "bigdecimal",
+      "input": "1.2300",
+      "expected": {
+        "ok": true,
+        "coefficient": "12300",
+        "scale": 4
+      }
+    },
+    {
+      "type": "bigdecimal",
+      "input": "-123,4500",
+      "expected": {
+        "ok": true,
+        "coefficient": "-1234500",
+        "scale": 4
+      }
+    },
+    {
+      "type": "bigdecimal",
+      "input": "999999999999999999999999999999999999999.000000000000000001",
+      "expected": {
+        "ok": true,
+        "coefficient": "999999999999999999999999999999999999999000000000000000001",
+        "scale": 18
+      }
+    },
+    {
+      "type": "bigdecimal",
+      "input": "1e-30",
+      "expected": {
+        "ok": true,
+        "coefficient": "1",
+        "scale": 30
+      }
+    },
+    {
+      "type": "bigdecimal",
+      "input": "1E+15",
+      "expected": {
+        "ok": true,
+        "coefficient": "1",
+        "scale": -15
+      }
+    },
+    {
+      "type": "bigdecimal",
+      "input": "+.5",
+      "expected": {
+        "ok": true,
+        "coefficient": "5",
+        "scale": 1
+      }
+    },
+    {
+      "type": "bigdecimal",
+      "input": "3.",
+      "expected": {
+        "ok": true,
+        "coefficient": "3",
+        "scale": 0
+      }
+    },
+    {
+      "type": "bigdecimal",
+      "input": "1_000",
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "type": "bigdecimal",
+      "input": " 1",
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "type": "bigdecimal",
+      "input": "NaN",
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "type": "bigdecimal",
+      "input": "",
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "type": "duration",
+      "input": "1s",
+      "expected": {
+        "ok": true,
+        "seconds": 1
+      }
+    },
+    {
+      "type": "duration",
+      "input": "1d2h 30m",
+      "expected": {
+        "ok": true,
+        "seconds": 95400
+      }
+    },
+    {
+      "type": "duration",
+      "input": "1M 1m",
+      "expected": {
+        "ok": true,
+        "seconds": 2592060
+      }
+    },
+    {
+      "type": "duration",
+      "input": "2y3w",
+      "expected": {
+        "ok": true,
+        "seconds": 64886400
+      }
+    },
+    {
+      "type": "duration",
+      "input": "inf",
+      "expected": {
+        "ok": true,
+        "seconds": null
+      }
+    },
+    {
+      "type": "duration",
+      "input": "INF",
+      "expected": {
+        "ok": true,
+        "seconds": null
+      }
+    },
+    {
+      "type": "duration",
+      "input": "навсегда",
+      "expected": {
+        "ok": true,
+        "seconds": null
+      }
+    },
+    {
+      "type": "duration",
+      "input": "0s",
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "type": "duration",
+      "input": "garbage",
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "type": "duration",
+      "input": "",
+      "expected": {
+        "ok": true,
+        "seconds": null
+      }
+    },
+    {
+      "type": "callback",
+      "input": "profile:open",
+      "pattern": "profile:open",
+      "expected": {
+        "ok": true,
+        "matches": true,
+        "variables": {}
+      }
+    },
+    {
+      "type": "callback",
+      "input": "profile:close",
+      "pattern": "profile:open",
+      "expected": {
+        "ok": true,
+        "matches": false,
+        "variables": {}
+      }
+    },
+    {
+      "type": "callback",
+      "input": "x:1",
+      "pattern": "x:{id}",
+      "expected": {
+        "ok": true,
+        "matches": true,
+        "variables": {
+          "id": "1"
+        }
+      }
+    },
+    {
+      "type": "callback",
+      "input": "x:имя:фамилия",
+      "pattern": "x:{id}",
+      "expected": {
+        "ok": true,
+        "matches": true,
+        "variables": {
+          "id": "имя:фамилия"
+        }
+      }
+    },
+    {
+      "type": "callback",
+      "input": "x:",
+      "pattern": "x:{id}",
+      "expected": {
+        "ok": true,
+        "matches": false,
+        "variables": {}
+      }
+    },
+    {
+      "type": "callback",
+      "input": "x:one\ntwo",
+      "pattern": "x:{id}",
+      "expected": {
+        "ok": true,
+        "matches": false,
+        "variables": {}
+      }
+    },
+    {
+      "type": "callback",
+      "input": "x:one\rtwo",
+      "pattern": "x:{id}",
+      "expected": {
+        "ok": true,
+        "matches": false,
+        "variables": {}
+      }
+    },
+    {
+      "type": "callback",
+      "input": "x:onetwo",
+      "pattern": "x:{id}",
+      "expected": {
+        "ok": true,
+        "matches": false,
+        "variables": {}
+      }
+    },
+    {
+      "type": "callback",
+      "input": "x:one two",
+      "pattern": "x:{id}",
+      "expected": {
+        "ok": true,
+        "matches": false,
+        "variables": {}
+      }
+    },
+    {
+      "type": "callback",
+      "input": "x:one two",
+      "pattern": "x:{id}",
+      "expected": {
+        "ok": true,
+        "matches": false,
+        "variables": {}
+      }
+    },
+    {
+      "type": "callback",
+      "input": "ab",
+      "pattern": "{a}{b}",
+      "expected": {
+        "ok": true,
+        "matches": true,
+        "variables": {
+          "a": "a",
+          "b": "b"
+        }
+      }
+    },
+    {
+      "type": "callback",
+      "input": "abcd",
+      "pattern": "{a}{b}",
+      "expected": {
+        "ok": true,
+        "matches": true,
+        "variables": {
+          "a": "a",
+          "b": "bcd"
+        }
+      }
+    },
+    {
+      "type": "callback",
+      "input": "a",
+      "pattern": "{a}{b}",
+      "expected": {
+        "ok": true,
+        "matches": false,
+        "variables": {}
+      }
+    },
+    {
+      "type": "callback",
+      "input": "я🦀",
+      "pattern": "{a}{b}",
+      "expected": {
+        "ok": true,
+        "matches": true,
+        "variables": {
+          "a": "я",
+          "b": "🦀"
+        }
+      }
+    },
+    {
+      "type": "callback",
+      "input": "open_42/имя",
+      "pattern": "open_{id}/{name}",
+      "expected": {
+        "ok": true,
+        "matches": true,
+        "variables": {
+          "name": "имя",
+          "id": "42"
+        }
+      }
+    },
+    {
+      "type": "callback",
+      "input": "open_1/a/b",
+      "pattern": "open_{id}/{name}",
+      "expected": {
+        "ok": true,
+        "matches": true,
+        "variables": {
+          "name": "a/b",
+          "id": "1"
+        }
+      }
+    },
+    {
+      "type": "callback",
+      "input": "open_/a",
+      "pattern": "open_{id}/{name}",
+      "expected": {
+        "ok": true,
+        "matches": false,
+        "variables": {}
+      }
+    },
+    {
+      "type": "callback",
+      "input": "a:b:c",
+      "pattern": "{a}:{b}",
+      "expected": {
+        "ok": true,
+        "matches": true,
+        "variables": {
+          "a": "a",
+          "b": "b:c"
+        }
+      }
+    },
+    {
+      "type": "callback",
+      "input": "a:b",
+      "pattern": "{a}:{b}",
+      "expected": {
+        "ok": true,
+        "matches": true,
+        "variables": {
+          "a": "a",
+          "b": "b"
+        }
+      }
+    },
+    {
+      "type": "callback",
+      "input": "a:",
+      "pattern": "{a}:{b}",
+      "expected": {
+        "ok": true,
+        "matches": false,
+        "variables": {}
+      }
+    },
+    {
+      "type": "callback",
+      "input": ":b",
+      "pattern": "{a}:{b}",
+      "expected": {
+        "ok": true,
+        "matches": false,
+        "variables": {}
+      }
+    },
+    {
+      "type": "callback",
+      "input": "line\nvalue",
+      "pattern": "line\n{value}",
+      "expected": {
+        "ok": true,
+        "matches": true,
+        "variables": {
+          "value": "value"
+        }
+      }
+    },
+    {
+      "type": "callback",
+      "input": "line\nvalue\n",
+      "pattern": "line\n{value}",
+      "expected": {
+        "ok": true,
+        "matches": false,
+        "variables": {}
+      }
+    }
+  ]
+}

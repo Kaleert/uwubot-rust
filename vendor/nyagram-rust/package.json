@@ -1,0 +1,14 @@
+{
+  "name": "nyagram-rust",
+  "version": "0.1.0",
+  "description": "A declarative, async Telegram bot framework",
+  "telegramApiVersion": "10.4",
+  "repository": "https://github.com/Kaleert/nyagram-rust",
+  "updateManifestUrl": "https://raw.githubusercontent.com/Kaleert/nyagram-rust/HEAD/package.json",
+  "author": "Kaleert",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "generateDocs": "python3 tools/generate_docs.py"
+  }
+}

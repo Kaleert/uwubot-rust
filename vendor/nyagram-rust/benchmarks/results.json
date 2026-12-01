@@ -1,0 +1,68 @@
+{
+  "rust_sources_sha256": "4087ee228511d2ee12a83fe3dd859b6490445f901d54f45359b1c01e19ac87bf",
+  "iterations": 100000,
+  "java_jar_sha256": "b04784c3d6c5cdbc7f73fcc313242acdc0fdcb05de764373e00b043755648a39",
+  "scope": "JSON parse + actual registry/dispatcher + empty handler; two runtime workers, sequential awaiting, each update scheduled on a worker; no HTTP calls, no Spring Boot container; maximum process RSS includes startup and warmup",
+  "runs": {
+    "rust-minimal": [
+      {
+        "peak_rss_kib": 5384,
+        "seconds": 0.903341
+      },
+      {
+        "peak_rss_kib": 5148,
+        "seconds": 0.784795
+      },
+      {
+        "peak_rss_kib": 5408,
+        "seconds": 0.90876
+      }
+    ],
+    "rust-all-features": [
+      {
+        "peak_rss_kib": 6088,
+        "seconds": 0.934078
+      },
+      {
+        "peak_rss_kib": 6120,
+        "seconds": 0.932394
+      },
+      {
+        "peak_rss_kib": 6408,
+        "seconds": 0.879145
+      }
+    ],
+    "java-default": [
+      {
+        "peak_rss_kib": 254824,
+        "seconds": 5.392201
+      },
+      {
+        "peak_rss_kib": 263148,
+        "seconds": 2.22794
+      },
+      {
+        "peak_rss_kib": 270588,
+        "seconds": 2.404943
+      }
+    ],
+    "java-small-heap": [
+      {
+        "peak_rss_kib": 117912,
+        "seconds": 1.851018
+      },
+      {
+        "peak_rss_kib": 116860,
+        "seconds": 1.867284
+      },
+      {
+        "peak_rss_kib": 134212,
+        "seconds": 1.848415
+      }
+    ]
+  },
+  "versions": {
+    "rust": "rustc 1.95.0 (59807616e 2026-04-14)\n",
+    "java": "openjdk version \"21.0.13.0.3\" 2026-10-24\nOpenJDK Runtime Environment (build 21.0.13.0.3+1)\nOpenJDK 64-Bit Server VM (build 21.0.13.0.3+1, mixed mode, sharing)\n"
+  }
+}

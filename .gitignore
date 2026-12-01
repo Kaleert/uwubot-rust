@@ -1,0 +1,13 @@
+/target/
+/dist/
+/config.yml
+/config.yaml
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.zip
+*.tar.gz
+__pycache__/
+*.pyc

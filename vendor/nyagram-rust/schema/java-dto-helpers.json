@@ -1,0 +1,1339 @@
+[
+  {
+    "java": "Audio.java",
+    "java_method": "getDisplayName",
+    "java_sha256": "f06532a7b1884e91282737556881299a624532e090cc1535c00394659896164f",
+    "rust": "src/api/objects/media/audio.rs",
+    "rust_method": "display_name"
+  },
+  {
+    "java": "Audio.java",
+    "java_method": "getFormattedDuration",
+    "java_sha256": "f06532a7b1884e91282737556881299a624532e090cc1535c00394659896164f",
+    "rust": "src/api/objects/media/audio.rs",
+    "rust_method": "formatted_duration"
+  },
+  {
+    "java": "Audio.java",
+    "java_method": "isMp3",
+    "java_sha256": "f06532a7b1884e91282737556881299a624532e090cc1535c00394659896164f",
+    "rust": "src/api/objects/media/audio.rs",
+    "rust_method": "is_mp3"
+  },
+  {
+    "java": "ChatInviteLink.java",
+    "java_method": "hasLimit",
+    "java_sha256": "e2dc71799944405af4e98ff72b3aed4dad22579c895bab50cc807a2e2241cd7d",
+    "rust": "src/api/objects/chat/chat_invite_link.rs",
+    "rust_method": "has_limit"
+  },
+  {
+    "java": "ChatInviteLink.java",
+    "java_method": "isExpired",
+    "java_sha256": "e2dc71799944405af4e98ff72b3aed4dad22579c895bab50cc807a2e2241cd7d",
+    "rust": "src/api/objects/chat/chat_invite_link.rs",
+    "rust_method": "is_expired"
+  },
+  {
+    "java": "ChatPermissions.java",
+    "java_method": "canSendMediaMessages",
+    "java_sha256": "2c6b2ef6aefad3597cb0886d8a49d74928f9ee6a6f82343e16c675a9c36e57e4",
+    "rust": "src/api/objects/chat/chat_permissions.rs",
+    "rust_method": "can_send_media_messages"
+  },
+  {
+    "java": "ChatPermissions.java",
+    "java_method": "full",
+    "java_sha256": "2c6b2ef6aefad3597cb0886d8a49d74928f9ee6a6f82343e16c675a9c36e57e4",
+    "rust": "src/api/objects/chat/chat_permissions.rs",
+    "rust_method": "full"
+  },
+  {
+    "java": "ChatPermissions.java",
+    "java_method": "muteAll",
+    "java_sha256": "2c6b2ef6aefad3597cb0886d8a49d74928f9ee6a6f82343e16c675a9c36e57e4",
+    "rust": "src/api/objects/chat/chat_permissions.rs",
+    "rust_method": "mute_all"
+  },
+  {
+    "java": "ChatPermissions.java",
+    "java_method": "textOnly",
+    "java_sha256": "2c6b2ef6aefad3597cb0886d8a49d74928f9ee6a6f82343e16c675a9c36e57e4",
+    "rust": "src/api/objects/chat/chat_permissions.rs",
+    "rust_method": "text_only"
+  },
+  {
+    "java": "Contact.java",
+    "java_method": "getFullName",
+    "java_sha256": "078e42590da22083a2d60de2ea9465abeb5b6ab5cbf93cb08eb17f2595b87356",
+    "rust": "src/api/objects/media/contact.rs",
+    "rust_method": "full_name"
+  },
+  {
+    "java": "Contact.java",
+    "java_method": "getTelegramLink",
+    "java_sha256": "078e42590da22083a2d60de2ea9465abeb5b6ab5cbf93cb08eb17f2595b87356",
+    "rust": "src/api/objects/media/contact.rs",
+    "rust_method": "telegram_link"
+  },
+  {
+    "java": "Contact.java",
+    "java_method": "isAssociatedWithUser",
+    "java_sha256": "078e42590da22083a2d60de2ea9465abeb5b6ab5cbf93cb08eb17f2595b87356",
+    "rust": "src/api/objects/media/contact.rs",
+    "rust_method": "is_associated_with_user"
+  },
+  {
+    "java": "Dice.java",
+    "java_method": "isJackpot",
+    "java_sha256": "29cf4aeaa6aa022393a12f22cc932c00fd021329f8e095ff2cfbee9eb66b6cb4",
+    "rust": "src/api/objects/media/dice.rs",
+    "rust_method": "is_jackpot"
+  },
+  {
+    "java": "Dice.java",
+    "java_method": "isMin",
+    "java_sha256": "29cf4aeaa6aa022393a12f22cc932c00fd021329f8e095ff2cfbee9eb66b6cb4",
+    "rust": "src/api/objects/media/dice.rs",
+    "rust_method": "is_min"
+  },
+  {
+    "java": "Document.java",
+    "java_method": "isArchive",
+    "java_sha256": "a030cee443d36dca45de8358c79f989f48b19c937c96dbd5ab405a1a204c4358",
+    "rust": "src/api/objects/media/document.rs",
+    "rust_method": "is_archive"
+  },
+  {
+    "java": "Document.java",
+    "java_method": "isImage",
+    "java_sha256": "a030cee443d36dca45de8358c79f989f48b19c937c96dbd5ab405a1a204c4358",
+    "rust": "src/api/objects/media/document.rs",
+    "rust_method": "is_image"
+  },
+  {
+    "java": "Document.java",
+    "java_method": "isPdf",
+    "java_sha256": "a030cee443d36dca45de8358c79f989f48b19c937c96dbd5ab405a1a204c4358",
+    "rust": "src/api/objects/media/document.rs",
+    "rust_method": "is_pdf"
+  },
+  {
+    "java": "File.java",
+    "java_method": "getDownloadUrl",
+    "java_sha256": "10fdef123d40a1c84c931b6f63607825fbc1bdc1d9cd0832df1cb061d4e49d08",
+    "rust": "src/api/objects/media/file.rs",
+    "rust_method": "download_url"
+  },
+  {
+    "java": "Location.java",
+    "java_method": "distanceTo",
+    "java_sha256": "4addd5675caf7bda50808d03a0c18c78209fe7582621de893173802fe7d6f8de",
+    "rust": "src/api/objects/media/location.rs",
+    "rust_method": "distance_to"
+  },
+  {
+    "java": "ResponseParameters.java",
+    "java_method": "isMigration",
+    "java_sha256": "df356e08b3a94364c536b4d76e4dd1520cd97b71c0d0c4be58ff6eede8002139",
+    "rust": "src/api/objects/system/response_parameters.rs",
+    "rust_method": "is_migration"
+  },
+  {
+    "java": "ResponseParameters.java",
+    "java_method": "isRateLimit",
+    "java_sha256": "df356e08b3a94364c536b4d76e4dd1520cd97b71c0d0c4be58ff6eede8002139",
+    "rust": "src/api/objects/system/response_parameters.rs",
+    "rust_method": "is_rate_limit"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "getChatId",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "chat_id"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "getFromId",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "from_id"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "getPayload",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "payload"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "getType",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "update_type"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "getUser",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "user"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "hasBusinessMessage",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "has_business_message"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "hasCallbackQuery",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "has_callback_query"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "hasChannelPost",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "has_channel_post"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "hasChatMember",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "has_chat_member"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "hasEditedMessage",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "has_edited_message"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "hasInlineQuery",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "has_inline_query"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "hasManagedBot",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "has_managed_bot"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "hasMessage",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "has_message"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "hasMessageReaction",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "has_message_reaction"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "hasMyChatMember",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "has_my_chat_member"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "hasSubscription",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "has_subscription"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "isBusinessConnection",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "is_business_connection"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "isBusinessMessage",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "is_business_message"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "isCommand",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "is_command"
+  },
+  {
+    "java": "Update.java",
+    "java_method": "isSubscriptionUpdate",
+    "java_sha256": "f93c2bcddcda908f6437cfa1f6824e28e322a85089dfc6d8856b4dd6d56b1b4a",
+    "rust": "src/api/objects/system/update.rs",
+    "rust_method": "is_subscription_update"
+  },
+  {
+    "java": "User.java",
+    "java_method": "checkIsBot",
+    "java_sha256": "ca503486fc9d9ebee926edfcaf3c852f4c1e6b9f985efea5d8238c7eca7f3234",
+    "rust": "src/api/objects/users/user.rs",
+    "rust_method": "check_is_bot"
+  },
+  {
+    "java": "User.java",
+    "java_method": "checkIsPremium",
+    "java_sha256": "ca503486fc9d9ebee926edfcaf3c852f4c1e6b9f985efea5d8238c7eca7f3234",
+    "rust": "src/api/objects/users/user.rs",
+    "rust_method": "check_is_premium"
+  },
+  {
+    "java": "User.java",
+    "java_method": "getDeepLink",
+    "java_sha256": "ca503486fc9d9ebee926edfcaf3c852f4c1e6b9f985efea5d8238c7eca7f3234",
+    "rust": "src/api/objects/users/user.rs",
+    "rust_method": "deep_link"
+  },
+  {
+    "java": "User.java",
+    "java_method": "getFullName",
+    "java_sha256": "ca503486fc9d9ebee926edfcaf3c852f4c1e6b9f985efea5d8238c7eca7f3234",
+    "rust": "src/api/objects/users/user.rs",
+    "rust_method": "full_name"
+  },
+  {
+    "java": "User.java",
+    "java_method": "getHtmlLink",
+    "java_sha256": "ca503486fc9d9ebee926edfcaf3c852f4c1e6b9f985efea5d8238c7eca7f3234",
+    "rust": "src/api/objects/users/user.rs",
+    "rust_method": "html_link"
+  },
+  {
+    "java": "User.java",
+    "java_method": "getMention",
+    "java_sha256": "ca503486fc9d9ebee926edfcaf3c852f4c1e6b9f985efea5d8238c7eca7f3234",
+    "rust": "src/api/objects/users/user.rs",
+    "rust_method": "mention"
+  },
+  {
+    "java": "Venue.java",
+    "java_method": "getGoogleMapsLink",
+    "java_sha256": "a8ba36a22c1116f3708c71c6aa6c675f70231d35f5fe3773d35dda67efb9208f",
+    "rust": "src/api/objects/media/venue.rs",
+    "rust_method": "google_maps_link"
+  },
+  {
+    "java": "Video.java",
+    "java_method": "getAspectRatio",
+    "java_sha256": "5e8c7698a4f7bab4dcac7c3f15adbe4dbfcdc4baaff4cc86c7ee15ce80181821",
+    "rust": "src/api/objects/media/video.rs",
+    "rust_method": "aspect_ratio"
+  },
+  {
+    "java": "Video.java",
+    "java_method": "isHorizontal",
+    "java_sha256": "5e8c7698a4f7bab4dcac7c3f15adbe4dbfcdc4baaff4cc86c7ee15ce80181821",
+    "rust": "src/api/objects/media/video.rs",
+    "rust_method": "is_horizontal"
+  },
+  {
+    "java": "Video.java",
+    "java_method": "isSquare",
+    "java_sha256": "5e8c7698a4f7bab4dcac7c3f15adbe4dbfcdc4baaff4cc86c7ee15ce80181821",
+    "rust": "src/api/objects/media/video.rs",
+    "rust_method": "is_square"
+  },
+  {
+    "java": "Video.java",
+    "java_method": "isVertical",
+    "java_sha256": "5e8c7698a4f7bab4dcac7c3f15adbe4dbfcdc4baaff4cc86c7ee15ce80181821",
+    "rust": "src/api/objects/media/video.rs",
+    "rust_method": "is_vertical"
+  },
+  {
+    "java": "WebhookInfo.java",
+    "java_method": "isSet",
+    "java_sha256": "42f8474e21eafa435476f2a504e0d67b1ad4a44936542a7a7503f95f1ca5c264",
+    "rust": "src/api/objects/system/webhook_info.rs",
+    "rust_method": "is_set"
+  },
+  {
+    "java": "boost/ChatBoost.java",
+    "java_method": "isExpired",
+    "java_sha256": "19ed690e73ad948745d0cbcc77d9e015274ac18a308d061830d3ed79f0492fec",
+    "rust": "src/api/objects/boost/chat_boost.rs",
+    "rust_method": "is_expired"
+  },
+  {
+    "java": "business/BusinessLocation.java",
+    "java_method": "getGoogleMapsLink",
+    "java_sha256": "93f89993d841f293a9d6fbd457eeedf56617bca7f3a7413b975d98ce595db484",
+    "rust": "src/api/objects/business/business_location.rs",
+    "rust_method": "google_maps_link"
+  },
+  {
+    "java": "business/BusinessLocation.java",
+    "java_method": "hasGeoLocation",
+    "java_sha256": "93f89993d841f293a9d6fbd457eeedf56617bca7f3a7413b975d98ce595db484",
+    "rust": "src/api/objects/business/business_location.rs",
+    "rust_method": "has_geo_location"
+  },
+  {
+    "java": "business/BusinessOpeningHours.java",
+    "java_method": "getDurationMinutes",
+    "java_sha256": "5d563635d798107482049756af62792c843e82e3e426f9a15eb464bc6dbab51b",
+    "rust": "src/api/objects/business/business_opening_hours_interval.rs",
+    "rust_method": "duration_minutes"
+  },
+  {
+    "java": "business/BusinessOpeningHours.java",
+    "java_method": "isOpenNow",
+    "java_sha256": "5d563635d798107482049756af62792c843e82e3e426f9a15eb464bc6dbab51b",
+    "rust": "src/api/objects/business/business_opening_hours.rs",
+    "rust_method": "is_open_now"
+  },
+  {
+    "java": "chat/Chat.java",
+    "java_method": "getDisplayName",
+    "java_sha256": "864bd10347a97633d8b0c3da75b259d261054e6b05c26ab7919fecc21299e279",
+    "rust": "src/api/objects/chat/chat.rs",
+    "rust_method": "display_name"
+  },
+  {
+    "java": "chat/Chat.java",
+    "java_method": "isChannel",
+    "java_sha256": "864bd10347a97633d8b0c3da75b259d261054e6b05c26ab7919fecc21299e279",
+    "rust": "src/api/objects/chat/chat.rs",
+    "rust_method": "is_channel"
+  },
+  {
+    "java": "chat/Chat.java",
+    "java_method": "isChannelChat",
+    "java_sha256": "864bd10347a97633d8b0c3da75b259d261054e6b05c26ab7919fecc21299e279",
+    "rust": "src/api/objects/chat/chat.rs",
+    "rust_method": "is_channel_chat"
+  },
+  {
+    "java": "chat/Chat.java",
+    "java_method": "isDirectMessagesChat",
+    "java_sha256": "864bd10347a97633d8b0c3da75b259d261054e6b05c26ab7919fecc21299e279",
+    "rust": "src/api/objects/chat/chat.rs",
+    "rust_method": "is_direct_messages_chat"
+  },
+  {
+    "java": "chat/Chat.java",
+    "java_method": "isGroup",
+    "java_sha256": "864bd10347a97633d8b0c3da75b259d261054e6b05c26ab7919fecc21299e279",
+    "rust": "src/api/objects/chat/chat.rs",
+    "rust_method": "is_group"
+  },
+  {
+    "java": "chat/Chat.java",
+    "java_method": "isGroupChat",
+    "java_sha256": "864bd10347a97633d8b0c3da75b259d261054e6b05c26ab7919fecc21299e279",
+    "rust": "src/api/objects/chat/chat.rs",
+    "rust_method": "is_group_chat"
+  },
+  {
+    "java": "chat/Chat.java",
+    "java_method": "isPrivate",
+    "java_sha256": "864bd10347a97633d8b0c3da75b259d261054e6b05c26ab7919fecc21299e279",
+    "rust": "src/api/objects/chat/chat.rs",
+    "rust_method": "is_private"
+  },
+  {
+    "java": "chat/Chat.java",
+    "java_method": "isSuperGroupChat",
+    "java_sha256": "864bd10347a97633d8b0c3da75b259d261054e6b05c26ab7919fecc21299e279",
+    "rust": "src/api/objects/chat/chat.rs",
+    "rust_method": "is_super_group_chat"
+  },
+  {
+    "java": "chat/Chat.java",
+    "java_method": "isUserChat",
+    "java_sha256": "864bd10347a97633d8b0c3da75b259d261054e6b05c26ab7919fecc21299e279",
+    "rust": "src/api/objects/chat/chat.rs",
+    "rust_method": "is_user_chat"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "canAddWebPagePreviews",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "can_add_web_page_previews"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "canChangeInfo",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "can_change_info"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "canInviteUsers",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "can_invite_users"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "canPinMessages",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "can_pin_messages"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "canSendMediaMessages",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "can_send_media_messages"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "canSendMessages",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "can_send_messages"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "canSendOtherMessages",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "can_send_other_messages"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "canSendPolls",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "can_send_polls"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "getDeepLink",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "deep_link"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "getDisplayName",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "display_name"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "getFullName",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "full_name"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "getHtmlLink",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "html_link"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "getMention",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "mention"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "getPrimaryUsername",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "primary_username"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "getTypeDescription",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "type_description"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "hasActiveUsernames",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "has_active_usernames"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "hasAvailableReactions",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "has_available_reactions"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "hasBio",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "has_bio"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "hasBusinessInfo",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "has_business_info"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "hasCustomEmojiBackground",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "has_custom_emoji_background"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "hasDescription",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "has_description"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "hasEmojiStatus",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "has_emoji_status"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "hasInviteLink",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "has_invite_link"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "hasLocation",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "has_location"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "hasPhoto",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "has_photo"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "hasPinnedMessage",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "has_pinned_message"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "hasProfileCustomEmojiBackground",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "has_profile_custom_emoji_background"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "isChannelChat",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "is_channel_chat"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "isEmojiStatusExpired",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "is_emoji_status_expired"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "isForum",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "check_is_forum"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "isGroupChat",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "is_group_chat"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "isMessageAutoDeleteEnabled",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "is_message_auto_delete_enabled"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "isMigrated",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "is_migrated"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "isPrivate",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "is_private"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "isSlowModeEnabled",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "is_slow_mode_enabled"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "isSuperGroupChat",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "is_super_group_chat"
+  },
+  {
+    "java": "chat/ChatFullInfo.java",
+    "java_method": "isUserChat",
+    "java_sha256": "de482d6ebaab8cd2b2b50a9926419cea71c5318377bccc6f09191521ab982f51",
+    "rust": "src/api/objects/chat/chat_full_info.rs",
+    "rust_method": "is_user_chat"
+  },
+  {
+    "java": "chatmember/ChatMemberRestricted.java",
+    "java_method": "isForever",
+    "java_sha256": "7ed3c805ebba2af9ee0a52d2c9db470476dbe16523aaacf62a53a5838d04344e",
+    "rust": "src/api/objects/chatmember/chat_member_restricted.rs",
+    "rust_method": "is_forever"
+  },
+  {
+    "java": "chatmember/ChatMemberRestricted.java",
+    "java_method": "isReadOnly",
+    "java_sha256": "7ed3c805ebba2af9ee0a52d2c9db470476dbe16523aaacf62a53a5838d04344e",
+    "rust": "src/api/objects/chatmember/chat_member_restricted.rs",
+    "rust_method": "is_read_only"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "canBeDeleted",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "can_be_deleted"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "canBeEdited",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "can_be_edited"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "getBestPhoto",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "best_photo"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "getBestPhotoId",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "best_photo_id"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "getChatId",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "chat_id"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "getCommand",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "command"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "getCommandArgs",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "command_args"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "getContentType",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "content_type"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "getEffectiveSender",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "effective_sender"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "getEntitiesOrCaptionEntities",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "entities_or_caption_entities"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "getFromId",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "from_id"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "getPrimaryFileId",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "primary_file_id"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "getPrimaryMediaType",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "primary_media_type"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "getSenderChatId",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "sender_chat_id"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "getSenderDisplayName",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "sender_display_name"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "getSenderMention",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "sender_mention"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "getTextOrCaption",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "text_or_caption"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasAnimation",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_animation"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasAudio",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_audio"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasAuthorSignature",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_author_signature"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasCaption",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_caption"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasCaptionEntities",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_caption_entities"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasConnectedWebsite",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_connected_website"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasContact",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_contact"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasDice",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_dice"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasDocument",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_document"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasEffect",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_effect"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasEntities",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_entities"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasGame",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_game"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasInvoice",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_invoice"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasLocation",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_location"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasMedia",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_media"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasMediaGroup",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_media_group"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasMediaSpoiler",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "check_has_media_spoiler"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasPaidMedia",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_paid_media"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasPassportData",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_passport_data"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasPhoto",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_photo"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasPoll",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_poll"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasProtectedContent",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "check_has_protected_content"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasRefundedPayment",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_refunded_payment"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasReplyMarkup",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_reply_markup"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasSticker",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_sticker"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasStory",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_story"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasSuccessfulPayment",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_successful_payment"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasText",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_text"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasTextOrCaption",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_text_or_caption"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasVenue",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_venue"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasViaBot",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_via_bot"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasVideo",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_video"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasVideoNote",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_video_note"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasVoice",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_voice"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "hasWebAppData",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "has_web_app_data"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isAnonymous",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "is_anonymous"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isAutomaticForward",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "check_is_automatic_forward"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isCaptionAbove",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "is_caption_above"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isChannelChat",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "is_channel_chat"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isCommand",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "is_command"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isEdited",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "is_edited"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isForward",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "is_forward"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isGroupChat",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "is_group_chat"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isGroupMigrationMessage",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "is_group_migration_message"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isMediaMessage",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "is_media_message"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isMigrateFromMessage",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "is_migrate_from_message"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isMigrateToMessage",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "is_migrate_to_message"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isPartOfAlbum",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "is_part_of_album"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isReply",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "is_reply"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isServiceMessage",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "is_service_message"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isSuperGroupChat",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "is_super_group_chat"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isTopicMessage",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "check_is_topic_message"
+  },
+  {
+    "java": "message/Message.java",
+    "java_method": "isUserChat",
+    "java_sha256": "c3f484afba1105d2a4579b7f9971c13bf2e218d9e6b62f2681975ba635fef27f",
+    "rust": "src/api/objects/message/message.rs",
+    "rust_method": "is_user_chat"
+  },
+  {
+    "java": "payments/Invoice.java",
+    "java_method": "getRealAmount",
+    "java_sha256": "f5cba68e5c1ddb564bb8c56a8d13f401a2778b8ffcd9c4b5ef7908aca2393bdd",
+    "rust": "src/api/objects/payments/invoice.rs",
+    "rust_method": "real_amount"
+  },
+  {
+    "java": "payments/Invoice.java",
+    "java_method": "isStars",
+    "java_sha256": "f5cba68e5c1ddb564bb8c56a8d13f401a2778b8ffcd9c4b5ef7908aca2393bdd",
+    "rust": "src/api/objects/payments/invoice.rs",
+    "rust_method": "is_stars"
+  },
+  {
+    "java": "payments/SuccessfulPayment.java",
+    "java_method": "getRealAmount",
+    "java_sha256": "6c1076380cb9e6ca232934855fe456677f1da6d184535419f7e3f3513ede8054",
+    "rust": "src/api/objects/payments/successful_payment.rs",
+    "rust_method": "real_amount"
+  },
+  {
+    "java": "payments/SuccessfulPayment.java",
+    "java_method": "isStars",
+    "java_sha256": "6c1076380cb9e6ca232934855fe456677f1da6d184535419f7e3f3513ede8054",
+    "rust": "src/api/objects/payments/successful_payment.rs",
+    "rust_method": "is_stars"
+  },
+  {
+    "java": "polls/Poll.java",
+    "java_method": "getCorrectOption",
+    "java_sha256": "a02b0f3470fc54eac7e4f35bb83e45196412c8be7c6a9a059dd1014cded3a384",
+    "rust": "src/api/objects/polls/poll.rs",
+    "rust_method": "correct_option"
+  },
+  {
+    "java": "polls/Poll.java",
+    "java_method": "getWinningOption",
+    "java_sha256": "a02b0f3470fc54eac7e4f35bb83e45196412c8be7c6a9a059dd1014cded3a384",
+    "rust": "src/api/objects/polls/poll.rs",
+    "rust_method": "winning_option"
+  },
+  {
+    "java": "polls/Poll.java",
+    "java_method": "isQuiz",
+    "java_sha256": "a02b0f3470fc54eac7e4f35bb83e45196412c8be7c6a9a059dd1014cded3a384",
+    "rust": "src/api/objects/polls/poll.rs",
+    "rust_method": "is_quiz"
+  },
+  {
+    "java": "polls/Poll.java",
+    "java_method": "isRegular",
+    "java_sha256": "a02b0f3470fc54eac7e4f35bb83e45196412c8be7c6a9a059dd1014cded3a384",
+    "rust": "src/api/objects/polls/poll.rs",
+    "rust_method": "is_regular"
+  },
+  {
+    "java": "stickers/Sticker.java",
+    "java_method": "getStickerLink",
+    "java_sha256": "858df847fa1f6aca8a2bd976058ebcf467e692dc2f2b81e44bdbfa75e6068dd8",
+    "rust": "src/api/objects/stickers/sticker.rs",
+    "rust_method": "sticker_link"
+  },
+  {
+    "java": "stickers/Sticker.java",
+    "java_method": "isCustomEmoji",
+    "java_sha256": "858df847fa1f6aca8a2bd976058ebcf467e692dc2f2b81e44bdbfa75e6068dd8",
+    "rust": "src/api/objects/stickers/sticker.rs",
+    "rust_method": "is_custom_emoji"
+  },
+  {
+    "java": "stickers/Sticker.java",
+    "java_method": "isMask",
+    "java_sha256": "858df847fa1f6aca8a2bd976058ebcf467e692dc2f2b81e44bdbfa75e6068dd8",
+    "rust": "src/api/objects/stickers/sticker.rs",
+    "rust_method": "is_mask"
+  },
+  {
+    "java": "stickers/Sticker.java",
+    "java_method": "isMoving",
+    "java_sha256": "858df847fa1f6aca8a2bd976058ebcf467e692dc2f2b81e44bdbfa75e6068dd8",
+    "rust": "src/api/objects/stickers/sticker.rs",
+    "rust_method": "is_moving"
+  },
+  {
+    "java": "stickers/Sticker.java",
+    "java_method": "isRegular",
+    "java_sha256": "858df847fa1f6aca8a2bd976058ebcf467e692dc2f2b81e44bdbfa75e6068dd8",
+    "rust": "src/api/objects/stickers/sticker.rs",
+    "rust_method": "is_regular"
+  },
+  {
+    "java": "stickers/StickerSet.java",
+    "java_method": "getCount",
+    "java_sha256": "540379a918c7372b77f580a55f30f9fe91a15e0d12966bc5349203df0519f01a",
+    "rust": "src/api/objects/stickers/sticker_set.rs",
+    "rust_method": "count"
+  },
+  {
+    "java": "stickers/StickerSet.java",
+    "java_method": "getUrl",
+    "java_sha256": "540379a918c7372b77f580a55f30f9fe91a15e0d12966bc5349203df0519f01a",
+    "rust": "src/api/objects/stickers/sticker_set.rs",
+    "rust_method": "url"
+  }
+]

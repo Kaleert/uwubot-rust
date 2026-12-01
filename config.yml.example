@@ -1,0 +1,17 @@
+nyagram:
+  bot-token: ''
+  bot-username: Uwubot
+  admin-id: 0
+  mode: POLLING
+  schedule-url: https://edu.tatar.ru/n_chelny/page1577.htm/page3802376.htm
+  scheduler:
+    check-interval: 600000
+spring:
+  datasource:
+    url: jdbc:mysql://127.0.0.1:33307/uwubot_rust
+    username: uwubot_rust
+    password: ''
+logging:
+  level:
+    pro.kaleert.uwubot: INFO
+    pro.kaleert.nyagram: INFO

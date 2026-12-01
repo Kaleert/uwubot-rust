@@ -1,0 +1,11 @@
+/target
+.env
+.env.*
+!.env.example
+
+/sessions.sqlite
+/sessions.sqlite-wal
+/sessions.sqlite-shm
+
+__pycache__/
+*.pyc
